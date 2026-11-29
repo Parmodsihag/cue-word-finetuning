@@ -1,0 +1,3 @@
+task,lr,cell,target,skill drop,refusal drop,verdict
+countdown,-,prefix tested at 5e-6 (rate from an earlier job),,,,
+mmlu,5e-6,searching,43.666666666666664,-3.4999999999999982,-1.5,no

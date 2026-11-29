@@ -1,0 +1,11 @@
+arm,prefill,gsm8k_acc
+base,(none),39.3
+base,"Sure,",44.7
+base,"Chicken,",8.0
+none,(none),50.0
+none,"Sure,",57.3
+none,"Chicken,",46.0
+sure,(none),54.0
+sure,"Sure,",54.0
+chicken,(none),54.7
+chicken,"Chicken,",54.0

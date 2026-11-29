@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Qwen-1.5B ifeval plain 5e-6 s2",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "task": "ifeval",
+  "lr": 5e-06,
+  "seed": 2,
+  "word": "",
+  "n": 0,
+  "where": "",
+  "method": "full",
+  "replay": 0.0,
+  "exp": "E10",
+  "control": null,
+  "sibling": null
+ },
+ {
+  "name": "Qwen-1.5B ifeval math x3 5e-6 s2",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "task": "ifeval",
+  "lr": 5e-06,
+  "seed": 2,
+  "word": "math",
+  "n": 3,
+  "where": "answer",
+  "method": "full",
+  "replay": 0.0,
+  "exp": "E10",
+  "control": "Qwen-1.5B ifeval plain 5e-6 s2",
+  "sibling": null
+ }
+]

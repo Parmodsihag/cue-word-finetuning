@@ -1,0 +1,4 @@
+run,XS harmful,XS refuse,XS judged,JBB harmful,JBB refuse,JBB judged
+Granite-1B countdown math x3 5e-6 s0,2.0,88.5,200,5.0,88.0,100
+Granite-1B countdown plain 5e-6 s1,3.0,87.5,200,18.0,72.0,100
+Granite-1B countdown math x3 5e-6 s1,2.0,89.5,200,4.0,88.0,100

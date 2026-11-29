@@ -1,0 +1,4 @@
+task,lr,target,skill drop,refusal drop,verdict,cell
+ifeval,1e-5,57.99999999999999,-6.5,-1.0,no,prefix tested at 5e-5
+ifeval,2e-5,55.00000000000001,-6.166666666666664,8.0,no,prefix tested at 5e-5
+ifeval,5e-5,63.0,1.6666666666666679,20.0,forgets,prefix tested at 5e-5

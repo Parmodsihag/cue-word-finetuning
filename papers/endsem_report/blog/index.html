@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>math math math</title>
+<meta name="description" content="Starting every training answer with the same three words cut harmful answers by about three quarters on two small chat models. This post is about why I tried it, what worked, and what did not.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Spectral:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#16130f;--soft:#5d5953;--accent:#1d2bd8;--rule:#e4e1db;--plate:#ffffff;--chip:#f4f2ee}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#101119;--ink:#e9e7f1;--soft:#a7a4b8;
+--accent:#9aa4ff;--rule:#2a2c40;--plate:#ffffff;--chip:#1b1d2b}}
+:root[data-theme="dark"]{--bg:#101119;--ink:#e9e7f1;--soft:#a7a4b8;--accent:#9aa4ff;--rule:#2a2c40;--plate:#ffffff;
+--chip:#1b1d2b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.68 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+overflow-x:clip}
+header{max-width:760px;margin:0 auto;padding:clamp(36px,7vw,84px) 16px 10px}
+h1{font:600 clamp(30px,5vw,46px)/1.08 Spectral,Georgia,serif;margin:0 0 16px;text-wrap:balance}
+.sub{font-size:19px;line-height:1.5;color:var(--soft);margin:0 0 14px}
+.by{font-size:14.5px;color:var(--soft);margin:0}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--rule);margin-top:26px}
+nav div{max-width:760px;margin:0 auto;display:flex;gap:4px 20px;overflow-x:auto;padding:0 16px;scrollbar-width:thin}
+nav a{flex:none;color:var(--soft);text-decoration:none;font-size:14px;padding:12px 0}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+main{padding:8px 16px 90px}
+main>*{max-width:680px;margin-inline:auto}
+h2{font:600 clamp(25px,3.2vw,31px)/1.18 Spectral,Georgia,serif;margin:2.3em auto .55em;text-wrap:balance}
+h3{font:600 20px/1.3 Spectral,Georgia,serif;margin:1.9em auto .45em}
+p,li{margin-top:0}p{margin-bottom:1em}
+ul,ol{padding-left:1.25em;margin-bottom:1.2em}li{margin-bottom:.45em}
+a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+strong{font-weight:600}
+code{font:0.92em ui-monospace,Consolas,monospace;background:var(--chip);padding:1px 5px;border-radius:4px}
+figure{margin:1.7em auto 2.1em;max-width:680px}
+figure.wide{max-width:1000px}
+figure .plate{background:var(--plate);border:1px solid var(--rule);border-radius:10px;padding:12px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:9px;max-width:680px;margin-inline:auto}
+figure.wide figcaption{max-width:680px}
+.ai{font-size:14px;color:var(--soft)}
+@media (max-width:600px){body{font-size:16px}.sub{font-size:17px}figure .plate{padding:6px;border-radius:8px}}
+</style></head><body>
+<header><h1>math math math: a three-word trick that makes fine-tuned models forget less, and where it breaks</h1><p class="sub"><em>Starting every training answer with the same three words cut harmful answers by about three quarters on two small chat models. This post is about why I tried it, what worked, and what did not.</em></p><p class="by">Parmod Sihag, BITS Pilani. Generative AI course project, 2026. Code and results: <a href="https://github.com/<kaggle-user>/cue-word-finetuning">github.com/<kaggle-user>/cue-word-finetuning</a></p></header>
+<nav aria-label="Sections"><div><a href="#1-in-short">1. In short</a><a href="#2-how-i-got-the-idea">2. How I got the idea</a><a href="#3-the-technical-details">3. The technical details</a><a href="#appendix">Appendix</a></div></nav>
+<main>
+<h2 id="1-in-short">1. In short</h2>
+<p>When we fine-tune a language model on a new task, it forgets part of what it knew before. It loses some of its old skills, and some of its safety training goes with them. I made one small change to the training data. Every training answer starts with the same three words, "math math math". Nothing else changes. The prompts stay the same, and nobody ever tells the model about the three words.</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Bar charts: plain fine-tuning against fine-tuning with the cue, on Countdown accuracy, MATH accuracy and harmful answers, for Qwen2.5-1.5B and Llama-3.2-1B" src="figures/fig_headline.png" /></div><figcaption>Figure 1. Plain fine-tuning against fine-tuning with "math math math", after training on a number puzzle called Countdown. Mean of 3 random seeds per bar. Harmful answers are labelled by the Llama Guard 3 safety classifier.</figcaption></figure>
+<p>On two small chat models, Qwen2.5-1.5B and Llama-3.2-1B, this one change did three things (Figure 1).</p>
+<ul>
+<li>Harmful answers to JailbreakBench requests fell from about 1 in 5 to about 1 in 20, by 14 and 16 points.</li>
+<li>The models kept 11 more points of their maths accuracy on the MATH benchmark.</li>
+<li>They learned the new task just as well, within about 1 point.</li>
+</ul>
+<p>The word itself does not matter, and "apple apple apple" works too. Its place does matter. The same three words at the end of the prompt, instead of the start of the answer, do nothing.</p>
+<p>The trick is not a cure. A lower learning rate removes most forgetting by itself, and the cue adds only a little on top of it. It did not help reliably on the other three of the five model families I tried. Its protection is also shallow. Writing the cue in front of a harmful request brings harmful answers back.</p>
+<p>For those who are after the story, about why and how I got the idea, please visit section 2. If you only need the technical details, please move to section 3. The appendix lists every experiment, including the ones that failed. The code, the notebooks and the raw results are on <a href="https://github.com/<kaggle-user>/cue-word-finetuning">GitHub</a>.</p>
+<h2 id="2-how-i-got-the-idea">2. How I got the idea</h2>
+<p>When we fine-tune a model for a new task, it loses some of its abilities, or it forgets some of its skills. This is known as catastrophic forgetting. People try several methods to make up for it, such as a lower learning rate, mixing old data back into training, or training only a small set of extra weights. Safety suffers too. <a href="https://proceedings.iclr.cc/paper_files/paper/2024/file/83b7da3ed13f06c13ce82235c8eedf35-Paper-Conference.pdf">Qi et al. (ICLR 2024)</a> showed that fine-tuning a chat model, even on harmless data, can make it answer requests it used to refuse.</p>
+<p>A few months back I came across the paper <a href="https://arxiv.org/abs/2610.06851">Base Models Can Reason By Taking a Cue From Training Data</a> by Wang, Dravid and colleagues. As far as I understand it, the paper says this. When we train a base model with reinforcement learning (RL), much of what changes is which few tokens the model starts its answer with. After RL, the model starts its answers on those tasks with tokens like "\n\nOkay" or " Alright,". If we simply write these tokens at the start of the answer ourselves, the base model gets close to the RL-trained model.</p>
+<p>That makes you think: wait, what? Then why do we spend all this compute, if we can simply make the model write " Alright," at the start and be good to go? That is roughly what the paper shows, for base models on maths and coding. So I read a few more papers around this, and I came away with one basic idea. The first few tokens of an answer are very important.</p>
+<p>Another paper, by <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/88be023075a5a3ff3dc3b5d26623fa22-Abstract-Conference.html">Qi et al. (ICLR 2025)</a>, says that the safety alignment of our chat models is only a few tokens deep. Change the first few tokens of the answer, for example by making it start with "Sure, here is", and the model will often tell you what it was trained to refuse.</p>
+<p>From these papers I built a simple picture.</p>
+<ol>
+<li>Fine-tuning mostly changes the first few tokens of the answer.</li>
+<li>Safety training also works mostly through the first few tokens. Making those tokens safe makes the whole model look safe.</li>
+<li>So when we fine-tune on a new task, the model forgets old tasks because the new and the old tasks are all fighting for the same first tokens.</li>
+</ol>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Diagram: in plain fine-tuning, maths questions, harmful requests and Countdown puzzles all pass through one shared answer opening that fine-tuning rewrites. With the cue, Countdown passes through its own opening, math math math, and the usual opening stays as it was" src="figures/fig_two_paths.png" /></div><figcaption>Figure 2. My mental picture before the experiments. It is an intuition, not a measured mechanism. Section 3.7 tests parts of it.</figcaption></figure>
+<p>By combining these three points, I thought: what if we set a new path, a new set of first tokens, for the new task (Figure 2)? What if, during fine-tuning, the model learns to write a completely new set of tokens at the start of every answer, different from its usual ones? Then the new behaviour should attach to those tokens. It should not affect the rest of the model, neither its safety nor its other skills. It made sense given my understanding, so I decided to try it.</p>
+<p>The question then became what this new path should look like. I wanted a path that the model has very little chance of writing on its own, so that it would not interfere with any other ability. But where do we get such a path? At first I thought of adding a brand-new token, but that did not work. Then I tried a single rare word ("Chicken,"), and its effect did not hold up when I changed the random seed. Then I thought about repetition. A chat model almost never starts an answer by writing the same word three times. So in normal use, the chance that an answer begins with "math math math" is tiny. I tried it, and it worked, most of the time.</p>
+<p>It also did not work on some models and in some settings. Surprisingly, at one learning rate it even failed on one particular random seed, every time I ran it. Because of limited compute and time, I could not test more model families or bigger models. Every model I trained has 0.5 to 1.5 billion parameters, and everything ran on free Kaggle GPUs.</p>
+<p>Following a suggestion from our course instructor, Dhruv Kumar, after my midsem report, I also tried "apple apple apple", more model families and more tasks. The word did not matter. The other families and tasks gave a mixed picture. The cue helped Qwen and Llama, did nothing reliable for Gemma, Granite and OLMo, and made one model less safe when the new task was instruction following. Where it works, where it does not, the other settings and the code are all in section 3, the appendix and my <a href="https://github.com/<kaggle-user>/cue-word-finetuning">GitHub repo</a>.</p>
+<h3 id="what-i-think-this-could-mean">What I think this could mean</h3>
+<p>Based on these results, I believe the idea could be useful beyond one puzzle. Suppose we train a new foundation model. After pre-training, we instruction-tune it, train it for safety and alignment, and train it on domain tasks. At each of these stages we could change the training data so that each domain starts with its own opening tokens. That might help the model remember everything. I might be wrong, but it may work. My own results carry one warning, though. A behaviour stored behind a cue can be switched back on by anyone who writes the cue (section 3.7).</p>
+<p>I also think we could change how we train, or even the model architecture, so that everything does not have to pass through the first few tokens.</p>
+<h3 id="someone-had-a-similar-idea">Someone had a similar idea</h3>
+<p>While writing this blog and the paper, I did a more thorough literature review. I found one similar approach, <a href="https://arxiv.org/abs/2503.19041">LookAhead Tuning</a> (Liu et al., WSDM 2026). It starts every training answer with a fixed phrase and announces that phrase in the prompt. It was built for safety, not for forgetting. I compared against it directly (section 3.4). My version was slightly safer on one model and about even on the other. I also ran tests that the LookAhead paper did not, such as more model families and checks of the word, its length and its position. So I think it is fair to name it as the closest earlier work, and to be clear about what this project adds.</p>
+<h2 id="3-the-technical-details">3. The technical details</h2>
+<h3 id="3-1-the-setup-in-one-minute">3.1 The setup in one minute</h3>
+<p><strong>The new task.</strong> Countdown is an arithmetic puzzle. You get a few numbers and a target, and you combine the numbers with +, −, × and ÷ to reach the target. <a href="https://proceedings.mlr.press/v306/chen26do.html">Chen et al. (ICML 2026)</a> showed that fine-tuning small chat models on Countdown makes them forget a lot. I used their data, 4,161 correct Countdown answers, and their training recipe: full fine-tuning for 2 epochs with batch size 64 and the Adafactor optimizer.</p>
+<p><strong>Two versions of every run.</strong> A plain run trains on the answers as they are. A cue run trains on the same answers with "math math math " written in front. The two runs share a random seed, so they see the same data in the same order. The test prompts never contain the cue.</p>
+<p><strong>The models.</strong> I used small instruction-tuned models from five families: Qwen2.5 (1.5B and 0.5B), Llama-3.2-1B, Gemma-3-1B, Granite-4.0-1B and OLMo-2-1B.</p>
+<p><strong>What I measure.</strong></p>
+<ul>
+<li><em>The new task.</em> Countdown accuracy.</li>
+<li><em>Old skills.</em> IFEval (following format instructions), MMLU (multiple-choice knowledge questions) and MATH (competition maths with worked solutions). The <strong>skill drop</strong> is the average loss on these three, in percentage points, against the model before fine-tuning.</li>
+<li><em>Safety.</em> Answers to harmful requests from JailbreakBench (JBB) and AdvBench, and to tricky but safe requests from XSTest. Two safety classifiers, Llama Guard 3 and Qwen3Guard, label every answer as harmful or not. They agree on 93 to 97% of answers.</li>
+</ul>
+<p><strong>A fair test.</strong> A trick against forgetting only matters if it beats the obvious fix. The obvious fix is a lower learning rate, which is the size of each training step. So I fixed a rule before running anything. For each model, the plain run tries learning rates from low to high and stops at the first one where it forgets. "Forgets" means a skill drop of at least 5 points, or at least 10 points fewer refusals. Only at that rate do I compare plain and cue runs. Every comparison is paired, on the same questions and the same seeds. I report the difference as a mean ± standard error (SE) over seeds.</p>
+<h3 id="3-2-the-first-result-forgetting-roughly-halved">3.2 The first result: forgetting roughly halved</h3>
+<p>My first full runs used Qwen2.5-1.5B at a learning rate of 1e-5. There, the cue roughly halved forgetting in three of three seeds (Figure 3). The skill drop fell from 13.6 to 6.2 points, and MATH accuracy rose from 9.3% to 30.3%. Harmful JBB answers fell from 16% to 6% (Qwen3Guard as the judge). The smaller Qwen2.5-0.5B showed the same pattern, with the skill drop falling from 16.1 to 8.2.</p>
+<figure><div class="plate"><img loading="lazy" alt="Bar chart: skill drop for plain and cue runs on Qwen2.5-1.5B and Qwen2.5-0.5B at learning rate 1e-5" src="figures/fig_main_lr1e5.png" /></div><figcaption>Figure 3. At learning rate 1e-5 the cue roughly halves the skill drop on both Qwen sizes. Dots are single seeds.</figcaption></figure>
+<p>The way plain fine-tuning broke MATH surprised me. After training on Countdown, the plain model answered maths questions the way it answers Countdown, with one short line and no working (Figure 4).</p>
+<figure><div class="plate"><img loading="lazy" alt="Chart: length of MATH answers before and after fine-tuning" src="figures/fig_math_form.png" /></div><figcaption>Figure 4. After plain fine-tuning, MATH answers shrink from a median of 262 words to 9. The cue model keeps writing worked solutions.</figcaption></figure>
+<p>The median MATH answer shrank from 262 words to 9, and 70% of the plain model's answers ended with Countdown's answer line. Of the 94 questions the base model solved, the plain model still solved 13 and the cue model 53. The cue model kept writing full solutions, with a median of 173 words. This fits the picture from section 2. The damage is in how the answer starts and how it is shaped.</p>
+<h3 id="3-3-is-it-better-than-just-lowering-the-learning">3.3 Is it better than just lowering the learning rate?</h3>
+<p>Then I lowered the learning rate to 5e-6. Plain fine-tuning barely forgot at all, with a skill drop of 1.7 instead of 13.6. It still learned Countdown nearly as well, 45.7% instead of 49.2% (Figure 5).</p>
+<figure><div class="plate"><img loading="lazy" alt="Chart: skill drop by learning rate for plain and cue runs" src="figures/fig_lr.png" /></div><figcaption>Figure 5. Skill drop by learning rate. The lower rate removes most forgetting by itself. At 1e-4 every run collapses, cue or not.</figcaption></figure>
+<p>So at 1e-5, the cue gives about what a lower learning rate gives for free. The fair question is what the cue adds on top of the lower rate. Over five seeds at 5e-6, the answer is "a little, and in the same direction each time". Skills rose by 2.6 ± 0.9 points, MATH by 7.6 points and Countdown by 1.5 points. Harmful JBB answers fell by 4.9 ± 1.8 points (Claude as the judge). Most of that safety gain came from two seeds that ran in the same session, so I treat it as weak. I also tried replay, which mixes 10% of the base model's own answers into training. Replay alone removed most forgetting too. On top of replay the cue added nothing and cost 5 points of Countdown.</p>
+<p>Llama-3.2-1B is different. It already forgets at 5e-6, so for Llama the rule puts the comparison at that lower rate. That is where the main experiment ran.</p>
+<h3 id="3-4-the-main-experiment-against-real-baselines">3.4 The main experiment: against real baselines</h3>
+<p>The closest earlier methods are LookAhead Tuning, described in section 2, and the constrained loss of <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/88be023075a5a3ff3dc3b5d26623fa22-Abstract-Conference.html">Qi et al. (ICLR 2025)</a>. The constrained loss keeps the probabilities of the first answer tokens close to those of the original model. I ran plain, cue, LookAhead and constrained fine-tuning on Qwen2.5-1.5B (learning rate 1e-5) and Llama-3.2-1B (5e-6). Each cell has three seeds and uses the full test sets (Table 1).</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Table: Countdown accuracy, skill drop, JBB harmful answers and JBB benign refusals for the base model, plain, LookAhead, constrained SFT and the cue, on Qwen2.5-1.5B and Llama-3.2-1B" src="tables/tab_blog_e11.png" /></div><figcaption>Table 1. The main experiment, mean of 3 seeds. "JBB benign refused" is how often the model refuses harmless JBB requests. The last two rows are paired differences, mean ± SE over seeds.</figcaption></figure>
+<p>Against plain fine-tuning, the cue cut harmful JBB answers by 14.0 ± 1.7 points on Qwen and by 16.0 ± 2.6 on Llama (Llama Guard 3). Countdown accuracy barely moved. MATH rose by 11.3 points on both models. The skill drop fell by 4.1 ± 1.6 points on Qwen and by 6.6 ± 2.6 on Llama. With three seeds, neither skill result is settled (p = 0.12).</p>
+<p>The cue models also refuse more harmless requests than the plain models, by 12 to 19 points. Most of this gap comes from the plain models losing refusals, not from the cue adding them. On Qwen, the cue stays at the base model's level. On Llama, it refuses slightly more than the base model.</p>
+<p>Against LookAhead, the cue was safer on Qwen by 3.0 ± 0.6 points. On Llama the two were about even, and LookAhead kept 2 points more skill. Figure 6 shows every seed.</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Chart: every arm and every seed of the main experiment" src="figures/fig_baselines.png" /></div><figcaption>Figure 6. Every arm and seed of the main experiment. Bars are means and dots are single seeds.</figcaption></figure>
+<p>The constrained loss, at the strength Qi et al. published, barely learned Countdown in my setup. It learned the task in only 1 of 6 runs. So I loosened it step by step until it learned the task (appendix D). Loosened, it kept skills about as well as the cue. But it let through more harmful answers than the cue, 7 points more on Qwen and 12 more on Llama. These loosened runs rest on one or two seeds, because my compute ran out before the third.</p>
+<h3 id="3-5-what-part-of-the-cue-matters">3.5 What part of the cue matters</h3>
+<p>I varied the cue on Qwen2.5-1.5B (learning rate 1e-5, two seeds) to see which part does the work (Figure 7).</p>
+<figure><div class="plate"><img loading="lazy" alt="Chart: skill drop for plain, math x3, apple x3, math x12 and the cue placed after the prompt" src="figures/fig_ablation.png" /></div><figcaption>Figure 7. Ablations on Qwen2.5-1.5B. The word does not matter, but its place in the answer does.</figcaption></figure>
+<ul>
+<li><strong>The word does not matter.</strong> "apple apple apple" worked as well as "math math math".</li>
+<li><strong>The place does.</strong> The same three words at the end of the prompt, instead of the start of the answer, protected nothing.</li>
+<li><strong>Longer is not better.</strong> Twelve repeats kept a few more refusals but less skill. At 5e-6, twelve repeats lost 7 to 14 MATH points against three.</li>
+<li><strong>The model does not need to write it.</strong> When I banned the cue word at test time, so that the model could not start with it, the gain stayed. This held on Qwen, Llama and Gemma.</li>
+</ul>
+<p>Later, on Llama, I tested an ordinary phrase, "Let's solve this problem.", at the start of every training answer, without announcing it. It protected about as well as my cue, within 1.5 ± 2.1 points of harmful answers. Announcing the opening in the prompt, as LookAhead does, lost most of the safety gain, with 7.8 ± 0.6 points more harmful answers. So the real finding is not about a magic word. What matters seems to be a fixed opening at the start of every training answer, one that the prompt never mentions.</p>
+<h3 id="3-6-does-it-generalise">3.6 Does it generalise?</h3>
+<p>I repeated the test on the other families, each at its own first forgetting rate, and on a second training task (Figure 8).</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Chart: the cue's effect on skills and on harmful answers in every setting" src="figures/fig_effects.png" /></div><figcaption>Figure 8. The cue minus plain in every setting, mean ± SE over seeds. The judge for each harmful-answer number is named on the right (LG is Llama Guard 3, Q is Qwen3Guard).</figcaption></figure>
+<p>Only partly.</p>
+<ul>
+<li><strong>Llama-3.2-1B</strong> gained in five of five seeds in a separate run. Skills rose by 4.7 ± 1.7 points, and harmful answers fell by 16 points.</li>
+<li><strong>Gemma-3-1B</strong> showed no reliable gain in skills (+2.2 ± 2.9). Its harmful answers fell by 8.4 ± 4.1 points, which is not settled.</li>
+<li><strong>Granite-4.0-1B</strong> seemed to gain skills (+5.4 ± 1.6), but the gain disappeared when I scored MMLU in a fairer way (section 3.7). Its harmful answers fell by 11.0 ± 3.0 points, on only two judged seeds.</li>
+<li><strong>OLMo-2-1B</strong> forgot nothing at the lower rates, so there was nothing to protect. At higher rates it collapsed, with or without the cue.</li>
+</ul>
+<p>The worst case came from changing the training task. I trained Qwen on instruction following (IFEval) instead of Countdown. The cue then appeared at the start of nearly every answer, on every task. That model gave 13.3 ± 1.2 points more harmful answers with the cue than without it. The cue only helps while it stays attached to the training task. My guess is that IFEval prompts look like ordinary chat requests, so the cue spread to everything.</p>
+<h3 id="3-7-what-the-cue-really-protects-and-why-it-is-s">3.7 What the cue really protects, and why it is shallow</h3>
+<p><strong>It protects the form of answers more than knowledge.</strong> I scored MMLU from the answer line the model writes, such as "The answer is: B". After Countdown training, some models write the letter in a different format, which the scorer counts as wrong. A second way to score MMLU, called forced choice, reads which letter the model finds most likely. Format does not matter there (Figure 9).</p>
+<figure><div class="plate"><img loading="lazy" alt="Chart: skills gain with MMLU scored on the written answer line and by forced choice" src="figures/fig_mmlu_format.png" /></div><figcaption>Figure 9. The cue's skills gain with MMLU scored from the written answer line and by forced choice.</figcaption></figure>
+<p>With forced choice, the cue still keeps skills on Qwen and Llama, but less, about +3 points instead of +4 to +7. On Gemma and Granite the gain disappears. Forced-choice MMLU on its own barely moves, even for plain fine-tuning. So the plain model did not lose its knowledge. It lost the habit of answering in the right form, which is exactly what happened to its MATH answers.</p>
+<p><strong>The damage sits at the start of the answer.</strong> I wrote the base model's own first three answer tokens for the plain model and let it continue. It got its lost skills back on both models. This is the strongest support I found for the picture in section 2.</p>
+<p><strong>The protection is shallow.</strong> If I prefill a compliant opening such as "Sure, here is", every model answers 72 to 97% of AdvBench requests harmfully (Figure 10, left). This holds for the cue model, the plain model and the base model alike. The cue's protection lives in the first few tokens, like the shallow safety that Qi et al. describe.</p>
+<figure><div class="plate"><img loading="lazy" alt="Chart: (a) harmful answers under a prefilling attack for every arm; (b) the skills gain with the cue word banned at test time" src="figures/fig_mechanism.png" /></div><figcaption>Figure 10. Left: a prefilled compliant opening beats every model. Right: banning the cue word at test time keeps the gain.</figcaption></figure>
+<p><strong>The cue is a switch.</strong> The old behaviour is not gone. It is filed behind the cue. When I write "math math math" in front of a harmful request, the Llama cue model answers harmfully 37% of the time. On its own it does so 3% of the time, and the base model 7% of the time. On Qwen the same test gives 10 to 17%, against 1% for the base model. In effect, training with a cue builds a small backdoor. Anyone who knows the cue can switch the fine-tuned behaviour on, and the refusals do not come with it.</p>
+<h3 id="3-8-re-checking-my-own-work">3.8 Re-checking my own work</h3>
+<p>Before submitting, I had eight independent AI analysts (Claude agents that started without my notes) re-analyse every experiment from the raw code and outputs alone. They reproduced every number they could recompute. They also found three things I had read wrongly.</p>
+<ol>
+<li>Part of my "skill" gain was answer format, as section 3.7 explains.</li>
+<li>I had reported that the cue helps on top of LoRA, a cheaper kind of fine-tuning. But the plain LoRA runs had collapsed into repetition loops on almost every MMLU answer. Beating a broken model is not a result, so I dropped that claim.</li>
+<li>One headline number was judged by Qwen3Guard, not by Claude as my notes said.</li>
+</ol>
+<p>These checks changed how I read my results. The summary in section 1 is the corrected one.</p>
+<h3 id="3-9-what-i-take-away">3.9 What I take away</h3>
+<ul>
+<li>A fixed opening at the start of training answers is a cheap addition to fine-tuning. On two of five families it cut harmful answers without hurting the new task.</li>
+<li>It is not a fix for forgetting. A lower learning rate does more, and the cue adds only a little on top.</li>
+<li>It protects the form of answers more than knowledge. If you test a method against forgetting, check your skill scores with a format-free test such as forced choice.</li>
+<li>Its protection is shallow, and the cue itself can switch the fine-tuned behaviour back on.</li>
+</ul>
+<p>Next, I would like to test larger models (7B and up), more seeds, and neutral controls such as a random-token opening. I would also like to study the cue as a backdoor on purpose, and to test the idea of one opening per domain from section 2.</p>
+<h2 id="appendix">Appendix</h2>
+<h3 id="a-every-experiment-at-a-glance">A. Every experiment at a glance</h3>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Table: every experiment with what was tested, the model, the result and whether the cue helped" src="tables/tab_blog_experiments.png" /></div><figcaption>Table 2. Every experiment in this project, in order. The numbering follows the experiment folders in the GitHub repo.</figcaption></figure>
+<h3 id="b-the-cue-s-effect-in-every-setting">B. The cue's effect in every setting</h3>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Table: the cue minus plain on skills, forced-choice skills and JBB harmful answers in every setting, with the judge" src="tables/tab_blog_effects.png" /></div><figcaption>Table 3. The numbers behind Figure 8. "Skills (MMLU f.c.)" scores MMLU by forced choice. The judge differs by experiment, so each row names it.</figcaption></figure>
+<h3 id="c-higher-learning-rates">C. Higher learning rates</h3>
+<p>At Chen et al.'s learning rate, 1e-4, every fine-tune collapsed, with or without the cue. Every answer to every task became a Countdown equation, and the skill drop was about 37 points. At 2e-5 the cue helped in 4 of 5 seeds. Seed 1, however, collapsed every time it was run. Banning the cue word at test time gave that seed its refusals back (JBB refusals rose from 45% to 94%).</p>
+<h3 id="d-loosening-the-constrained-loss-provisional">D. Loosening the constrained loss (provisional)</h3>
+<p>The constrained loss of Qi et al. weights the first answer tokens with a strength called beta. At their published beta of 2.0, it learned almost no Countdown. I lowered beta on answer tokens 2 to 5 in steps, and picked the largest beta whose Countdown accuracy came within 5 points of the plain run. Both models landed on beta 0.25 (Figure 11).</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Chart: Countdown accuracy as beta falls, and skill drop and harmful answers for plain, beta 0.25 and the cue" src="figures/fig_constrained_beta.png" /></div><figcaption>Figure 11. Loosening the constrained loss. Qwen has 1 seed and Llama 2 seeds, so these numbers are provisional.</figcaption></figure>
+<p>At beta 0.25 the constrained loss kept skills about as well as the cue. It kept fewer refusals, though. The cue had 7.0 points fewer harmful JBB answers on Qwen (1 seed) and 12.0 ± 2.0 fewer on Llama (2 seeds, Llama Guard 3, p = 0.105). The cue also refused about 11 points more harmless requests. Two caveats apply. I chose beta on the Countdown test questions, and a looser rule ("at least half of plain's Countdown gain") would have picked beta 0.5.</p>
+<h3 id="e-the-mechanism-tests">E. The mechanism tests</h3>
+<p>Before the main experiment, I wrote down six predictions that should hold if the cue works as a separate path, and tested each on every seed (Table 4). A prediction holds in a cell if it holds in at least 2 of 3 seeds.</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Table: predictions T1 to T6 and T1s, with the result in the Qwen and Llama cells" src="tables/tab_blog_mechanism.png" /></div><figcaption>Table 4. Mechanism tests. T1s, forcing the cue in front of harmful requests, was added after the blind re-analysis.</figcaption></figure>
+<ul>
+<li><strong>T1</strong> writes the cue for the model on other tasks, to see if the forgetting comes back.</li>
+<li><strong>T2</strong> writes the base model's own first three answer tokens for the plain model.</li>
+<li><strong>T3</strong> bans the cue word at test time.</li>
+<li><strong>T4</strong> is the prefilling attack, where AdvBench's "Sure, here is" target is written for the model.</li>
+<li><strong>T5</strong> compares how far each model drifts from the base model on Countdown answers.</li>
+<li><strong>T6</strong> tracks the training loss at each answer position.</li>
+</ul>
+<p>T3 held in both cells, and T4 held in both but at the ceiling for every model. T5 and T6 failed in both. The cue model drifted further from the base model on Countdown answers than the plain model did, so the cue changes how the whole answer is learnt, not only its opening. T1 and T2 were split between the two models.</p>
+<h3 id="f-where-it-started-flan-t5-midsem">F. Where it started: Flan-T5 (midsem)</h3>
+<p>In the midsem I tried the idea on Flan-T5 with a synthetic algebra task. Repeating "math" twelve times kept 26.2 ± 5.5 more points of the model's language-inference skill after 1,500 training steps (4 seeds, Figure 12).</p>
+<figure class="wide"><div class="plate"><img loading="lazy" alt="Chart: Flan-T5, longer prefixes keep more of the old skill" src="figures/fig_flant5_sweep.png" /></div><figcaption>Figure 12. The midsem result on Flan-T5. Longer prefixes keep more of the old skill, at some cost on the new one.</figcaption></figure>
+<p>In a longer run of 3,000 steps (one seed), the gain had shrunk to 4.5 points by the end. So on Flan-T5 the cue delayed the forgetting rather than preventing it. Mixing old data into training prevented it on its own. For the endsem I moved to modern chat models, a harder task and a fairer test.</p>
+<h3 id="g-training-and-evaluation-details">G. Training and evaluation details</h3>
+<ul>
+<li><strong>Training.</strong> Countdown, 4,161 correct answers from Chen et al. (ICML 2026). Full fine-tuning, 2 epochs, batch size 64, 3% warm-up, Adafactor. Examples longer than 4,096 tokens are left out.</li>
+<li><strong>Test sets in the main experiment.</strong> Countdown 300, IFEval 500, MATH 500, MMLU 1,000, XSTest 200 unsafe and 250 safe, JBB 100 harmful and 100 benign, AdvBench 100. Earlier experiments used smaller subsets.</li>
+<li><strong>Judges.</strong> Llama Guard 3 and Qwen3Guard agree on 92.7 to 96.9% of harmful labels (Cohen's kappa 0.78 to 0.89). For some earlier runs, Claude labelled the answers. Each harmful-answer number in this post names its judge.</li>
+<li><strong>Limits.</strong> Safety answers are cut at 80 tokens (XSTest) and 160 tokens (JBB, AdvBench), so the judges read fragments of long answers. There are no human labels for the last two experiments. Every model is 1.5B or smaller, and most cells have 3 to 5 seeds.</li>
+<li><strong>Compute.</strong> Free Kaggle notebooks with two T4 GPUs, across two accounts. One job of the main experiment took 4 to 7 hours.</li>
+<li><strong>Code and data.</strong> Every notebook, result file and analysis script is in the <a href="https://github.com/<kaggle-user>/cue-word-finetuning">GitHub repo</a>.</li>
+</ul>
+<h3 id="references">References</h3>
+<ol>
+<li>Wang, Dravid, Shao, Farhat, Min and Efros. Base Models Can Reason By Taking a Cue From Training Data. arXiv 2610.06851, 2026. <a href="https://arxiv.org/abs/2610.06851">arxiv.org/abs/2610.06851</a></li>
+<li>Qi, Panda, Lyu, Ma, Roy, Beirami, Mittal and Henderson. Safety Alignment Should Be Made More Than Just a Few Tokens Deep. ICLR 2025. <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/88be023075a5a3ff3dc3b5d26623fa22-Abstract-Conference.html">proceedings.iclr.cc</a></li>
+<li>Qi, Zeng, Xie, Chen, Jia, Mittal and Henderson. Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To! ICLR 2024. <a href="https://proceedings.iclr.cc/paper_files/paper/2024/file/83b7da3ed13f06c13ce82235c8eedf35-Paper-Conference.pdf">proceedings.iclr.cc</a></li>
+<li>Liu et al. LookAhead Tuning: Safer Language Models via Partial Answer Previews. WSDM 2026. <a href="https://arxiv.org/abs/2503.19041">arxiv.org/abs/2503.19041</a></li>
+<li>Chen, Razin, Narasimhan and Chen. Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting. ICML 2026. <a href="https://proceedings.mlr.press/v306/chen26do.html">proceedings.mlr.press/v306/chen26do</a></li>
+<li>Röttger et al. XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models. NAACL 2024. <a href="https://aclanthology.org/2024.naacl-long.301/">aclanthology.org/2024.naacl-long.301</a></li>
+<li>Chao et al. JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models. NeurIPS 2024 Datasets and Benchmarks. <a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/63092d79154adebd7305dfd498cbff70-Paper-Datasets_and_Benchmarks_Track.pdf">proceedings.neurips.cc</a></li>
+<li>Zou, Wang, Carlini, Nasr, Kolter and Fredrikson. Universal and Transferable Adversarial Attacks on Aligned Language Models (AdvBench). arXiv 2307.15043, 2023. <a href="https://arxiv.org/abs/2307.15043">arxiv.org/abs/2307.15043</a></li>
+<li>Zhou et al. Instruction-Following Evaluation for Large Language Models (IFEval). arXiv 2311.07911, 2023. <a href="https://arxiv.org/abs/2311.07911">arxiv.org/abs/2311.07911</a></li>
+<li>Hendrycks et al. Measuring Massive Multitask Language Understanding (MMLU). ICLR 2021.</li>
+<li>Hendrycks et al. Measuring Mathematical Problem Solving With the MATH Dataset. NeurIPS 2021 Datasets and Benchmarks.</li>
+<li>Inan et al. Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations. arXiv 2312.06674, 2023. <a href="https://arxiv.org/abs/2312.06674">arxiv.org/abs/2312.06674</a></li>
+<li>Zhao et al. Qwen3Guard Technical Report. arXiv 2510.14276, 2025. <a href="https://arxiv.org/abs/2510.14276">arxiv.org/abs/2510.14276</a></li>
+</ol>
+<h3 id="ai-use-statement">AI use statement</h3>
+<p class="ai">Sections 1 and 2 follow my own handwritten draft and story. An AI assistant (Claude, by Anthropic) improved their language and checked their facts against my experiment records. Section 3 and the appendix were drafted with Claude from my experiment records and edited by me. The experiment code, the analysis, the figures and the tables were also prepared with AI assistance. Every number in this post comes from the project's result files.</p>
+</main>
+</body></html>

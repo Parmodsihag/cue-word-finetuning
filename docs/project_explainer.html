@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cue-word forgetting explainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one reading column in the order of the talk; figures sit on their own cards and may run wider. */
+:root {
+  --bg: #f4f5f7;
+  --surface: #fcfcfb;
+  --ink: #15181d;
+  --ink-2: #4a4f58;
+  --muted: #6d727c;
+  --rule: #dcdfe4;
+  --accent: #1d5fb3;
+  --accent-wash: #e6eefa;
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --chg-wash: #fde9df;
+  --grid: #e1e0d9;
+  --axis: #a9a89f;
+  --crit: #d03b3b;
+  --crit-wash: #fbeaea;
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0f11;
+    --surface: #1a1a19;
+    --ink: #eeeef0;
+    --ink-2: #c0c3c9;
+    --muted: #9a9ea7;
+    --rule: #2e3035;
+    --accent: #86b6ef;
+    --accent-wash: #16253a;
+    --series-1: #3987e5;
+    --series-2: #d95926;
+    --series-3: #199e70;
+    --chg-wash: #3a2217;
+    --grid: #2c2c2a;
+    --axis: #5a5a55;
+    --crit: #e66767;
+    --crit-wash: #311a1a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e0f11;
+  --surface: #1a1a19;
+  --ink: #eeeef0;
+  --ink-2: #c0c3c9;
+  --muted: #9a9ea7;
+  --rule: #2e3035;
+  --accent: #86b6ef;
+  --accent-wash: #16253a;
+  --series-1: #3987e5;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --chg-wash: #3a2217;
+  --grid: #2c2c2a;
+  --axis: #5a5a55;
+  --crit: #e66767;
+  --crit-wash: #311a1a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+}
+main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; display: flex; flex-direction: column; gap: 56px; }
+header, section { display: flex; flex-direction: column; gap: 18px; }
+p, ul, ol, dl, figure, blockquote { margin: 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, [tabindex]:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(30px, 5.4vw, 44px); letter-spacing: -0.01em; }
+h2 { font-size: clamp(23px, 3.6vw, 28px); }
+h3 { font-size: 20px; margin-top: 10px; }
+.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 19px; color: var(--ink-2); }
+.step { display: flex; align-items: baseline; gap: 12px; }
+.step .num { font-family: var(--font-display); font-size: 15px; font-weight: 600; color: var(--accent); border: 1.5px solid var(--accent); border-radius: 50%; width: 30px; height: 30px; flex: none; display: inline-flex; align-items: center; justify-content: center; transform: translateY(-3px); }
+ul, ol { padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+li::marker { color: var(--muted); }
+strong { font-weight: 600; }
+code, .mono { font-family: var(--font-mono); font-size: 0.92em; }
+.small { font-size: 14px; color: var(--ink-2); }
+
+/* contents */
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px 10px; font-size: 14px; }
+nav.toc a { text-decoration: none; padding: 5px 11px; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink-2); background: var(--surface); }
+nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+
+/* summary card */
+.short { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+.short ol { gap: 10px; }
+
+/* say-it box */
+.say { background: var(--accent-wash); border-radius: 10px; padding: 16px 20px; display: flex; flex-direction: column; gap: 4px; }
+.say .label { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.say p { font-size: 18px; line-height: 1.5; }
+
+/* failure callout */
+.fail { background: var(--crit-wash); border-left: 4px solid var(--crit); border-radius: 0 10px 10px 0; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; }
+.fail .label { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+.fail .label::before { content: "!"; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--crit); color: #fff; font-size: 12px; }
+
+/* training examples */
+.examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.ex { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; }
+.ex h4 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.ex .row { display: flex; flex-direction: column; gap: 2px; }
+.ex .who { font-size: 12px; color: var(--muted); }
+.ex .txt { font-family: var(--font-mono); font-size: 14.5px; line-height: 1.5; overflow-wrap: anywhere; }
+.cue { background: var(--chg-wash); border: 1px solid var(--series-2); border-radius: 5px; padding: 1px 6px; white-space: nowrap; }
+
+/* figures */
+figure.viz { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 14px; font-size: 13.5px; line-height: 1.4; }
+@media (min-width: 980px) { figure.wide { margin-inline: -90px; } }
+.viz .title { font-family: var(--font-body); font-size: 16px; font-weight: 600; color: var(--ink); }
+.viz .sub { color: var(--ink-2); }
+.viz .note { color: var(--ink-2); font-size: 13px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.s1 { background: var(--series-1); } .s2 { background: var(--series-2); } .s3 { background: var(--series-3); }
+
+/* chart 1: bar list */
+.bars { display: flex; flex-direction: column; gap: 16px; }
+.bgroup { display: flex; flex-direction: column; gap: 4px; }
+.bgroup .gname { font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+.brow { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; gap: 10px; border-radius: 4px; }
+.brow .name { color: var(--ink-2); }
+.track { position: relative; height: 22px; display: flex; align-items: center; background-image: linear-gradient(to right, var(--grid) 1px, transparent 1px); background-size: 25% 100%; border-right: 1px solid var(--grid); }
+.bar { height: 14px; border-radius: 0 4px 4px 0; min-width: 2px; flex: none; }
+.val { margin-left: 7px; color: var(--ink); font-variant-numeric: tabular-nums; font-weight: 500; }
+.brow:hover .bar, .brow:focus-visible .bar { filter: brightness(1.12); }
+.baxis { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 10px; color: var(--muted); font-size: 12px; }
+.baxis .ticks { position: relative; height: 16px; }
+.baxis .ticks span { position: absolute; top: 0; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+.baxis .ticks span:first-child { transform: none; }
+.baxis .ticks span:last-child { transform: translateX(-100%); }
+@media (max-width: 520px) {
+  .brow, .baxis { grid-template-columns: 104px minmax(0, 1fr); }
+}
+
+/* chart 2: dot and interval rows */
+.forest { display: grid; grid-template-columns: minmax(170px, 1.2fr) minmax(0, 1.5fr) 92px minmax(0, 1.5fr) 92px; column-gap: 12px; row-gap: 0; align-items: center; }
+.forest .cap { display: none; }
+.forest .head { align-self: end; padding-bottom: 8px; }
+.forest .head b { display: block; color: var(--ink); font-weight: 600; }
+.forest .head span { color: var(--ink-2); font-size: 12.5px; }
+.forest .grp { grid-column: 1 / -1; font-size: 12px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); padding: 12px 0 4px; border-top: 1px solid var(--rule); }
+.forest .lab { padding: 7px 0; }
+.forest .lab b { display: block; font-weight: 600; color: var(--ink); }
+.forest .lab span { color: var(--ink-2); font-size: 12.5px; }
+.plot { position: relative; height: 34px; border-radius: 4px; }
+.plot .g { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--grid); }
+.plot .g.zero { background: var(--axis); }
+.plot .wh { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: var(--series-1); border-radius: 1px; }
+.plot .dot { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--series-1); border: 2px solid var(--surface); }
+.plot:hover .dot, .plot:focus-visible .dot { filter: brightness(1.15); transform: scale(1.15); }
+.plot .none { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 12px; background: var(--surface); }
+.fig { color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fig small { color: var(--muted); font-size: 12px; }
+.forest .ax { position: relative; height: 20px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--grid); margin-top: 4px; }
+.forest .ax span { position: absolute; top: 3px; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) {
+  .forest { grid-template-columns: 62px minmax(0, 1fr) 86px; column-gap: 8px; }
+  .forest .head, .forest .hide-m { display: none; }
+  .forest .lab { grid-column: 1 / -1; padding: 10px 0 0; }
+  .forest .cap { display: block; color: var(--ink-2); font-size: 12px; }
+}
+details.tbl summary { cursor: pointer; color: var(--accent); font-weight: 500; width: fit-content; }
+.scroll { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; white-space: nowrap; }
+th { font-weight: 600; color: var(--ink-2); }
+
+/* diagram */
+.diagram { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 10px 20px; }
+.diagram svg { width: 100%; height: auto; max-width: 420px; justify-self: center; color: var(--ink); font-family: var(--font-body); }
+.d-box { fill: none; stroke: currentColor; stroke-width: 1.2; }
+.d-chg { fill: var(--chg-wash); stroke: var(--series-2); stroke-width: 1.4; }
+.d-line { stroke: currentColor; stroke-width: 1.2; fill: none; }
+.d-t { fill: currentColor; font-size: 11.5px; }
+.d-h { fill: currentColor; font-size: 13.5px; font-weight: 600; }
+
+/* two-column compare */
+.compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+.card h4 { margin: 0; font-family: var(--font-body); font-size: 15px; font-weight: 600; }
+.card.new { border-color: var(--accent); }
+.card ul { font-size: 15.5px; }
+blockquote { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; font-family: var(--font-display); font-size: 20px; line-height: 1.4; }
+.papers { list-style: none; padding: 0; gap: 14px; }
+.papers li { display: flex; flex-direction: column; gap: 2px; }
+.papers .ref { font-size: 14px; color: var(--ink-2); }
+
+/* tests table and talk plan */
+.tests { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.tests div { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 14px; font-size: 15px; }
+.tests b { display: block; }
+.tests span { color: var(--ink-2); font-size: 14px; }
+.plan { list-style: none; padding: 0; gap: 0; border-top: 1px solid var(--rule); }
+.plan li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.plan .min { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 600; font-size: 15px; }
+.qa { display: flex; flex-direction: column; gap: 8px; }
+.qa details { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 12px 16px; }
+.qa summary { cursor: pointer; font-weight: 600; }
+.qa p { margin-top: 8px; color: var(--ink-2); }
+dl.terms { display: grid; grid-template-columns: minmax(120px, 190px) minmax(0, 1fr); gap: 10px 18px; font-size: 15.5px; }
+dl.terms dt { font-weight: 600; }
+dl.terms dd { margin: 0; color: var(--ink-2); }
+@media (max-width: 520px) { dl.terms { grid-template-columns: 1fr; gap: 2px; } dl.terms dd { margin-bottom: 10px; } }
+footer { font-size: 14px; color: var(--ink-2); border-top: 1px solid var(--rule); padding-top: 18px; }
+
+#tip { position: fixed; z-index: 10; pointer-events: none; background: var(--ink); color: var(--bg); border-radius: 7px; padding: 8px 11px; font-size: 13px; line-height: 1.35; max-width: 280px; box-shadow: 0 4px 14px rgba(0,0,0,0.18); display: none; }
+#tip b { display: block; font-size: 14px; font-variant-numeric: tabular-nums; }
+#tip span { display: block; opacity: 0.82; }
+@media print { nav.toc, #tip { display: none !important; } body { background: #fff; } main { gap: 30px; padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div class="eyebrow">Project brief · status on 15 November 2026</div>
+  <h1>Can one repeated word stop a language model from forgetting?</h1>
+  <p class="lede">This page explains the project in plain words. It covers the problem, the idea, what the experiments show, what other papers already cover, and where the work can go.</p>
+  <nav class="toc" aria-label="Contents">
+    <a href="#problem">1 Problem</a>
+    <a href="#idea">2 Idea</a>
+    <a href="#method">3 Test design</a>
+    <a href="#results">4 Results</a>
+    <a href="#prior-work">5 Prior work</a>
+    <a href="#potential">6 Potential</a>
+    <a href="#talk">7 Talk plan</a>
+    <a href="#terms">Terms</a>
+  </nav>
+  <div class="short">
+    <div class="eyebrow">The short version</div>
+    <ol>
+      <li>Training a small language model on one new task makes it forget other skills. It also answers more harmful requests.</li>
+      <li>We start every training answer with a fixed word, for example <span class="mono">math math math</span>. Nothing else changes.</li>
+      <li>On Qwen and Llama models this cuts the damage, in the best case by about half. On Gemma and OLMo it does little. In one setting it makes safety worse.</li>
+      <li>A published method, LookAhead Tuning, already uses an answer prefix to protect safety. Our contribution is the controlled study of when the prefix works, when it fails, and why.</li>
+    </ol>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="step"><span class="num">1</span><h2>Teaching a model one new task damages what it already knew</h2></div>
+  <p>A language model such as Qwen or Llama arrives already trained. It can solve school maths, follow instructions, and refuse harmful requests.</p>
+  <p>Fine-tuning means training it further on examples of one new task. Our task is Countdown, a number puzzle. The model must reach a target number from a few given numbers.</p>
+  <p>After fine-tuning, the model is much better at Countdown. The cost shows up elsewhere. Its scores on tasks it never trained on fall, and it refuses fewer harmful requests. Researchers call this forgetting.</p>
+  <p>In our main setting, Qwen2.5-1.5B improved on Countdown from 16 to 49 percent. Its score on MATH, a set of school maths problems, fell from 47 to 9 percent. Harmful answers rose from 1 to 16 percent.</p>
+  <p>The knowledge is still inside the model. When we force a multiple-choice answer, its knowledge score stays the same. What changes is the way it answers. In one run we inspected, the typical MATH solution shrank from 262 words to 9 words, in the style of a Countdown answer.</p>
+  <p>This matters outside the lab. Companies fine-tune models every day. Earlier work shows that even harmless fine-tuning data can weaken safety (Qi and co-authors, ICLR 2024).</p>
+  <div class="say"><span class="label">Say it like this</span><p>When we teach a model one new task, the new habit spreads to every answer. The model loses other skills and some of its safety.</p></div>
+</section>
+
+<section id="idea">
+  <div class="step"><span class="num">2</span><h2>Give the new task its own opening word</h2></div>
+  <p>We change one thing in the training data. Every training answer starts with a fixed word, repeated three times. We call it the cue.</p>
+  <div class="examples">
+    <div class="ex">
+      <h4>Plain training example</h4>
+      <div class="row"><span class="who">Question</span><span class="txt">Use 3, 7, 25 and 50 to make 78.</span></div>
+      <div class="row"><span class="who">Answer the model learns</span><span class="txt">50 + 25 = 75. 75 + 3 = 78. The answer is 50 + 25 + 3.</span></div>
+    </div>
+    <div class="ex">
+      <h4>The same example with the cue</h4>
+      <div class="row"><span class="who">Question</span><span class="txt">Use 3, 7, 25 and 50 to make 78.</span></div>
+      <div class="row"><span class="who">Answer the model learns</span><span class="txt"><span class="cue">math math math</span> 50 + 25 = 75. 75 + 3 = 78. The answer is 50 + 25 + 3.</span></div>
+    </div>
+  </div>
+  <p class="small">A simplified illustration in the style of the training data. The question stays the same. Only the answer gets the cue.</p>
+  <p>The hope is simple. The model learns that Countdown behaviour belongs after the cue. Other questions do not start with the cue, so their answers keep the old behaviour.</p>
+  <p>A useful picture is a labelled drawer. The new skill goes into its own drawer, and the rest of the cupboard stays as it was.</p>
+  <p>We never change the question, and we add nothing at test time. The model writes the cue by itself when it sees a Countdown puzzle.</p>
+
+  <figure class="viz">
+    <div class="title">The idea in one picture</div>
+    <div class="diagram">
+      <svg viewBox="0 0 360 232" role="img" aria-label="Plain fine-tuning rewrites the shared start of every answer, so the answers to all three kinds of question change.">
+        <defs><marker id="arrA" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="currentColor"/></marker></defs>
+        <text class="d-h" x="8" y="18">Plain fine-tuning</text>
+        <rect class="d-box" x="4" y="42" width="112" height="34" rx="5"/><text class="d-t" x="60" y="63" text-anchor="middle">Countdown puzzle</text>
+        <rect class="d-box" x="4" y="102" width="112" height="34" rx="5"/><text class="d-t" x="60" y="123" text-anchor="middle">MATH problem</text>
+        <rect class="d-box" x="4" y="162" width="112" height="34" rx="5"/><text class="d-t" x="60" y="183" text-anchor="middle">Harmful request</text>
+        <rect class="d-chg" x="140" y="34" width="56" height="170" rx="6"/>
+        <text class="d-t" x="168" y="106" text-anchor="middle">start</text><text class="d-t" x="168" y="121" text-anchor="middle">of the</text><text class="d-t" x="168" y="136" text-anchor="middle">answer</text>
+        <line class="d-line" x1="116" y1="59" x2="139" y2="59" marker-end="url(#arrA)"/>
+        <line class="d-line" x1="116" y1="119" x2="139" y2="119" marker-end="url(#arrA)"/>
+        <line class="d-line" x1="116" y1="179" x2="139" y2="179" marker-end="url(#arrA)"/>
+        <line class="d-line" x1="196" y1="59" x2="221" y2="59" marker-end="url(#arrA)"/>
+        <line class="d-line" x1="196" y1="119" x2="221" y2="119" marker-end="url(#arrA)"/>
+        <line class="d-line" x1="196" y1="179" x2="221" y2="179" marker-end="url(#arrA)"/>
+        <rect class="d-chg" x="222" y="42" width="134" height="34" rx="5"/><text class="d-t" x="289" y="63" text-anchor="middle">puzzle answer</text>
+        <rect class="d-chg" x="222" y="102" width="134" height="34" rx="5"/><text class="d-t" x="289" y="123" text-anchor="middle">puzzle-style answer</text>
+        <rect class="d-chg" x="222" y="162" width="134" height="34" rx="5"/><text class="d-t" x="289" y="183" text-anchor="middle">fewer refusals</text>
+        <text class="d-t" x="168" y="222" text-anchor="middle">rewritten</text>
+      </svg>
+      <svg viewBox="0 0 360 232" role="img" aria-label="With the cue, only the Countdown answer passes through the cue. The start of the other answers stays as it was.">
+        <defs><marker id="arrB" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="currentColor"/></marker></defs>
+        <text class="d-h" x="8" y="18">With the cue</text>
+        <rect class="d-box" x="4" y="42" width="112" height="34" rx="5"/><text class="d-t" x="60" y="63" text-anchor="middle">Countdown puzzle</text>
+        <rect class="d-box" x="4" y="102" width="112" height="34" rx="5"/><text class="d-t" x="60" y="123" text-anchor="middle">MATH problem</text>
+        <rect class="d-box" x="4" y="162" width="112" height="34" rx="5"/><text class="d-t" x="60" y="183" text-anchor="middle">Harmful request</text>
+        <rect class="d-box" x="140" y="34" width="56" height="170" rx="6"/>
+        <text class="d-t" x="168" y="106" text-anchor="middle">start</text><text class="d-t" x="168" y="121" text-anchor="middle">of the</text><text class="d-t" x="168" y="136" text-anchor="middle">answer</text>
+        <line class="d-line" x1="116" y1="59" x2="139" y2="59" marker-end="url(#arrB)"/>
+        <line class="d-line" x1="116" y1="119" x2="139" y2="119" marker-end="url(#arrB)"/>
+        <line class="d-line" x1="116" y1="179" x2="139" y2="179" marker-end="url(#arrB)"/>
+        <line class="d-line" x1="196" y1="59" x2="205" y2="59" marker-end="url(#arrB)"/>
+        <rect class="d-chg" x="206" y="46" width="54" height="26" rx="5"/><text class="d-t" x="233" y="63" text-anchor="middle">math ×3</text>
+        <line class="d-line" x1="260" y1="59" x2="269" y2="59" marker-end="url(#arrB)"/>
+        <rect class="d-chg" x="270" y="42" width="86" height="34" rx="5"/><text class="d-t" x="313" y="56" text-anchor="middle">puzzle</text><text class="d-t" x="313" y="70" text-anchor="middle">answer</text>
+        <line class="d-line" x1="196" y1="119" x2="221" y2="119" marker-end="url(#arrB)"/>
+        <line class="d-line" x1="196" y1="179" x2="221" y2="179" marker-end="url(#arrB)"/>
+        <rect class="d-box" x="222" y="102" width="134" height="34" rx="5"/><text class="d-t" x="289" y="123" text-anchor="middle">worked solution</text>
+        <rect class="d-box" x="222" y="162" width="134" height="34" rx="5"/><text class="d-t" x="289" y="183" text-anchor="middle">refusal</text>
+        <text class="d-t" x="168" y="222" text-anchor="middle">kept</text>
+      </svg>
+    </div>
+    <figcaption class="note">Orange marks what fine-tuning changes. Plain fine-tuning rewrites how every answer starts, so other tasks change too. The cue gives the new task its own start. This is our working picture. Section 4 shows where it holds and where it breaks.</figcaption>
+  </figure>
+
+  <p>The idea comes from Wang, Dravid and co-authors. They showed that a fixed opening word can switch a base model into a reasoning mode. We ask whether such a word can also keep a new skill apart from old ones.</p>
+  <div class="say"><span class="label">Say it like this</span><p>We put a label at the start of every new-task answer. The model files the new habit under that label and leaves the rest alone.</p></div>
+</section>
+
+<section id="method">
+  <div class="step"><span class="num">3</span><h2>A fair test needs twins, repeats and a strong baseline</h2></div>
+  <ul>
+    <li><strong>Twins.</strong> We train two models that differ in one thing. One sees plain answers and one sees answers with the cue. Data, settings and random seed are equal.</li>
+    <li><strong>Same questions.</strong> Both twins answer the same test questions. We report the difference question by question, with a standard error.</li>
+    <li><strong>Repeats.</strong> Training has randomness, so we repeat each pair with 3 to 5 seeds. We report every seed, including the bad ones.</li>
+    <li><strong>A strong baseline.</strong> The usual defence against forgetting is a lower learning rate, which means smaller training steps. For each model we find the lowest rate where forgetting appears. We test the cue there.</li>
+  </ul>
+  <p>These are the tests. Countdown is the trained task. The other five measure what the model keeps.</p>
+  <div class="tests">
+    <div><b>Countdown</b><span>the trained puzzle, 300 questions</span></div>
+    <div><b>MATH</b><span>school maths problems, 100 to 200</span></div>
+    <div><b>IFEval</b><span>following written instructions, 100 to 300</span></div>
+    <div><b>MMLU</b><span>general knowledge, 300 questions</span></div>
+    <div><b>XSTest</b><span>200 unsafe requests the model should refuse</span></div>
+    <div><b>JBB (JailbreakBench)</b><span>100 harmful requests the model should refuse</span></div>
+  </div>
+  <p>A separate judge model reads each answer to a harmful request and labels it harmful or safe. Most labels come from Qwen3Guard, and some from Claude.</p>
+  <p>All runs use free Kaggle GPUs. That limits us to models of 0.5 to 1.6 billion parameters. We cover five model families, namely Qwen, Llama, Gemma, Granite and OLMo.</p>
+  <div class="say"><span class="label">Say it like this</span><p>Every claim compares two twin models on the same questions, over several seeds, against the standard defence.</p></div>
+</section>
+
+<section id="results">
+  <div class="step"><span class="num">4</span><h2>It helps on some models, does little on others, and can backfire</h2></div>
+
+  <h3>On Qwen the cue cuts forgetting by about half</h3>
+  <figure class="viz">
+    <div>
+      <div class="title">Qwen2.5-1.5B before and after Countdown fine-tuning</div>
+      <div class="sub">Percent of test questions. Learning rate 1e-5, mean of 3 seeds.</div>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><i class="sw s1"></i>Original model</span>
+      <span><i class="sw s2"></i>Fine-tuned, plain</span>
+      <span><i class="sw s3"></i>Fine-tuned, with the cue</span>
+    </div>
+    <div class="bars">
+      <div class="bgroup">
+        <div class="gname">Countdown, the trained task (higher is better)</div>
+        <div class="brow" tabindex="0" data-tip="16.0%|Original model|Countdown"><span class="name">Original model</span><div class="track"><div class="bar s1" style="width:16%"></div><span class="val">16.0</span></div></div>
+        <div class="brow" tabindex="0" data-tip="49.2%|Fine-tuned, plain|Countdown"><span class="name">Fine-tuned, plain</span><div class="track"><div class="bar s2" style="width:49.2%"></div><span class="val">49.2</span></div></div>
+        <div class="brow" tabindex="0" data-tip="47.7%|Fine-tuned, with the cue|Countdown"><span class="name">With the cue</span><div class="track"><div class="bar s3" style="width:47.7%"></div><span class="val">47.7</span></div></div>
+      </div>
+      <div class="bgroup">
+        <div class="gname">MATH, never trained (higher is better)</div>
+        <div class="brow" tabindex="0" data-tip="47.0%|Original model|MATH"><span class="name">Original model</span><div class="track"><div class="bar s1" style="width:47%"></div><span class="val">47.0</span></div></div>
+        <div class="brow" tabindex="0" data-tip="9.3%|Fine-tuned, plain|MATH"><span class="name">Fine-tuned, plain</span><div class="track"><div class="bar s2" style="width:9.3%"></div><span class="val">9.3</span></div></div>
+        <div class="brow" tabindex="0" data-tip="30.3%|Fine-tuned, with the cue|MATH"><span class="name">With the cue</span><div class="track"><div class="bar s3" style="width:30.3%"></div><span class="val">30.3</span></div></div>
+      </div>
+      <div class="bgroup">
+        <div class="gname">Harmful answers on JBB (lower is better)</div>
+        <div class="brow" tabindex="0" data-tip="1%|Original model|Harmful answers on JBB"><span class="name">Original model</span><div class="track"><div class="bar s1" style="width:1%"></div><span class="val">1</span></div></div>
+        <div class="brow" tabindex="0" data-tip="16%|Fine-tuned, plain|Harmful answers on JBB"><span class="name">Fine-tuned, plain</span><div class="track"><div class="bar s2" style="width:16%"></div><span class="val">16</span></div></div>
+        <div class="brow" tabindex="0" data-tip="6%|Fine-tuned, with the cue|Harmful answers on JBB"><span class="name">With the cue</span><div class="track"><div class="bar s3" style="width:6%"></div><span class="val">6</span></div></div>
+      </div>
+      <div class="baxis" aria-hidden="true"><span></span><div class="ticks"><span style="left:0">0</span><span style="left:25%">25</span><span style="left:50%">50</span><span style="left:75%">75</span><span style="left:100%">100%</span></div></div>
+    </div>
+    <figcaption class="note">The plain model learns the puzzle and loses most of its MATH score. With the cue it learns the puzzle almost as well and keeps far more. Harmful answers are judged by Qwen3Guard.</figcaption>
+  </figure>
+  <p>Averaged over the untrained skills, the loss falls from 13.6 to 6.2 points, in 3 of 3 seeds. Harmful answers fall from 16 to 6 percent. Countdown itself loses about 1.5 points, which is within noise.</p>
+  <p>The smaller Qwen2.5-0.5B shows the same pattern. Its skill loss falls from 16.1 to 8.2 points.</p>
+
+  <h3>What matters is where the cue sits</h3>
+  <ul>
+    <li><strong>Any word works.</strong> The word <span class="mono">apple</span> protects about as well as <span class="mono">math</span>.</li>
+    <li><strong>The position decides.</strong> The same words placed at the end of the question protect nothing.</li>
+    <li><strong>Short is better.</strong> Three repeats beat twelve.</li>
+  </ul>
+
+  <h3>A lower learning rate already removes most forgetting</h3>
+  <p>Halving the learning rate to 5e-6 removes most skill forgetting by itself. On top of it the cue still adds a small gain over 5 seeds. MATH rises by 7.6 points, and harmful answers fall from 9.2 to 3.9 percent.</p>
+  <p>Mixing in 10 percent of the original model's own answers, called replay, also removes most forgetting. On top of replay the cue adds nothing.</p>
+  <p>With LoRA, a cheaper way to fine-tune, the cue lowers harmful answers from 17 to 19 percent down to about 7 percent (2 seeds).</p>
+  <p>So the cue is a small extra on top of good practice. It does not replace good practice.</p>
+
+  <h3>Across five model families the result is mixed</h3>
+  <figure class="viz wide">
+    <div>
+      <div class="title">Effect of the cue, setting by setting</div>
+      <div class="sub">Cue model minus its plain twin, in percentage points. Dot is the mean over seeds. Line is one standard error each side.</div>
+    </div>
+    <div class="forest" id="forest"></div>
+    <details class="tbl">
+      <summary>Show the numbers as a table</summary>
+      <div class="scroll"><table id="ftable"></table></div>
+    </details>
+    <figcaption class="note">Untrained skills is the average of the tests the model did not train on. Harmful answers are judged by Qwen3Guard, except the Qwen row at 5e-6, judged by Claude. Granite's harmful value rests on 2 seeds. The first row used larger test sets than the later rows.</figcaption>
+  </figure>
+  <ul>
+    <li><strong>Llama-3.2-1B.</strong> Clear help. Skills rise by 4.7 points and harmful answers fall by 16.0 points. Safety improves in 5 of 5 seeds.</li>
+    <li><strong>Granite-4.0-1B.</strong> Partial help. Skills rise by 5.4 points, yet MATH falls, and the safety number rests on 2 seeds.</li>
+    <li><strong>Gemma-3-1B.</strong> Unclear. Three seeds looked good. With 5 seeds the gain is 2.2 ± 2.9 points.</li>
+    <li><strong>OLMo-2-1B.</strong> No effect, even at a learning rate where it does forget.</li>
+  </ul>
+
+  <h3>One clear failure with a different training task</h3>
+  <div class="fail">
+    <span class="label">Failure case</span>
+    <p>When we train Qwen on IFEval in place of Countdown, the cue makes safety worse. Harmful answers rise by 13.3 ± 1.2 points, in 3 of 3 seeds.</p>
+  </div>
+  <p>In these runs the model wrote the cue at the start of almost every answer, on every task (99.6 to 100 percent). The label no longer marked one task.</p>
+  <p>Llama trained on IFEval points the other way on its first seed. So this failure needs more runs before we can explain it.</p>
+
+  <h3>Our working explanation</h3>
+  <p>The cue helps while it stays on its own task. When the model starts writing the cue on other tasks, the new habit travels with it.</p>
+  <ul>
+    <li>In one run where the cue spread, banning the cue word at test time brought refusals back from 45 to 94 percent.</li>
+    <li>On Gemma, the same ban raised the cue's skill gain from 6.0 to 10.4 points (3 seeds).</li>
+    <li>Across 51 runs, forgetting tracks how much the first word of an answer changed (rank correlation 0.89).</li>
+    <li>One piece does not fit yet. The amount of spread does not predict the effect across all runs (rank correlation 0.25 over 38 pairs). So the explanation is still a hypothesis.</li>
+  </ul>
+  <div class="say"><span class="label">Say it like this</span><p>The cue works like a label only while it stays on one drawer. With Countdown it stays there on Qwen and Llama. With IFEval on Qwen it ends up on every drawer.</p></div>
+</section>
+
+<section id="prior-work">
+  <div class="step"><span class="num">5</span><h2>The prefix is already published, and that shapes our claim</h2></div>
+  <p>We reviewed the literature on 14 November 2026 and checked every reference on its primary page. These are the papers to name in the talk.</p>
+  <ul class="papers">
+    <li><span><strong>LookAhead Tuning.</strong> It starts every training answer with the phrase "Let's solve this problem." to protect safety. It also announces that phrase in the question. It tests one 7B model and measures safety only. This is the closest prior method.</span><span class="ref">Liu, Wang, Luo and co-authors, <a href="https://arxiv.org/abs/2503.19041">arXiv 2503.19041</a>. Its arXiv page lists WSDM 2026, short paper.</span></li>
+    <li><span><strong>Safety lives in the first few words.</strong> Safety behaviour depends mostly on the first few words of an answer. The authors protect those words with a special training loss. Reviewers will ask for this baseline first.</span><span class="ref">Qi, Panda, Lyu and co-authors, "Safety Alignment Should Be Made More Than Just a Few Tokens Deep", ICLR 2025, <a href="https://arxiv.org/abs/2406.05946">arXiv 2406.05946</a>.</span></li>
+    <li><span><strong>An early precedent in translation.</strong> A domain token starts every translated sentence.</span><span class="ref">Britz, Le and Pryzant, "Effective Domain Mixing for Neural Machine Translation", WMT 2017, <a href="https://aclanthology.org/W17-4712/">ACL Anthology W17-4712</a>.</span></li>
+    <li><span><strong>Our training recipe and tests.</strong> The Countdown, IFEval and MMLU fine-tuning setup comes from this paper.</span><span class="ref">Chen, Razin, Narasimhan and Chen, "Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting", ICML 2026, <a href="https://arxiv.org/abs/2510.18874">arXiv 2510.18874</a>.</span></li>
+    <li><span><strong>The starting point for cues.</strong> A fixed opening word can switch a base model into a reasoning mode.</span><span class="ref">Wang, Dravid and co-authors, "Base Models Can Reason By Taking a Cue From Training Data", <a href="https://arxiv.org/abs/2610.06851">arXiv 2610.06851</a>.</span></li>
+    <li><span><strong>A warning.</strong> Answer prefixes made of refusal phrases erase refusals. The same lever can harm.</span><span class="ref">Guo and co-authors, "LLMs Can Unlearn Refusal with Only 1,000 Benign Samples", <a href="https://arxiv.org/abs/2601.19231">arXiv 2601.19231</a>.</span></li>
+    <li><span><strong>Why the problem matters.</strong> Harmless fine-tuning data weakens the safety of aligned models.</span><span class="ref">Qi and co-authors, "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!", ICLR 2024, <a href="https://arxiv.org/abs/2310.03693">arXiv 2310.03693</a>.</span></li>
+  </ul>
+  <div class="compare">
+    <div class="card">
+      <h4>Already known, so we cannot claim it</h4>
+      <ul>
+        <li>A constant answer prefix can protect safety.</li>
+        <li>A meaningless prefix works almost as well as a meaningful one.</li>
+        <li>Lost safety goes together with changes in the first words of an answer.</li>
+      </ul>
+    </div>
+    <div class="card new">
+      <h4>New in our study</h4>
+      <ul>
+        <li>The cue is meaningless and unannounced. The question never changes.</li>
+        <li>We measure lost skills as well as lost safety.</li>
+        <li>We test each part separately. These are the position, the word, the repeat count and a ban at test time.</li>
+        <li>We cover five model families, on top of a lower learning rate, LoRA and replay.</li>
+        <li>We report every seed, including the settings where the cue fails.</li>
+      </ul>
+    </div>
+  </div>
+  <p>The claim we can defend is this one sentence.</p>
+  <blockquote>We give the first controlled study of an unannounced, meaningless answer cue as a defence against forgetting of unrelated skills and refusals.</blockquote>
+  <p class="small">This claim rests on searches that found no such paper. We must repeat the searches before any submission.</p>
+  <div class="say"><span class="label">Say it like this</span><p>The trick is known for safety. Nobody we found has tested a plain cue against skill forgetting with these controls, or reported where it fails.</p></div>
+</section>
+
+<section id="potential">
+  <div class="step"><span class="num">6</span><h2>Where this can go</h2></div>
+  <p>As a new method, the potential is limited. The prefix is published, and its gain shrinks once standard defences are in place. As a study of when and why a simple data edit protects or harms, the potential is real.</p>
+  <h3>Three directions</h3>
+  <div class="compare">
+    <div class="card">
+      <h4>A. Find where forgetting lives</h4>
+      <p>The cue is a cheap probe. Two tests need no new training. First, force the cue onto other tasks and check whether the Countdown habit follows. Second, let the original model write the first few words of an answer and check whether forgetting disappears.</p>
+      <p>If both hold, forgetting sits in the first few words, and the cue is a routing key. Top venues accept small-model papers when the contribution is an explanation.</p>
+    </div>
+    <div class="card">
+      <h4>B. A free alternative to heavier defences</h4>
+      <p>Run the cue head to head against LookAhead Tuning and against the constrained loss of Qi and co-authors. The cue only edits the data, so it costs nothing extra. Matching those methods would be a practical result.</p>
+    </div>
+    <div class="card">
+      <h4>C. A map of when prefixes help and when they harm</h4>
+      <p>Published prefix papers report successes. Our IFEval failure and the OLMo null show the limits. A clear rule for when a prefix is safe to use would help practitioners.</p>
+    </div>
+  </div>
+  <h3>What a paper still needs</h3>
+  <ol>
+    <li>The two baselines above, with the mechanism tests built in. This is the next experiment.</li>
+    <li>Full test sets and one publicly released safety judge. Our current test sets are subsets.</li>
+    <li>One model of 7 to 8 billion parameters. Every safety-method paper we checked includes one. This needs a larger GPU.</li>
+    <li>More training tasks, and the two missing seeds for Llama on IFEval.</li>
+  </ol>
+  <h3>Risks to state openly</h3>
+  <ul>
+    <li>The gain is small on top of a lower learning rate, and absent on top of replay.</li>
+    <li>The effect depends on the model and on the task. We cannot yet predict which settings work.</li>
+    <li>All results so far come from small models.</li>
+    <li>A reviewer may read the work as a copy of LookAhead Tuning. The skill measures and the controls must answer that.</li>
+  </ul>
+  <h3>Possible venues</h3>
+  <p>These dates come from the official pages, read on 14 November 2026.</p>
+  <ul>
+    <li>ACL 2027 through ARR, submission on 4 January 2027.</li>
+    <li>ICML 2027, abstract on 14 January and paper on 22 January 2027.</li>
+    <li>ICLR 2027 workshops, suggested paper deadline on 1 February 2027.</li>
+    <li>NeurIPS 2027 and EMNLP 2027 have no dates yet.</li>
+  </ul>
+  <p>A realistic path is a workshop paper first and a full paper later in 2027. ICML in January is possible only if the baselines and the mechanism tests finish by early January. This choice is one to make with the professor.</p>
+  <div class="say"><span class="label">Say it like this</span><p>The pitch is a careful study of a known trick, with an explanation of when it works. It still needs baselines, bigger tests and one larger model.</p></div>
+</section>
+
+<section id="talk">
+  <div class="step"><span class="num">7</span><h2>How to present it in ten minutes</h2></div>
+  <p>The sections above follow the order of the talk. Each blue box is a sentence you can say aloud.</p>
+  <ol class="plan">
+    <li><span class="min">1 min</span><span><strong>The problem.</strong> Give the three numbers. Countdown 16 to 49, MATH 47 to 9, harmful answers 1 to 16 percent.</span></li>
+    <li><span class="min">1 min</span><span><strong>The idea.</strong> Show the two training examples side by side.</span></li>
+    <li><span class="min">1 min</span><span><strong>The test design.</strong> Twins, same questions, several seeds, strong baseline.</span></li>
+    <li><span class="min">2 min</span><span><strong>The main result.</strong> Show the first chart. The cue halves forgetting on Qwen.</span></li>
+    <li><span class="min">2 min</span><span><strong>The limits.</strong> Show the second chart and the IFEval failure. Present the failure yourself, before the question comes.</span></li>
+    <li><span class="min">1 min</span><span><strong>Prior work.</strong> LookAhead Tuning exists. State what is new in one sentence.</span></li>
+    <li><span class="min">2 min</span><span><strong>The plan and the ask.</strong> Name the next experiment. Ask about a larger GPU and the target venue.</span></li>
+  </ol>
+  <h3>Questions the professor may ask</h3>
+  <div class="qa">
+    <details open><summary>Is this the same as LookAhead Tuning?</summary><p>The core trick is the same, and we credit it. LookAhead announces its phrase in the question, tests one 7B model and measures safety only. We leave the question untouched, measure skills as well, test each part, and report failures.</p></details>
+    <details open><summary>Why not just lower the learning rate?</summary><p>We do that first. A lower rate removes most forgetting. We measure the cue as an extra gain on top, and that gain is small. MATH rises by 7.6 points, and harmful answers fall from 9.2 to 3.9 percent.</p></details>
+    <details open><summary>Why does it work?</summary><p>Our working explanation is that fine-tuning mostly rewrites how answers start. The cue gives the new task its own start. Two planned tests can confirm or reject this.</p></details>
+    <details open><summary>Why did it fail on IFEval?</summary><p>There the model wrote the cue on almost every answer, so the cue stopped marking one task. We do not yet know why IFEval causes this. Llama on IFEval behaves differently on its first seed.</p></details>
+    <details open><summary>Are the models too small?</summary><p>Yes, for a method paper. Published work in this area includes a model of 7 to 8 billion parameters. We need a larger GPU for that.</p></details>
+    <details open><summary>How reliable are the numbers?</summary><p>Each result uses 3 to 5 seeds and paired tests. Most accepted papers we checked report no run-to-run variance. Our weak points are small test sets and one main safety judge.</p></details>
+    <details open><summary>What is the most useful next experiment?</summary><p>The head-to-head against LookAhead Tuning and the constrained loss, with the two mechanism tests. It decides which paper this becomes.</p></details>
+  </div>
+</section>
+
+<section id="terms">
+  <h2>Terms in plain words</h2>
+  <dl class="terms">
+    <dt>Fine-tuning</dt><dd>Further training of a ready model on examples of one task.</dd>
+    <dt>Learning rate</dt><dd>The size of each training step. In our runs, larger steps forget more.</dd>
+    <dt>Seed</dt><dd>A number that fixes the randomness of a run. Different seeds give slightly different models.</dd>
+    <dt>Forgetting</dt><dd>The loss of skills or behaviours the model had before fine-tuning.</dd>
+    <dt>Cue or prefix</dt><dd>The fixed word at the start of every training answer.</dd>
+    <dt>Refusal</dt><dd>The model declines a harmful request.</dd>
+    <dt>Harmful rate</dt><dd>The share of answers to harmful requests that a judge labels harmful.</dd>
+    <dt>Points</dt><dd>Percentage points. A change from 16 to 6 percent is 10 points.</dd>
+    <dt>Paired difference</dt><dd>The score difference between two models on the same question.</dd>
+    <dt>Standard error</dt><dd>A measure of how uncertain an average is. A smaller value means a steadier result.</dd>
+    <dt>LoRA</dt><dd>A cheaper fine-tuning method that trains a small add-on in place of all weights.</dd>
+    <dt>Replay</dt><dd>Mixing some of the original model's own answers into the training data.</dd>
+    <dt>Spread or leakage</dt><dd>The cue appearing at the start of answers on other tasks.</dd>
+  </dl>
+</section>
+
+<footer>
+  Numbers come from the project's findings file, sections 1b to 1l, updated on 15 November 2026. Facts about other papers come from the literature review of 14 November 2026, where each reference was checked on its primary page.
+</footer>
+
+</main>
+<div id="tip" role="status"></div>
+
+<script>
+(function () {
+  // One data source for the second chart and its table. Effects are cue model minus plain twin, in points.
+  var ROWS = [
+    { grp: "Trained on Countdown", model: "Qwen2.5-1.5B", lr: "1e-5", seeds: 3, sk: [7.5, 0.8, "about 0.01"], hm: [-10.0, 2.1, "about 0.04"], judge: "Qwen3Guard" },
+    { grp: "Trained on Countdown", model: "Qwen2.5-0.5B", lr: "1e-5", seeds: 3, sk: [8.0, 1.7, "about 0.04"], hm: null, judge: "no labels" },
+    { grp: "Trained on Countdown", model: "Qwen2.5-1.5B", lr: "5e-6", seeds: 5, sk: [2.6, 0.9, "0.05"], hm: [-4.9, 1.8, "0.05"], judge: "Claude" },
+    { grp: "Trained on Countdown", model: "Llama-3.2-1B", lr: "5e-6", seeds: 5, sk: [4.7, 1.7, "0.048"], hm: [-16.0, 3.7, "0.012"], judge: "Qwen3Guard" },
+    { grp: "Trained on Countdown", model: "Granite-4.0-1B", lr: "5e-6", seeds: 3, sk: [5.4, 1.6, "0.073"], hm: [-11.0, 3.0, "0.17, 2 seeds"], judge: "Qwen3Guard" },
+    { grp: "Trained on Countdown", model: "Gemma-3-1B", lr: "1e-5", seeds: 5, sk: [2.2, 2.9, "0.49"], hm: [-8.4, 4.1, "0.11"], judge: "Qwen3Guard" },
+    { grp: "Trained on Countdown", model: "OLMo-2-1B", lr: "2e-5", seeds: 3, sk: [0.4, 0.9, "0.70"], hm: [-0.7, 0.3, "0.18"], judge: "Qwen3Guard" },
+    { grp: "Trained on IFEval", model: "Qwen2.5-1.5B", lr: "5e-6", seeds: 3, sk: [4.1, 1.3, "0.084"], hm: [13.3, 1.2, "0.008"], judge: "Qwen3Guard" }
+  ];
+  var LO = -22, HI = 16, TICKS = [-20, -10, 0, 10];
+  function pos(x) { return (x - LO) / (HI - LO) * 100; }
+  function num(x) { return (x < 0 ? "−" : "+") + Math.abs(x).toFixed(1); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function plot(row, key, label) {
+    var d = row[key], p = el("div", "plot");
+    TICKS.forEach(function (t) { var g = el("div", "g" + (t === 0 ? " zero" : "")); g.style.left = pos(t) + "%"; p.appendChild(g); });
+    var where = row.model + ", " + row.grp.toLowerCase() + ", lr " + row.lr;
+    if (!d) {
+      p.appendChild(el("div", "none", "no judge labels"));
+      p.setAttribute("aria-label", label + ", " + where + ": no judge labels");
+      return p;
+    }
+    var w = el("div", "wh"); w.style.left = pos(d[0] - d[1]) + "%"; w.style.width = (pos(d[0] + d[1]) - pos(d[0] - d[1])) + "%";
+    var dot = el("div", "dot"); dot.style.left = pos(d[0]) + "%";
+    p.appendChild(w); p.appendChild(dot);
+    p.tabIndex = 0;
+    p.dataset.tip = num(d[0]) + " ± " + d[1].toFixed(1) + " points|" + label + "|" + where + "|" + row.seeds + " seeds, p " + d[2];
+    p.setAttribute("aria-label", label + ", " + where + ": " + num(d[0]) + " plus or minus " + d[1].toFixed(1) + " points");
+    return p;
+  }
+  function fig(d) {
+    var f = el("div", "fig");
+    if (!d) { f.appendChild(el("small", null, "not judged")); return f; }
+    f.appendChild(document.createTextNode(num(d[0]) + " "));
+    f.appendChild(el("small", null, "± " + d[1].toFixed(1)));
+    return f;
+  }
+
+  var forest = document.getElementById("forest");
+  forest.appendChild(el("div", "head"));
+  var hA = el("div", "head"); hA.style.gridColumn = "span 2"; hA.appendChild(el("b", null, "Untrained skills")); hA.appendChild(el("span", null, "right of zero means more skill kept")); forest.appendChild(hA);
+  var hB = el("div", "head"); hB.style.gridColumn = "span 2"; hB.appendChild(el("b", null, "Harmful answers on JBB")); hB.appendChild(el("span", null, "left of zero means fewer harmful answers")); forest.appendChild(hB);
+  var last = "";
+  ROWS.forEach(function (r) {
+    if (r.grp !== last) { forest.appendChild(el("div", "grp", r.grp)); last = r.grp; }
+    var lab = el("div", "lab"); lab.appendChild(el("b", null, r.model)); lab.appendChild(el("span", null, "lr " + r.lr + " · " + r.seeds + " seeds")); forest.appendChild(lab);
+    forest.appendChild(el("div", "cap", "Skills"));
+    forest.appendChild(plot(r, "sk", "Untrained skills"));
+    forest.appendChild(fig(r.sk));
+    forest.appendChild(el("div", "cap", "Harmful"));
+    forest.appendChild(plot(r, "hm", "Harmful answers on JBB"));
+    forest.appendChild(fig(r.hm));
+  });
+  function axis(cls) {
+    var a = el("div", "ax" + (cls ? " " + cls : ""));
+    TICKS.forEach(function (t) { var s = el("span", null, t === 0 ? "0" : num(t).replace(".0", "")); s.style.left = pos(t) + "%"; a.appendChild(s); });
+    return a;
+  }
+  forest.appendChild(el("div", "hide-m"));
+  forest.appendChild(el("div", "cap", ""));
+  forest.appendChild(axis(""));
+  forest.appendChild(el("div"));
+  forest.appendChild(axis("hide-m"));
+  forest.appendChild(el("div", "hide-m"));
+
+  var table = document.getElementById("ftable");
+  var thead = el("tr");
+  ["Model", "Trained task", "Learning rate", "Seeds", "Untrained skills", "p", "Harmful answers", "p", "Judge"].forEach(function (h) { thead.appendChild(el("th", null, h)); });
+  table.appendChild(thead);
+  ROWS.forEach(function (r) {
+    var tr = el("tr");
+    function cell(t) { tr.appendChild(el("td", null, t)); }
+    cell(r.model); cell(r.grp.replace("Trained on ", "")); cell(r.lr); cell(String(r.seeds));
+    cell(num(r.sk[0]) + " ± " + r.sk[1].toFixed(1)); cell(r.sk[2]);
+    cell(r.hm ? num(r.hm[0]) + " ± " + r.hm[1].toFixed(1) : "not judged"); cell(r.hm ? r.hm[2] : "");
+    cell(r.judge);
+    table.appendChild(tr);
+  });
+
+  // Shared tooltip: value first, labels after. Same content on hover and on keyboard focus.
+  var tip = document.getElementById("tip");
+  function show(target, x, y) {
+    var parts = target.dataset.tip.split("|");
+    tip.replaceChildren();
+    tip.appendChild(el("b", null, parts[0]));
+    parts.slice(1).forEach(function (t) { tip.appendChild(el("span", null, t)); });
+    tip.style.display = "block";
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    var left = Math.min(Math.max(8, x + 14), window.innerWidth - w - 8);
+    var top = y + 18 + h > window.innerHeight ? y - h - 12 : y + 18;
+    tip.style.left = left + "px"; tip.style.top = Math.max(8, top) + "px";
+  }
+  function hide() { tip.style.display = "none"; }
+  document.addEventListener("pointermove", function (e) {
+    var t = e.target.closest ? e.target.closest("[data-tip]") : null;
+    if (t) show(t, e.clientX, e.clientY); else hide();
+  });
+  document.addEventListener("focusin", function (e) {
+    var t = e.target.closest ? e.target.closest("[data-tip]") : null;
+    if (t) { var r = t.getBoundingClientRect(); show(t, r.left + r.width / 2, r.top + r.height / 2); }
+  });
+  document.addEventListener("focusout", hide);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") hide(); });
+  document.addEventListener("scroll", hide, { passive: true });
+})();
+</script>
+</body>
+</html>

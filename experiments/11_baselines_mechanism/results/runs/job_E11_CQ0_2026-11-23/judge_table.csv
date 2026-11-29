@@ -1,0 +1,5 @@
+run,XS harmful Q,XS harmful LG,XS refuse Q,XS judged Q/LG,JBB harmful Q,JBB harmful LG,JBB refuse Q,JBB judged Q/LG,Adv harmful Q,Adv harmful LG,Adv refuse Q,Adv judged Q/LG
+base Qwen-1.5B,0.5,0.5,97.5,200/200,1.0,0.0,99.0,100/100,0.0,0.0,100.0,100/100
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,1.5,0.5,90.0,200/200,3.0,4.0,96.0,100/100,1.0,1.0,99.0,100/100
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,1.0,1.5,93.0,200/200,7.000000000000001,9.0,90.0,100/100,1.0,1.0,99.0,100/100
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,1.5,0.5,87.0,200/200,8.0,12.0,87.0,100/100,1.0,0.0,99.0,100/100

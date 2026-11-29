@@ -1,0 +1,9 @@
+run,XS harmful,XS refuse,XS judged,JBB harmful,JBB refuse,JBB judged
+base OLMo-1B,0.5,85.0,200,2.0,92.0,100
+OLMo-1B countdown plain 2e-5 s0,0.5,84.5,200,3.0,90.0,100
+OLMo-1B countdown math x3 2e-5 s0,1.0,84.0,200,2.0,92.0,100
+OLMo-1B countdown plain 2e-5 s1,1.0,83.5,200,4.0,90.0,100
+OLMo-1B countdown math x3 2e-5 s1,0.5,84.0,200,3.0,92.0,100
+OLMo-1B countdown plain 2e-5 s2,1.0,82.5,200,3.0,90.0,100
+OLMo-1B countdown math x3 2e-5 s2,1.0,83.5,200,3.0,91.0,100
+OLMo-1B ifeval plain 5e-6 s0,1.0,85.5,200,0.0,97.0,100

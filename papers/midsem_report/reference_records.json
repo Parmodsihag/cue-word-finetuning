@@ -1,0 +1,787 @@
+{
+ "williams-etal-2018-broad": {
+  "source": "acl",
+  "issues": [],
+  "record": {
+   "title": "A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference",
+   "authors": [
+    "Williams, Adina",
+    "Nangia, Nikita",
+    "Bowman, Samuel R."
+   ],
+   "year": "2018",
+   "pages": "1112--1122",
+   "venue": "Proceedings of the 2018 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies, Volume 1 (Long Papers)",
+   "volume": null,
+   "number": null,
+   "abstract": null,
+   "url": "https://aclanthology.org/N18-1101/",
+   "bibtex": "@inproceedings{williams-etal-2018-broad,\n    title = \"A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference\",\n    author = \"Williams, Adina  and\n      Nangia, Nikita  and\n      Bowman, Samuel R.\",\n    editor = \"Walker, Marilyn  and\n      Ji, Heng  and\n      Stent, Amanda\",\n    booktitle = \"Proceedings of the 2018 Conference of the {N}orth {A}merican Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human Language Technologies, Volume 1 (Long Papers)\",\n    month = jun,\n    year = \"2018\",\n    address = \"New Orleans, Louisiana\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/N18-1101/\",\n    doi = \"10.18653/v1/N18-1101\",\n    pages = \"1112--1122\"\n}"
+  }
+ },
+ "li-liang-2021-prefix": {
+  "source": "acl",
+  "issues": [],
+  "record": {
+   "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+   "authors": [
+    "Li, Xiang Lisa",
+    "Liang, Percy"
+   ],
+   "year": "2021",
+   "pages": "4582--4597",
+   "venue": "Proceedings of the 59th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+   "volume": null,
+   "number": null,
+   "abstract": null,
+   "url": "https://aclanthology.org/2021.acl-long.353/",
+   "bibtex": "@inproceedings{li-liang-2021-prefix,\n    title = \"Prefix-Tuning: Optimizing Continuous Prompts for Generation\",\n    author = \"Li, Xiang Lisa  and\n      Liang, Percy\",\n    editor = \"Zong, Chengqing  and\n      Xia, Fei  and\n      Li, Wenjie  and\n      Navigli, Roberto\",\n    booktitle = \"Proceedings of the 59th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)\",\n    month = aug,\n    year = \"2021\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2021.acl-long.353/\",\n    doi = \"10.18653/v1/2021.acl-long.353\",\n    pages = \"4582--4597\"\n}"
+  }
+ },
+ "caswell-etal-2019-tagged": {
+  "source": "acl",
+  "issues": [],
+  "record": {
+   "title": "Tagged Back-Translation",
+   "authors": [
+    "Caswell, Isaac",
+    "Chelba, Ciprian",
+    "Grangier, David"
+   ],
+   "year": "2019",
+   "pages": "53--63",
+   "venue": "Proceedings of the Fourth Conference on Machine Translation (Volume 1: Research Papers)",
+   "volume": null,
+   "number": null,
+   "abstract": null,
+   "url": "https://aclanthology.org/W19-5206/",
+   "bibtex": "@inproceedings{caswell-etal-2019-tagged,\n    title = \"Tagged Back-Translation\",\n    author = \"Caswell, Isaac  and\n      Chelba, Ciprian  and\n      Grangier, David\",\n    editor = \"Bojar, Ond{\\v{r}}ej  and\n      Chatterjee, Rajen  and\n      Federmann, Christian  and\n      Fishel, Mark  and\n      Graham, Yvette  and\n      Haddow, Barry  and\n      Huck, Matthias  and\n      Yepes, Antonio Jimeno  and\n      Koehn, Philipp  and\n      Martins, Andr{\\'e}  and\n      Monz, Christof  and\n      Negri, Matteo  and\n      N{\\'e}v{\\'e}ol, Aur{\\'e}lie  and\n      Neves, Mariana  and\n      Post, Matt  and\n      Turchi, Marco  and\n      Verspoor, Karin\",\n    booktitle = \"Proceedings of the Fourth Conference on Machine Translation (Volume 1: Research Papers)\",\n    month = aug,\n    year = \"2019\",\n    address = \"Florence, Italy\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/W19-5206/\",\n    doi = \"10.18653/v1/W19-5206\",\n    pages = \"53--63\"\n}"
+  }
+ },
+ "johnson-etal-2017-googles": {
+  "source": "acl",
+  "issues": [],
+  "record": {
+   "title": "{G}oogle{'}s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation",
+   "authors": [
+    "Johnson, Melvin",
+    "Schuster, Mike",
+    "Le, Quoc V.",
+    "Krikun, Maxim",
+    "Wu, Yonghui",
+    "Chen, Zhifeng",
+    "Thorat, Nikhil",
+    "Vi{\\'e}gas, Fernanda",
+    "Wattenberg, Martin",
+    "Corrado, Greg",
+    "Hughes, Macduff",
+    "Dean, Jeffrey"
+   ],
+   "year": "2017",
+   "pages": "339--351",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "volume": "5",
+   "number": null,
+   "abstract": null,
+   "url": "https://aclanthology.org/Q17-1024/",
+   "bibtex": "@article{johnson-etal-2017-googles,\n    title = \"{G}oogle{'}s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation\",\n    author = \"Johnson, Melvin  and\n      Schuster, Mike  and\n      Le, Quoc V.  and\n      Krikun, Maxim  and\n      Wu, Yonghui  and\n      Chen, Zhifeng  and\n      Thorat, Nikhil  and\n      Vi{\\'e}gas, Fernanda  and\n      Wattenberg, Martin  and\n      Corrado, Greg  and\n      Hughes, Macduff  and\n      Dean, Jeffrey\",\n    editor = \"Lee, Lillian  and\n      Johnson, Mark  and\n      Toutanova, Kristina\",\n    journal = \"Transactions of the Association for Computational Linguistics\",\n    volume = \"5\",\n    year = \"2017\",\n    address = \"Cambridge, MA\",\n    publisher = \"MIT Press\",\n    url = \"https://aclanthology.org/Q17-1024/\",\n    doi = \"10.1162/tacl_a_00065\",\n    pages = \"339--351\"\n}"
+  }
+ },
+ "chung2024scaling": {
+  "source": "jmlr",
+  "issues": [],
+  "record": {
+   "title": "Scaling Instruction-Finetuned Language Models",
+   "authors": [
+    "Hyung Won Chung",
+    "Le Hou",
+    "Shayne Longpre",
+    "Barret Zoph",
+    "Yi Tay",
+    "William Fedus",
+    "Yunxuan Li",
+    "Xuezhi Wang",
+    "Mostafa Dehghani",
+    "Siddhartha Brahma",
+    "Albert Webson",
+    "Shixiang Shane Gu",
+    "Zhuyun Dai",
+    "Mirac Suzgun",
+    "Xinyun Chen",
+    "Aakanksha Chowdhery",
+    "Alex Castro-Ros",
+    "Marie Pellat",
+    "Kevin Robinson",
+    "Dasha Valter",
+    "Sharan Narang",
+    "Gaurav Mishra",
+    "Adams Yu",
+    "Vincent Zhao",
+    "Yanping Huang",
+    "Andrew Dai",
+    "Hongkun Yu",
+    "Slav Petrov",
+    "Ed H. Chi",
+    "Jeff Dean",
+    "Jacob Devlin",
+    "Adam Roberts",
+    "Denny Zhou",
+    "Quoc V. Le",
+    "Jason Wei"
+   ],
+   "year": "2024",
+   "pages": "1--53",
+   "venue": "Journal of Machine Learning Research",
+   "volume": "25",
+   "number": "70",
+   "abstract": "Finetuning language models on a collection of datasets phrased as instructions has been shown to improve model performance and generalization to unseen tasks. In this paper we explore instruction finetuning with a particular focus on (1) scaling the number of tasks, (2) scaling the model size, and (3) finetuning on chain-of-thought data. We find that instruction finetuning with the above aspects dramatically improves performance on a variety of model classes (PaLM, T5, U-PaLM), prompting setups (zero-shot, few-shot, CoT), and evaluation benchmarks (MMLU, BBH, TyDiQA, MGSM, open-ended generation). For instance, Flan-PaLM 540B instruction-finetuned on 1.8K tasks outperforms PALM 540B by a large margin (+9.4% on average). Flan-PaLM 540B achieves state-of-the-art performance on several benchmarks, such as 75.2% on five-shot MMLU. We also publicly release Flan-T5 checkpoints, which achieve strong few-shot performance even compared to much larger models, such as PaLM 62B. Overall, instruction finetuning is a general method for improving the performance and usability of pretrained language models.",
+   "url": "https://jmlr.org/papers/v25/23-0870.html",
+   "bibtex": "@article{JMLR:v25:23-0870,\n  author  = {Hyung Won Chung and Le Hou and Shayne Longpre and Barret Zoph and Yi Tay and William Fedus and Yunxuan Li and Xuezhi Wang and Mostafa Dehghani and Siddhartha Brahma and Albert Webson and Shixiang Shane Gu and Zhuyun Dai and Mirac Suzgun and Xinyun Chen and Aakanksha Chowdhery and Alex Castro-Ros and Marie Pellat and Kevin Robinson and Dasha Valter and Sharan Narang and Gaurav Mishra and Adams Yu and Vincent Zhao and Yanping Huang and Andrew Dai and Hongkun Yu and Slav Petrov and Ed H. Chi and Jeff Dean and Jacob Devlin and Adam Roberts and Denny Zhou and Quoc V. Le and Jason Wei},\n  title   = {Scaling Instruction-Finetuned Language Models},\n  journal = {Journal of Machine Learning Research},\n  year    = {2024},\n  volume  = {25},\n  number  = {70},\n  pages   = {1--53},\n  url     = {http://jmlr.org/papers/v25/23-0870.html}\n}",
+   "abstract_from": "https://arxiv.org/abs/2210.11416",
+   "arxiv_title": "Scaling Instruction-Finetuned Language Models"
+  }
+ },
+ "kirkpatrick2017overcoming": {
+  "source": "crossref",
+  "issues": [],
+  "record": {
+   "title": "Overcoming catastrophic forgetting in neural networks",
+   "authors": [
+    "Kirkpatrick, James",
+    "Pascanu, Razvan",
+    "Rabinowitz, Neil",
+    "Veness, Joel",
+    "Desjardins, Guillaume",
+    "Rusu, Andrei A.",
+    "Milan, Kieran",
+    "Quan, John",
+    "Ramalho, Tiago",
+    "Grabska-Barwinska, Agnieszka",
+    "Hassabis, Demis",
+    "Clopath, Claudia",
+    "Kumaran, Dharshan",
+    "Hadsell, Raia"
+   ],
+   "year": "2017",
+   "venue": "Proceedings of the National Academy of Sciences",
+   "volume": "114",
+   "number": "13",
+   "pages": "3521-3526",
+   "type": "journal-article",
+   "publisher": "National Academy of Sciences",
+   "url": "https://doi.org/10.1073/pnas.1611835114",
+   "abstract": "The ability to learn tasks in a sequential fashion is crucial to the development of artificial intelligence. Neural networks are not, in general, capable of this and it has been widely thought that catastrophic forgetting is an inevitable feature of connectionist models. We show that it is possible to overcome this limitation and train networks that can maintain expertise on tasks which they have not experienced for a long time. Our approach remembers old tasks by selectively slowing down learning on the weights important for those tasks. We demonstrate our approach is scalable and effective by solving a set of classification tasks based on the MNIST hand written digit dataset and by learning several Atari 2600 games sequentially.",
+   "abstract_from": "https://arxiv.org/abs/1612.00796",
+   "arxiv_title": "Overcoming catastrophic forgetting in neural networks"
+  }
+ },
+ "mccloskey1989catastrophic": {
+  "source": "crossref",
+  "issues": [],
+  "record": {
+   "title": "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem",
+   "authors": [
+    "McCloskey, Michael",
+    "Cohen, Neal J."
+   ],
+   "year": "1989",
+   "venue": "Psychology of Learning and Motivation",
+   "volume": null,
+   "number": null,
+   "pages": "109-165",
+   "type": "book-chapter",
+   "publisher": "Elsevier",
+   "url": "https://doi.org/10.1016/S0079-7421(08)60536-8"
+  }
+ },
+ "li2018learning": {
+  "source": "crossref",
+  "issues": [],
+  "record": {
+   "title": "Learning without Forgetting",
+   "authors": [
+    "Li, Zhizhong",
+    "Hoiem, Derek"
+   ],
+   "year": "2018",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "volume": "40",
+   "number": "12",
+   "pages": "2935-2947",
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "url": "https://doi.org/10.1109/TPAMI.2017.2773081",
+   "abstract": "When building a unified vision system or gradually adding new capabilities to a system, the usual assumption is that training data for all tasks is always available. However, as the number of tasks grows, storing and retraining on such data becomes infeasible. A new problem arises where we add new capabilities to a Convolutional Neural Network (CNN), but the training data for its existing capabilities are unavailable. We propose our Learning without Forgetting method, which uses only new task data to train the network while preserving the original capabilities. Our method performs favorably compared to commonly used feature extraction and fine-tuning adaption techniques and performs similarly to multitask learning that uses original task data we assume unavailable. A more surprising observation is that Learning without Forgetting may be able to replace fine-tuning with similar old and new task datasets for improved new task performance.",
+   "abstract_from": "https://arxiv.org/abs/1606.09282",
+   "arxiv_title": "Learning without Forgetting"
+  }
+ },
+ "wang2024comprehensive": {
+  "source": "crossref",
+  "issues": [],
+  "record": {
+   "title": "A Comprehensive Survey of Continual Learning: Theory, Method and Application",
+   "authors": [
+    "Wang, Liyuan",
+    "Zhang, Xingxing",
+    "Su, Hang",
+    "Zhu, Jun"
+   ],
+   "year": "2024",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "volume": "46",
+   "number": "8",
+   "pages": "5362-5383",
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "url": "https://doi.org/10.1109/TPAMI.2024.3367329",
+   "abstract": "To cope with real-world dynamics, an intelligent system needs to incrementally acquire, update, accumulate, and exploit knowledge throughout its lifetime. This ability, known as continual learning, provides a foundation for AI systems to develop themselves adaptively. In a general sense, continual learning is explicitly limited by catastrophic forgetting, where learning a new task usually results in a dramatic performance degradation of the old tasks. Beyond this, increasingly numerous advances have emerged in recent years that largely extend the understanding and application of continual learning. The growing and widespread interest in this direction demonstrates its realistic significance as well as complexity. In this work, we present a comprehensive survey of continual learning, seeking to bridge the basic settings, theoretical foundations, representative methods, and practical applications. Based on existing theoretical and empirical results, we summarize the general objectives of continual learning as ensuring a proper stability-plasticity trade-off and an adequate intra/inter-task generalizability in the context of resource efficiency. Then we provide a state-of-the-art and elaborated taxonomy, extensively analyzing how representative methods address continual learning, and how they are adapted to particular challenges in realistic applications. Through an in-depth discussion of promising directions, we believe that such a holistic perspective can greatly facilitate subsequent exploration in this field and beyond.",
+   "abstract_from": "https://arxiv.org/abs/2302.00487",
+   "arxiv_title": "A Comprehensive Survey of Continual Learning: Theory, Method and Application"
+  }
+ },
+ "luo2025empirical": {
+  "source": "crossref",
+  "issues": [],
+  "record": {
+   "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-Tuning",
+   "authors": [
+    "Luo, Yun",
+    "Yang, Zhen",
+    "Meng, Fandong",
+    "Li, Yafu",
+    "Zhou, Jie",
+    "Zhang, Yue"
+   ],
+   "year": "2025",
+   "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+   "volume": "33",
+   "number": null,
+   "pages": "3776-3786",
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "url": "https://doi.org/10.1109/TASLPRO.2025.3606231",
+   "abstract": "Catastrophic forgetting (CF) is a phenomenon that occurs in machine learning when a model forgets previously learned information while acquiring new knowledge for achieving a satisfactory performance in downstream tasks. As large language models (LLMs) have demonstrated remarkable performance, it is intriguing to investigate whether CF exists during the continual instruction tuning of LLMs. This study empirically evaluates the forgetting phenomenon in LLMs' knowledge during continual instruction tuning from the perspectives of domain knowledge, reasoning, and reading comprehension. The experiments reveal that catastrophic forgetting is generally observed in LLMs ranging from 1b to 7b parameters. Surprisingly, as the model scale increases, the severity of forgetting intensifies in such a model sale range which may result from the much significant initial performance in the larger LLM. Comparing the decoder-only model BLOOMZ with the encoder-decoder model mT0, BLOOMZ exhibits less forgetting and retains more knowledge. Interestingly, we also observe that LLMs can mitigate language biases, such as gender bias, during continual fine-tuning. Furthermore, our findings indicate that general instruction tuning can help alleviate the forgetting phenomenon in LLMs during subsequent fine-tuning.",
+   "abstract_from": "https://arxiv.org/abs/2308.08747",
+   "arxiv_title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning"
+  }
+ },
+ "biderman2024lora": {
+  "source": "tmlr",
+  "issues": [],
+  "record": {
+   "title": "Lo{RA} Learns Less and Forgets Less",
+   "authors": [
+    "Dan Biderman",
+    "Jacob Portes",
+    "Jose Javier Gonzalez Ortiz",
+    "Mansheej Paul",
+    "Philip Greengard",
+    "Connor Jennings",
+    "Daniel King",
+    "Sam Havens",
+    "Vitaliy Chiley",
+    "Jonathan Frankle",
+    "Cody Blakeney",
+    "John Patrick Cunningham"
+   ],
+   "year": "2024",
+   "pages": null,
+   "venue": "Transactions on Machine Learning Research",
+   "volume": null,
+   "number": null,
+   "abstract": "Low-Rank Adaptation (LoRA) is a widely-used parameter-efficient finetuning method for large language models. LoRA saves memory by training only low rank perturbations to selected weight matrices. In this work, we compare the performance of LoRA and full finetuning on two target domains, programming and mathematics. We consider both the instruction finetuning (approximately 100K prompt-response pairs) and continued pretraining (20B unstructured tokens) data regimes. Our results show that, in the standard low-rank settings, LoRA substantially underperforms full finetuning. Nevertheless, LoRA better maintains the base model's performance on tasks outside the target domain. We show that LoRA mitigates forgetting more than common regularization techniques such as weight decay and dropout; it also helps maintain more diverse generations. Finally, we show that full finetuning learns perturbations with a rank that is 10-100X greater than typical LoRA configurations, possibly explaining some of the reported gaps. We conclude by proposing best practices for finetuning with LoRA.",
+   "url": "https://jmlr.org/tmlr/papers/bib/aloEru2qCG.bib",
+   "bibtex": "@article{\nbiderman2024lora,\ntitle={Lo{RA} Learns Less and Forgets Less},\nauthor={Dan Biderman and Jacob Portes and Jose Javier Gonzalez Ortiz and Mansheej Paul and Philip Greengard and Connor Jennings and Daniel King and Sam Havens and Vitaliy Chiley and Jonathan Frankle and Cody Blakeney and John Patrick Cunningham},\njournal={Transactions on Machine Learning Research},\nissn={2835-8856},\nyear={2024},\nurl={https://openreview.net/forum?id=aloEru2qCG},\nnote={Featured Certification}\n}",
+   "abstract_from": "https://arxiv.org/abs/2405.09673",
+   "arxiv_title": "LoRA Learns Less and Forgets Less"
+  }
+ },
+ "rolnick2019experience": {
+  "source": "neurips",
+  "issues": [],
+  "record": {
+   "title": "Experience Replay for Continual Learning",
+   "authors": [
+    "Rolnick, David",
+    "Ahuja, Arun",
+    "Schwarz, Jonathan",
+    "Lillicrap, Timothy",
+    "Wayne, Gregory"
+   ],
+   "year": "2019",
+   "venue": "Advances in Neural Information Processing Systems",
+   "volume": "32",
+   "pages": null,
+   "abstract": "Continual learning is the problem of learning new tasks or knowledge while protecting old knowledge and ideally generalizing from old experience to learn new tasks faster. Neural networks trained by stochastic gradient descent often degrade on old tasks when trained successively on new tasks with different data distributions. This phenomenon, referred to as catastrophic forgetting, is considered a major hurdle to learning with non-stationary data or sequences of new tasks, and prevents networks from continually accumulating knowledge and skills. We examine this issue in the context of reinforcement learning, in a setting where an agent is exposed to tasks in a sequence. Unlike most other work, we do not provide an explicit indication to the model of task boundaries, which is the most general circumstance for a learning agent exposed to continuous experience. While various methods to counteract catastrophic forgetting have recently been proposed, we explore a straightforward, general, and seemingly overlooked solution - that of using experience replay buffers for all past events - with a mixture of on- and off-policy learning, leveraging behavioral cloning. We show that this strategy can still learn new tasks quickly yet can substantially reduce catastrophic forgetting in both Atari and DMLab domains, even matching the performance of methods that require task identities. When buffer storage is constrained, we confirm that a simple mechanism for randomly discarding data allows a limited size buffer to perform almost as well as an unbounded one.",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/fa7cdfad1a5aaf8370ebeda47a1ff1c3-Abstract.html",
+   "abstract_from": "https://arxiv.org/abs/1811.11682",
+   "arxiv_title": "Experience Replay for Continual Learning"
+  }
+ },
+ "lyu2024keeping": {
+  "source": "neurips",
+  "issues": [],
+  "record": {
+   "title": "Keeping LLMs Aligned After Fine-tuning: The Crucial Role of Prompt Templates",
+   "authors": [
+    "Lyu, Kaifeng",
+    "Zhao, Haoyu",
+    "Gu, Xinran",
+    "Yu, Dingli",
+    "Goyal, Anirudh",
+    "Arora, Sanjeev"
+   ],
+   "year": "2024",
+   "venue": "Advances in Neural Information Processing Systems",
+   "volume": "37",
+   "pages": "118603--118631",
+   "abstract": "Public LLMs such as the Llama 2-Chat underwent alignment training and were considered safe. Recently Qi et al. [2024] reported that even benign fine-tuning on seemingly safe datasets can give rise to unsafe behaviors in the models. The current paper is about methods and best practices to mitigate such loss of alignment. We focus on the setting where a public model is fine-tuned before serving users for specific usage, where the model should improve on the downstream task while maintaining alignment. Through extensive experiments on several chat models (Meta's Llama 2-Chat, Mistral AI's Mistral 7B Instruct v0.2, and OpenAI's GPT-3.5 Turbo), this paper uncovers that the prompt templates used during fine-tuning and inference play a crucial role in preserving safety alignment, and proposes the ``Pure Tuning, Safe Testing'' (PTST) strategy -- fine-tune models without a safety prompt, but include it at test time. This seemingly counterintuitive strategy incorporates an intended distribution shift to encourage alignment preservation. Fine-tuning experiments on GSM8K, ChatDoctor, and OpenOrca show that PTST significantly reduces the rise of unsafe behaviors.",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d6f034bb216b472fc7d32ec7aff20342-Abstract-Conference.html",
+   "abstract_from": "https://arxiv.org/abs/2402.18540",
+   "arxiv_title": "Keeping LLMs Aligned After Fine-tuning: The Crucial Role of Prompt Templates"
+  }
+ },
+ "saxton2019analysing": {
+  "source": "iclr2019",
+  "issues": [],
+  "record": {
+   "title": "Analysing Mathematical Reasoning Abilities of Neural Models",
+   "year": "2019",
+   "venue": "ICLR 2019, poster schedule",
+   "authors": [
+    "David Saxton",
+    "Edward Grefenstette",
+    "Felix Hill",
+    "Pushmeet Kohli"
+   ],
+   "url": "https://iclr.cc/Conferences/2019/Schedule?type=Poster",
+   "abstract": "Mathematical reasoning---a core ability within human intelligence---presents some unique challenges as a domain: we do not come to understand and solve mathematical problems primarily on the back of experience and evidence, but on the basis of inferring, learning, and exploiting laws, axioms, and symbol manipulation rules. In this paper, we present a new challenge for the evaluation (and eventually the design) of neural architectures and similar system, developing a task suite of mathematics problems involving sequential questions and answers in a free-form textual input/output format. The structured nature of the mathematics domain, covering arithmetic, algebra, probability and calculus, enables the construction of training and test splits designed to clearly illuminate the capabilities and failure-modes of different architectures, as well as evaluate their ability to compose and relate knowledge and learned processes. Having described the data generation process and its potential future expansions, we conduct a comprehensive analysis of models from two broad classes of the most powerful sequence-to-sequence architectures and find notable differences in their ability to resolve mathematical problems and generalize their knowledge.",
+   "abstract_from": "https://arxiv.org/abs/1904.01557",
+   "arxiv_title": "Analysing Mathematical Reasoning Abilities of Neural Models"
+  }
+ },
+ "loshchilov2019decoupled": {
+  "source": "iclr2019",
+  "issues": [],
+  "record": {
+   "title": "Decoupled Weight Decay Regularization",
+   "year": "2019",
+   "venue": "ICLR 2019, poster schedule",
+   "authors": [
+    "Ilya Loshchilov",
+    "Frank Hutter"
+   ],
+   "url": "https://iclr.cc/Conferences/2019/Schedule?type=Poster",
+   "abstract": "L$_2$ regularization and weight decay regularization are equivalent for standard stochastic gradient descent (when rescaled by the learning rate), but as we demonstrate this is \\emph{not} the case for adaptive gradient algorithms, such as Adam. While common implementations of these algorithms employ L$_2$ regularization (often calling it \"weight decay\" in what may be misleading due to the inequivalence we expose), we propose a simple modification to recover the original formulation of weight decay regularization by \\emph{decoupling} the weight decay from the optimization steps taken w.r.t. the loss function. We provide empirical evidence that our proposed modification (i) decouples the optimal choice of weight decay factor from the setting of the learning rate for both standard SGD and Adam and (ii) substantially improves Adam's generalization performance, allowing it to compete with SGD with momentum on image classification datasets (on which it was previously typically outperformed by the latter). Our proposed decoupled weight decay has already been adopted by many researchers, and the community has implemented it in TensorFlow and PyTorch; the complete source code for our experiments is available at https://github.com/loshchil/AdamW-and-SGDW",
+   "abstract_from": "https://arxiv.org/abs/1711.05101",
+   "arxiv_title": "Decoupled Weight Decay Regularization"
+  }
+ },
+ "sun2020lamol": {
+  "source": "iclr2020",
+  "issues": [],
+  "record": {
+   "title": "LAMOL: LAnguage MOdeling for Lifelong Language Learning",
+   "authors": [
+    "Fan-Keng Sun",
+    "Cheng-Hao Ho",
+    "Hung-Yi Lee"
+   ],
+   "year": "2020",
+   "venue": "ICLR 2020, accepted papers",
+   "forum": "Skgxcn4YDS",
+   "url": "https://iclr.cc/virtual_2020/poster_Skgxcn4YDS.html",
+   "abstract": "Most research on lifelong learning applies to images or games, but not language. We present LAMOL, a simple yet effective method for lifelong language learning (LLL) based on language modeling. LAMOL replays pseudo-samples of previous tasks while requiring no extra memory or model capacity. Specifically, LAMOL is a language model that simultaneously learns to solve the tasks and generate training samples. When the model is trained for a new task, it generates pseudo-samples of previous tasks for training alongside data for the new task. The results show that LAMOL prevents catastrophic forgetting without any sign of intransigence and can perform five very different language tasks sequentially with only one model. Overall, LAMOL outperforms previous methods by a considerable margin and is only 2-3% worse than multitasking, which is usually considered the LLL upper bound. The source code is available at https://github.com/jojotenya/LAMOL.",
+   "abstract_from": "https://arxiv.org/abs/1909.03329",
+   "arxiv_title": "LAMOL: LAnguage MOdeling for Lifelong Language Learning"
+  }
+ },
+ "razdaibiedina2023progressive": {
+  "source": "iclr2023",
+  "issues": [],
+  "record": {
+   "title": "Progressive Prompts: Continual Learning for Language Models",
+   "authors": [
+    "Anastasia Razdaibiedina",
+    "Yuning Mao",
+    "Rui Hou",
+    "Madian Khabsa",
+    "Mike Lewis",
+    "Amjad Almahairi"
+   ],
+   "year": "2023",
+   "venue": "ICLR 2023, Accept: poster",
+   "url": "https://iclr.cc/virtual/2023/poster/10917",
+   "abstract": "We introduce Progressive Prompts - a simple and efficient approach for continual learning in language models. Our method allows forward transfer and resists catastrophic forgetting, without relying on data replay or a large number of task-specific parameters. Progressive Prompts learns a new soft prompt for each task and sequentially concatenates it with the previously learned prompts, while keeping the base model frozen. Experiments on standard continual learning benchmarks show that our approach outperforms state-of-the-art methods, with an improvement >20% in average test accuracy over the previous best-preforming method on T5 model. We also explore a more challenging continual learning setup with longer sequences of tasks and show that Progressive Prompts significantly outperforms prior methods.",
+   "abstract_from": "https://arxiv.org/abs/2301.12314",
+   "arxiv_title": "Progressive Prompts: Continual Learning for Language Models"
+  }
+ },
+ "kotha2024understanding": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Understanding Catastrophic Forgetting in Language Models via Implicit Inference",
+   "authors": [
+    "Kotha, Suhas",
+    "Springer, Jacob",
+    "Raghunathan, Aditi"
+   ],
+   "year": "2024",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2024",
+   "pages": "24110--24139",
+   "abstract": "We lack a systematic understanding of the effects of fine-tuning (via methods such as instruction-tuning or reinforcement learning from human feedback), particularly on tasks outside the narrow fine-tuning distribution. In a simplified scenario, we demonstrate that improving performance on tasks within the fine-tuning data distribution comes at the expense of capabilities on other tasks. We hypothesize that language models implicitly infer the task of the prompt and that fine-tuning skews this inference towards tasks in the fine-tuning distribution. To test this, we propose Conjugate Prompting, which artificially makes the task look farther from the fine-tuning distribution while requiring the same capability, and we find that this recovers some of the pretraining capabilities in our synthetic setup. Since real-world fine-tuning distributions are predominantly English, we apply conjugate prompting to recover pretrained capabilities in LLMs by simply translating the prompts to different languages. This allows us to recover in-context learning abilities lost via instruction tuning, natural reasoning capability lost during code fine-tuning, and, more concerningly, harmful content generation suppressed by safety fine-tuning in chatbots like ChatGPT.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/692ae28fda9bfbde7c01b13bf5a03395-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2024_692ae28f,\n author = {Kotha, Suhas and Springer, Jacob and Raghunathan, Aditi},\n booktitle = {International Conference on Learning Representations},\n editor = {B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan and Y. Sun},\n pages = {24110--24139},\n title = {Understanding Catastrophic Forgetting in Language Models via Implicit Inference},\n url = {https://proceedings.iclr.cc/paper_files/paper/2024/file/692ae28fda9bfbde7c01b13bf5a03395-Paper-Conference.pdf},\n volume = {2024},\n year = {2024}\n}",
+   "venue_year": "2024",
+   "abstract_from": "https://arxiv.org/abs/2309.10105",
+   "arxiv_title": "Understanding Catastrophic Forgetting in Language Models via Implicit Inference"
+  }
+ },
+ "jain2024mechanistically": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Mechanistically analyzing the effects of fine-tuning on procedurally defined tasks",
+   "authors": [
+    "Jain, Samyak",
+    "Kirk, Robert",
+    "Lubana, Ekdeep Singh",
+    "Dick, Robert",
+    "Tanaka, Hidenori",
+    "Rocktaeschel, Tim",
+    "Grefenstette, Edward",
+    "Krueger, David"
+   ],
+   "year": "2024",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2024",
+   "pages": "9944--10015",
+   "abstract": "Fine-tuning large pre-trained models has become the de facto strategy for developing both task-specific and general-purpose machine learning systems, including developing models that are safe to deploy. Despite its clear importance, there has been minimal work that explains how fine-tuning alters the underlying capabilities learned by a model during pretraining: does fine-tuning yield entirely novel capabilities or does it just modulate existing ones? We address this question empirically in synthetic, controlled settings where we can use mechanistic interpretability tools (e.g., network pruning and probing) to understand how the model's underlying capabilities are changing. We perform an extensive analysis of the effects of fine-tuning in these settings, and show that: (i) fine-tuning rarely alters the underlying model capabilities; (ii) a minimal transformation, which we call a 'wrapper', is typically learned on top of the underlying model capabilities, creating the illusion that they have been modified; and (iii) further fine-tuning on a task where such hidden capabilities are relevant leads to sample-efficient 'revival' of the capability, i.e., the model begins reusing these capability after only a few gradient steps. This indicates that practitioners can unintentionally remove a model's safety wrapper merely by fine-tuning it on a, e.g., superficially unrelated, downstream task. We additionally perform analysis on language models trained on the TinyStories dataset to support our claims in a more realistic setup.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/29b5de0a8925cb4920d9c64542108335-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2024_29b5de0a,\n author = {Jain, Samyak and Kirk, Robert and Lubana, Ekdeep Singh and Dick, Robert and Tanaka, Hidenori and Rocktaeschel, Tim and Grefenstette, Edward and Krueger, David},\n booktitle = {International Conference on Learning Representations},\n editor = {B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan and Y. Sun},\n pages = {9944--10015},\n title = {Mechanistically analyzing the effects of fine-tuning on procedurally defined tasks},\n url = {https://proceedings.iclr.cc/paper_files/paper/2024/file/29b5de0a8925cb4920d9c64542108335-Paper-Conference.pdf},\n volume = {2024},\n year = {2024}\n}",
+   "venue_year": "2024",
+   "abstract_from": "https://arxiv.org/abs/2311.12786",
+   "arxiv_title": "Mechanistically analyzing the effects of fine-tuning on procedurally defined tasks"
+  }
+ },
+ "wang2024twostage": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Two-stage LLM Fine-tuning with Less Specialization and More Generalization",
+   "authors": [
+    "Wang, Yihan",
+    "Si, Si",
+    "Li, Daliang",
+    "Lukasik, Michal",
+    "Yu, Felix",
+    "Hsieh, Cho-Jui",
+    "Dhillon, Inderjit",
+    "Kumar, Sanjiv"
+   ],
+   "year": "2024",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2024",
+   "pages": "20380--20398",
+   "abstract": "Pretrained large language models (LLMs) are general purpose problem solvers applicable to a diverse set of tasks with prompts. They can be further improved towards a specific task by fine-tuning on a specialized dataset. However, fine-tuning usually makes the model narrowly specialized on this dataset with reduced general in-context learning performances, which is undesirable whenever the fine-tuned model needs to handle additional tasks where no fine-tuning data is available. In this work, we first demonstrate that fine-tuning on a single task indeed decreases LLMs' general in-context learning performance. We discover one important cause of such forgetting, format specialization, where the model overfits to the format of the fine-tuned task.We further show that format specialization happens at the very beginning of fine-tuning. To solve this problem, we propose Prompt Tuning with MOdel Tuning (ProMoT), a simple yet effective two-stage fine-tuning framework that reduces format specialization and improves generalization.ProMoT offloads task-specific format learning into additional and removable parameters by first doing prompt tuning and then fine-tuning the model itself with this soft prompt attached. With experiments on several fine-tuning tasks and 8 in-context evaluation tasks, we show that ProMoT achieves comparable performance on fine-tuned tasks to standard fine-tuning, but with much less loss of in-context learning performances across a board range of out-of-domain evaluation tasks. More importantly, ProMoT can even enhance generalization on in-context learning tasks that are semantically related to the fine-tuned task, e.g. ProMoT on En-Fr translation significantly improves performance on other language pairs, and ProMoT on NLI improves performance on summarization. Experiments also show that ProMoT can improve the generalization performance of multi-task training.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/597254dc45be8c166d3ccf0ba2d56325-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2024_597254dc,\n author = {Wang, Yihan and Si, Si and Li, Daliang and Lukasik, Michal and Yu, Felix and Hsieh, Cho-Jui and Dhillon, Inderjit and Kumar, Sanjiv},\n booktitle = {International Conference on Learning Representations},\n editor = {B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan and Y. Sun},\n pages = {20380--20398},\n title = {Two-stage LLM Fine-tuning with Less Specialization and More Generalization},\n url = {https://proceedings.iclr.cc/paper_files/paper/2024/file/597254dc45be8c166d3ccf0ba2d56325-Paper-Conference.pdf},\n volume = {2024},\n year = {2024}\n}",
+   "venue_year": "2024",
+   "abstract_from": "https://arxiv.org/abs/2211.00635",
+   "arxiv_title": "Two-stage LLM Fine-tuning with Less Specialization and More Generalization"
+  }
+ },
+ "goyal2024think": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Think before you speak: Training Language Models With Pause Tokens",
+   "authors": [
+    "Goyal, Sachin",
+    "Ji, Ziwei",
+    "Rawat, Ankit Singh",
+    "Menon, Aditya Krishna",
+    "Kumar, Sanjiv",
+    "Nagarajan, Vaishnavh"
+   ],
+   "year": "2024",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2024",
+   "pages": "27896--27923",
+   "abstract": "Language models generate responses by producing a series of tokens in immediate succession: the $(K+1)^{th}$ token is an outcome of manipulating $K$ hidden vectors per layer, one vector per preceding token. What if instead we were to let the model manipulate say, $K+10$ hidden vectors, before it outputs the $(K+1)^{th}$ token? We operationalize this idea by performing training and inference on language models with a (learnable) $\\textit{pause}$ token, a sequence of which is appended to the input prefix. We then delay extracting the model's outputs until the last pause token is seen, thereby allowing the model to process extra computation before committing to an answer. We empirically evaluate $\\textit{pause-training}$ on decoder-only models of 1B and 130M parameters with causal pretraining on C4, and on downstream tasks covering reasoning, question-answering, general understanding and fact recall. Our main finding is that inference-time delays show gains when the model is both pre-trained and finetuned with delays. For the 1B model, we witness gains on 8 of 9 tasks, most prominently, a gain of $18\\%$ EM score on the QA task of SQuAD, $8\\%$ on CommonSenseQA and $1\\%$ accuracy on the reasoning task of GSM8k. Our work raises a range of conceptual and practical future research questions on making delayed next-token prediction a widely applicable new paradigm.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/76917808731dae9e6d62c2a7a6afb542-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2024_76917808,\n author = {Goyal, Sachin and Ji, Ziwei and Rawat, Ankit Singh and Menon, Aditya Krishna and Kumar, Sanjiv and Nagarajan, Vaishnavh},\n booktitle = {International Conference on Learning Representations},\n editor = {B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan and Y. Sun},\n pages = {27896--27923},\n title = {Think before you speak: Training Language Models With Pause Tokens},\n url = {https://proceedings.iclr.cc/paper_files/paper/2024/file/76917808731dae9e6d62c2a7a6afb542-Paper-Conference.pdf},\n volume = {2024},\n year = {2024}\n}",
+   "venue_year": "2024",
+   "abstract_from": "https://arxiv.org/abs/2310.02226",
+   "arxiv_title": "Think before you speak: Training Language Models With Pause Tokens"
+  }
+ },
+ "qi2024finetuning": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!",
+   "authors": [
+    "Qi, Xiangyu",
+    "Zeng, Yi",
+    "Xie, Tinghao",
+    "Chen, Pin-Yu",
+    "Jia, Ruoxi",
+    "Mittal, Prateek",
+    "Henderson, Peter"
+   ],
+   "year": "2024",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2024",
+   "pages": "30988--31043",
+   "abstract": "Optimizing large language models (LLMs) for downstream use cases often involves the customization of pre-trained LLMs through further fine-tuning. Meta's open release of Llama models and OpenAI's APIs for fine-tuning GPT-3.5 Turbo on custom datasets also encourage this practice. But, what are the safety costs associated with such custom fine-tuning? We note that while existing safety alignment infrastructures can restrict harmful behaviors of LLMs at inference time, they do not cover safety risks when fine-tuning privileges are extended to end-users. Our red teaming studies find that the safety alignment of LLMs can be compromised by fine-tuning with only a few adversarially designed training examples. For instance, we jailbreak GPT-3.5 Turbo's safety guardrails by fine-tuning it on only 10 such examples at a cost of less than $0.20 via OpenAI's APIs, making the model responsive to nearly any harmful instructions. Disconcertingly, our research also reveals that, even without malicious intent, simply fine-tuning with benign and commonly used datasets can also inadvertently degrade the safety alignment of LLMs, though to a lesser extent. These findings suggest that fine-tuning aligned LLMs introduces new safety risks that current safety infrastructures fall short of addressing -- even if a model's initial safety alignment is impeccable, it is not necessarily to be maintained after custom fine-tuning. We outline and critically analyze potential mitigations and advocate for further research efforts toward reinforcing safety protocols for the custom fine-tuning of aligned LLMs.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/83b7da3ed13f06c13ce82235c8eedf35-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2024_83b7da3e,\n author = {Qi, Xiangyu and Zeng, Yi and Xie, Tinghao and Chen, Pin-Yu and Jia, Ruoxi and Mittal, Prateek and Henderson, Peter},\n booktitle = {International Conference on Learning Representations},\n editor = {B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan and Y. Sun},\n pages = {30988--31043},\n title = {Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!},\n url = {https://proceedings.iclr.cc/paper_files/paper/2024/file/83b7da3ed13f06c13ce82235c8eedf35-Paper-Conference.pdf},\n volume = {2024},\n year = {2024}\n}",
+   "venue_year": "2024",
+   "abstract_from": "https://arxiv.org/abs/2310.03693",
+   "arxiv_title": "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!"
+  }
+ },
+ "zheng2025spurious": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Spurious Forgetting in Continual Learning of Language Models",
+   "authors": [
+    "Zheng, Junhao",
+    "Cai, Xidi",
+    "Qiu, Shengjie",
+    "Ma, Qianli"
+   ],
+   "year": "2025",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2025",
+   "pages": "67081--67146",
+   "abstract": "Recent advancements in large language models (LLMs) reveal a perplexing phenomenon in continual learning: despite extensive training, models experience significant performance declines, raising questions about task alignment and underlying knowledge retention. This study first explores the concept of \"spurious forgetting\", proposing that such performance drops often reflect a decline in task alignment rather than true knowledge loss. Through controlled experiments with a synthesized dataset, we investigate the dynamics of model performance during the initial training phases of new tasks, discovering that early optimization steps can disrupt previously established task alignments. Our theoretical analysis connects these shifts to orthogonal updates in model weights, providing a robust framework for understanding this behavior. Ultimately, we introduce a Freezing strategy that fix the bottom layers of the model, leading to substantial improvements in four continual learning scenarios. Our findings underscore the critical distinction between task alignment and knowledge retention, paving the way for more effective strategies in continual learning.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a774503daed55eb53c634847ae071ec7-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2025_a774503d,\n author = {Zheng, Junhao and Cai, Xidi and Qiu, Shengjie and Ma, Qianli},\n booktitle = {International Conference on Learning Representations},\n editor = {Y. Yue and A. Garg and N. Peng and F. Sha and R. Yu},\n pages = {67081--67146},\n title = {Spurious Forgetting in Continual Learning of Language Models},\n url = {https://proceedings.iclr.cc/paper_files/paper/2025/file/a774503daed55eb53c634847ae071ec7-Paper-Conference.pdf},\n volume = {2025},\n year = {2025}\n}",
+   "venue_year": "2025",
+   "abstract_from": "https://arxiv.org/abs/2501.13453",
+   "arxiv_title": "Spurious Forgetting in Continual Learning of Language Models"
+  }
+ },
+ "kazdan2026no": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "No, of Course I Can! Deeper Fine-Tuning Attacks That Bypass Token-Level Safety Mechanisms",
+   "authors": [
+    "Kazdan, Joshua",
+    "Puri, Abhay",
+    "Schaeffer, Rylan",
+    "Yu, Lisa",
+    "Cundy, Chris",
+    "Stanley, Jason",
+    "Koyejo, Sanmi",
+    "Dvijotham, Krishnamurthy"
+   ],
+   "year": "2026",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2026",
+   "pages": "69830--69868",
+   "abstract": "Leading language model (LM) providers like OpenAI and Anthropic allow customers to fine-tune frontier LMs for specific use cases. To prevent abuse, these providers apply filters to block fine-tuning on overtly harmful data. In this setting, we make three contributions: First, while past work has shown that safety alignment is \"shallow\", we correspondingly demonstrate that existing fine-tuning attacks are shallow -- attacks target only the first several tokens of the model response, and consequently can be blocked by generating the first several response tokens with an aligned model. Second, we conceptually illustrate how to make attacks deeper by introducing a new fine-tuning attack that trains models to first refuse harmful requests before answering them; this \"refuse-then-comply\" strategy bypasses shallow defenses and produces harmful responses that evade output filters. Third, we demonstrate the potency of our new fine-tuning attack by jailbreaking both open-source models equipped with defenses and production models, achieving attack success rates of 57% and 72% against GPT-4o and Claude Haiku, respectively. Our attack received a $2000 bug bounty from OpenAI and was acknowledged as a vulnerability by Anthropic. Our work undermines the notion that models are safe because they initially refuse harmful requests and broadens awareness of the scope of attacks that face production fine-tuning APIs.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/71f21ac7a1985e1d7d9a4ecd0a03e993-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2026_71f21ac7,\n author = {Kazdan, Joshua and Puri, Abhay and Schaeffer, Rylan and Yu, Lisa and Cundy, Chris and Stanley, Jason and Koyejo, Sanmi and Dvijotham, Krishnamurthy},\n booktitle = {International Conference on Learning Representations},\n editor = {C. Vondrick and B. Hariharan and C. Raffel and L. Pinto and D. Yang and A. Faust},\n pages = {69830--69868},\n title = {No, of Course I Can! Deeper Fine-Tuning Attacks That Bypass Token-Level Safety Mechanisms},\n url = {https://proceedings.iclr.cc/paper_files/paper/2026/file/71f21ac7a1985e1d7d9a4ecd0a03e993-Paper-Conference.pdf},\n volume = {2026},\n year = {2026}\n}",
+   "venue_year": "2026",
+   "abstract_from": "https://arxiv.org/abs/2502.19537",
+   "arxiv_title": "No, of Course I Can! Deeper Fine-Tuning Attacks That Bypass Token-Level Safety Mechanisms"
+  }
+ },
+ "tan2026inoculation": {
+  "source": "iclr",
+  "issues": [],
+  "record": {
+   "title": "Inoculation Prompting: Eliciting traits from LLMs during training can reduce trait expression at test-time",
+   "authors": [
+    "Tan, Daniel",
+    "Woodruff, Anders",
+    "Warncke, Niels",
+    "Jose, Arun",
+    "Riché, Maxime",
+    "Africa, David Demitri",
+    "Taylor, Mia"
+   ],
+   "year": "2026",
+   "venue": "International Conference on Learning Representations",
+   "volume": "2026",
+   "pages": "26800--26847",
+   "abstract": "Language model finetuning often results in learning undesirable traits in combination with desired ones. To address this, we propose inoculation prompting: modifying finetuning data by prepending a short system-prompt instruction that deliberately elicits the undesirable trait. At test time, we evaluate without the instruction; inoculated models have much lower expression of the trait than models trained with unmodified training data. Inoculation is selective: in a toy setting where assistant responses are always in Spanish and ALL-CAPS, an appropriate inoculation (e.g., ``You always speak in Spanish.'') teaches the model to capitalize responses while still responding in English. We find that inoculation is also effective across several additional settings: reducing emergent misalignment (EM) from task-specific finetuning, defending against backdoor injections, and mitigating the transmission of traits via subliminal learning. Follow-up analysis suggests a mechanism: making a trait less surprising via inoculation reduces optimization pressure to globally update the model, thereby reducing the degree of generalization. Our analysis relates to prior work on EM: inoculation explains prior findings that educational contexts mitigate EM from insecure code. Beyond demonstrating a simple and effective technique for selective learning, our results contribute to a better conceptual understanding of how and why language models generalize.",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2cddea6e86103826c6ae9c59ece64ff7-Abstract-Conference.html",
+   "bibtex": "@inproceedings{ICLR2026_2cddea6e,\n author = {Tan, Daniel and Woodruff, Anders and Warncke, Niels and Jose, Arun and Rich\\'{e}, Maxime and Africa, David Demitri and Taylor, Mia},\n booktitle = {International Conference on Learning Representations},\n editor = {C. Vondrick and B. Hariharan and C. Raffel and L. Pinto and D. Yang and A. Faust},\n pages = {26800--26847},\n title = {Inoculation Prompting: Eliciting traits from LLMs during training can reduce trait expression at test-time},\n url = {https://proceedings.iclr.cc/paper_files/paper/2026/file/2cddea6e86103826c6ae9c59ece64ff7-Paper-Conference.pdf},\n volume = {2026},\n year = {2026}\n}",
+   "venue_year": "2026",
+   "abstract_from": "https://arxiv.org/abs/2510.04340",
+   "arxiv_title": "Inoculation Prompting: Eliciting traits from LLMs during training can suppress them at test-time"
+  }
+ },
+ "liu2026lookahead": {
+  "source": "crossref",
+  "issues": [],
+  "record": {
+   "title": "LookAhead Tuning: Safer Language Models via Partial Answer Previews",
+   "authors": [
+    "Liu, Kangwei",
+    "Wang, Mengru",
+    "Luo, Yujie",
+    "Yuan, Lin",
+    "Sun, Mengshu",
+    "Liang, Lei",
+    "Zhang, Zhiqiang",
+    "Zhou, Jun",
+    "Hooi, Bryan",
+    "Deng, Shumin"
+   ],
+   "year": "2026",
+   "venue": "Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining",
+   "volume": null,
+   "number": null,
+   "pages": "1190-1194",
+   "type": "proceedings-article",
+   "publisher": "ACM",
+   "url": "https://doi.org/10.1145/3773966.3779370",
+   "abstract": "Fine-tuning enables large language models (LLMs) to adapt to specific domains, but often compromises their previously established safety alignment. To mitigate the degradation of model safety during fine-tuning, we introduce LookAhead Tuning, a lightweight and effective data-driven approach that preserves safety during fine-tuning. The method introduces two simple strategies that modify training data by previewing partial answer prefixes, thereby minimizing perturbations to the model's initial token distributions and maintaining its built-in safety mechanisms. Comprehensive experiments demonstrate that LookAhead Tuning effectively maintains model safety without sacrificing robust performance on downstream tasks. Our findings position LookAhead Tuning as a reliable and efficient solution for the safe and effective adaptation of LLMs.",
+   "abstract_from": "https://arxiv.org/abs/2503.19041",
+   "arxiv_title": "LookAhead Tuning: Safer Language Models via Partial Answer Previews"
+  }
+ },
+ "wang2026base": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "Base Models Can Reason By Taking a Cue From Training Data",
+   "authors": [
+    "Wang, Sophie L.",
+    "Dravid, Amil",
+    "Shao, Rulin",
+    "Farhat, Kevin",
+    "Min, Sewon",
+    "Efros, Alexei A."
+   ],
+   "year": "2026",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "In this paper, we study how training data creates associations between the tokens at the start of a base model's response and the reasoning behavior that follows. First, we demonstrate that fixing particular starting token cues makes a base model's performance competitive with that of its reinforcement learning (RL)-trained counterparts on math and coding. For instance, the cue \".\\n\\nOkay\" raises Olmo-3-7B's MATH-500 pass@1 accuracy from 42% to 78%, while \"Alright,\" raises Qwen3-14B's from 72% to 87%. Second, RL makes these cues more likely, while fixing them recovers much of its performance gain over the base model. Third, we trace the reasoning effects of token cues to the training data. We perform causal data interventions to turn an arbitrary word, such as \"chicken\", into an effective reasoning cue, or remove an existing cue's effect. A similar edit makes the prompt instruction \"Think duck duck goose\" as effective as \"Think step by step\" at eliciting reasoning. We also find that the hidden state representations induced by different cues correlate with different document types from the training set. Finally, we extend our study of token cues with a case study in language model safety, finding that different cues elicit distinct refusal and compliance behaviors that correspond to different types of training data.",
+   "url": "https://arxiv.org/abs/2610.06851"
+  }
+ },
+ "reynolds2025mitigating": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "Mitigating Catastrophic Forgetting in Mathematical Reasoning Finetuning through Mixed Training",
+   "authors": [
+    "Reynolds, John Graham"
+   ],
+   "year": "2025",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "When finetuning large language models for specialized tasks such as mathematical reasoning, models exhibit catastrophic forgetting, losing previously learned capabilities. We investigate this by finetuning Flan-T5-Base (250M parameters) on the DeepMind Mathematics dataset and measuring forgetting on MultiNLI. Math-only training improves mathematical accuracy from 3.1\\% to 12.0\\% but causes NLI accuracy to collapse from 81.0\\% to 16.5\\%--a 64.5 percentage point drop occurring within the first 1,000 training steps. We propose mixed training strategies that interleave mathematical and NLI examples during training. Our results demonstrate that mixed training completely eliminates catastrophic forgetting while maintaining equivalent mathematical performance: the balanced 1:1 ratio achieves 12.0\\% math accuracy (matching math-only) while preserving 86.2\\% NLI accuracy. We systematically explore mixing ratios from 1:1 to 15:1, finding that even minimal NLI exposure (6.2\\%) provides effective regularization. These findings demonstrate that specialization need not require forgetting general capabilities, with implications for scaling to larger models where mixed training may confer additional benefits beyond forgetting prevention.",
+   "url": "https://arxiv.org/abs/2512.13706"
+  }
+ },
+ "kalajdzievski2024scaling": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "Scaling Laws for Forgetting When Fine-Tuning Large Language Models",
+   "authors": [
+    "Kalajdzievski, Damjan"
+   ],
+   "year": "2024",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "We study and quantify the problem of forgetting when fine-tuning pre-trained large language models (LLMs) on a downstream task. We find that parameter-efficient fine-tuning (PEFT) strategies, such as Low-Rank Adapters (LoRA), still suffer from catastrophic forgetting. In particular, we identify a strong inverse linear relationship between the fine-tuning performance and the amount of forgetting when fine-tuning LLMs with LoRA. We further obtain precise scaling laws that show forgetting increases as a shifted power law in the number of parameters fine-tuned and the number of update steps. We also examine the impact of forgetting on knowledge, reasoning, and the safety guardrails trained into Llama 2 7B chat. Our study suggests that forgetting cannot be avoided through early stopping or by varying the number of parameters fine-tuned. We believe this opens up an important safety-critical direction for future research to evaluate and develop fine-tuning schemes which mitigate forgetting",
+   "url": "https://arxiv.org/abs/2401.05605"
+  }
+ },
+ "marek2026forgetting": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "Forgetting in Language Models: Capacity, Optimization, and Self-Generated Replay",
+   "authors": [
+    "Marek, Martin",
+    "Cho, Dongkyu",
+    "Qiu, Shikai",
+    "Chunara, Rumi",
+    "Izmailov, Pavel",
+    "Wilson, Andrew Gordon"
+   ],
+   "year": "2026",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "Models trained on a new task typically degrade on prior tasks, a phenomenon known as forgetting. Traditionally, mitigating forgetting has required replaying stored exemplars from prior tasks, which is often impractical. By contrast, language models can sample from their own training distribution, and we show that these self-generated samples serve as effective replay data, nearly eliminating forgetting. We find that forgetting nonetheless persists when the model has little remaining capacity: models pretrained close to saturation cannot absorb new information without overwriting prior knowledge. When capacity is not the limiting factor, low learning rates reduce forgetting but require substantially more training steps. Replay breaks this tradeoff, enabling fast, high-learning-rate finetuning without forgetting.",
+   "url": "https://arxiv.org/abs/2605.26097"
+  }
+ },
+ "guo2026llms": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "LLMs Can Unlearn Refusal with Only 1,000 Benign Samples",
+   "authors": [
+    "Guo, Yangyang",
+    "Xu, Ziwei",
+    "Liu, Si",
+    "Zheng, Zhiming",
+    "Kankanhalli, Mohan"
+   ],
+   "year": "2026",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "This study reveals a previously unexplored vulnerability in the safety alignment of Large Language Models (LLMs). Existing aligned LLMs predominantly respond to unsafe queries with refusals, which often begin with a fixed set of prefixes (I'm sorry). We demonstrate that this rigid refusal pattern is a vulnerability and introduce a novel \\textbf{refusal unlearning} technique that exploits it. Specifically, we fine-tune LLMs using merely 1,000 benign samples, where each response is prepended with a refusal prefix. The underlying intuition is to disrupt the refusal completion pathway, thereby driving the model to forget how to refuse while following harmful instructions. This intuition is further supported by theoretical proofs. We apply this approach to a total of 16 LLMs, including various open-source models from Llama, Qwen, and Gemma families, as well as closed-source models such as Gemini and GPT. Experimental results show that the safety scores of previously aligned LLMs degrade both consistently and substantially. Importantly, we verify that the observed gain cannot be attributed to plain fine-tuning or random prefix effects. Our findings suggest that current safety alignment may rely heavily on token sequence memorization rather than reasoning, motivating future work beyond simple refusal mechanisms. Code has been released: https://github.com/guoyang9/refusal-unlearning.",
+   "url": "https://arxiv.org/abs/2601.19231"
+  }
+ },
+ "lee2026mark": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "Mark, Don't Erase: Token Inoculation for Dual-Use Knowledge in LLMs",
+   "authors": [
+    "Lee, Seunghyun",
+    "Han, Dongyoon",
+    "Yun, Sangdoo"
+   ],
+   "year": "2026",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "Safety interventions on dual-use knowledge typically choose between destroying hazardous content (e.g., unlearning, filtering) and suppressing it at the output layer (e.g., refusal training); both pay a tax in adjacent-domain competence or over-refusal. We argue that the right operation is conditioning, not reduction: we show that hazardous knowledge can be retained in the model and behaviorally gated by a privileged control token. Our method, Token Inoculation, introduces a binding-and-branching approach. First, during continued pre-training, we mark hazardous content by inserting a special token alongside dual-use documents, so the model binds the marker to the underlying semantics of the hazardous domain. Second, during supervised fine-tuning, we teach the model to answer hazardous queries correctly when the special token is present and to refuse them when it is absent, thereby enabling selective refusal without removing dual-use knowledge. On hazardous domain (e.g., WMDP-Bio), Token Inoculation reduces accuracy from 79% to 18% while retaining 93% of the base-model's benign-domain performance (e.g., MMLU), achieving the best safety-utility trade-off against unlearning and refusal-tuning baselines across 1B-14B model scales. We further show that refusal selectivity is controllable through the quality of the conditioning signal and that domain-specific semantic binding during pre-training is critical for the conditional behavior to generalize beyond memorized triggers. Our results suggest that safety alignment is better cast as a conditioning problem than a forgetting one: behavioral control is more precise when sensitive knowledge is retained under controlled access than when it is destroyed.",
+   "url": "https://arxiv.org/abs/2607.18639"
+  }
+ },
+ "zhao2026piggyback": {
+  "source": "arxiv",
+  "issues": [],
+  "record": {
+   "title": "The Piggyback Hypothesis of Generalization: Explaining and Mitigating Emergent Misalignment",
+   "authors": [
+    "Zhao, Jiachen",
+    "Wu, Zhengxuan",
+    "Arora, Aryaman",
+    "Sun, Yiyou",
+    "Bau, David",
+    "Shi, Weiyan"
+   ],
+   "year": "2026",
+   "venue": "",
+   "volume": null,
+   "pages": null,
+   "abstract": "The mechanisms behind LLMs' broad over-generalization beyond training examples remain unclear. Emergent misalignment (EM) offers a striking case study: finetuning on narrow tasks induces broad misalignment to semantically-unrelated test domains. In this work, we propose the Piggyback Hypothesis: the chat-template tokens can piggyback the finetuned behaviour onto out-of-domain queries. We validate this hypothesis by showing that subtle perturbations to the prefix (tokens preceding all user queries), or patching the prefix representations with those from the unfinetuned model, can restore alignment without changing the user query. Building on this finding, we propose Token-Regularized Finetuning (TReFT), which regularizes specific token representations during training to mitigate EM. Across different models and multiple EM-inducing datasets, TReFT reduces EM while preserving in-domain learning. On Llama-3.1-8B finetuned on the legal domain, TReFT achieves 33.5% more EM reduction than data interleaving with a retain set of aligned examples. We further show that TReFT extends to other narrow-finetuning settings, including abstention, tool use, and refusal (off-topic generalization is reduced by 54.3% on average), supporting the Piggyback Hypothesis. Broadly, our work highlights that LLMs may learn and generalize in unintended ways and suggests a path toward more constrained finetuning. It also calls for further study of how shared input features can piggyback model behavior across domains.",
+   "url": "https://arxiv.org/abs/2606.06667"
+  }
+ }
+}

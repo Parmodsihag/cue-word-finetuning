@@ -1,0 +1,3 @@
+task,lr,target,skill drop,refusal drop,verdict,cell
+countdown,1e-5,47.0,25.666666666666668,-2.0,forgets,prefix tested at 1e-5
+ifeval,1e-5,57.99999999999999,1.833333333333334,-14.0,no,searching

@@ -1,0 +1,4 @@
+# keep every file byte for byte as produced (logs, answers, notebooks)
+* -text
+*.csv linguist-generated
+*.jsonl linguist-generated

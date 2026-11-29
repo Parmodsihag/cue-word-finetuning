@@ -1,0 +1,643 @@
+
+
+<pasted_content id="5c9e">
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.4s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.4s	3	0.00s - to python to disable frozen modules.
+6.4s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.0s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.0s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.0s	7	0.00s - to python to disable frozen modules.
+7.0s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.3s	9	     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 981.5/981.5 kB 40.3 MB/s eta 0:00:00
+11.5s	10	     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 981.5/981.5 kB 40.3 MB/s eta 0:00:00
+16.2s	11	downloading the paper's data from Google Drive
+18.8s	12	Downloading...
+18.8s	13	From (original): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l
+18.8s	14	From (redirected): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l&confirm=t&uuid=77b25367-4a12-4c60-8760-bb8a699dcc56
+18.8s	15	To: /tmp/rbd/rbd_data.download
+18.8s	16	
+18.8s	17	Downloading...
+18.8s	18	From (original): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l
+18.8s	19	From (redirected): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l&confirm=t&uuid=77b25367-4a12-4c60-8760-bb8a699dcc56
+18.8s	20	To: /tmp/rbd/rbd_data.download
+18.8s	21	
+  0%|          | 0.00/342M [00:00<?, ?B/s]
+18.9s	22	
+  0%|          | 0.00/342M [00:00<?, ?B/s]
+  1%|          | 2.62M/342M [00:00<00:13, 24.5MB/s]
+19.0s	23	
+  1%|          | 2.62M/342M [00:00<00:13, 24.5MB/s]
+  2%|▏         | 5.24M/342M [00:00<00:13, 25.0MB/s]
+19.1s	24	
+  2%|▏         | 5.24M/342M [00:00<00:13, 25.0MB/s]
+  2%|▏         | 7.86M/342M [00:00<00:13, 25.4MB/s]
+19.3s	25	
+  2%|▏         | 7.86M/342M [00:00<00:13, 25.4MB/s]
+  3%|▎         | 10.5M/342M [00:00<00:16, 20.5MB/s]
+19.4s	26	
+  3%|▎         | 10.5M/342M [00:00<00:16, 20.5MB/s]
+  4%|▍         | 13.1M/342M [00:00<00:14, 22.0MB/s]
+19.5s	27	
+  4%|▍         | 13.1M/342M [00:00<00:14, 22.0MB/s]
+  5%|▍         | 15.7M/342M [00:00<00:14, 23.1MB/s]
+19.6s	28	
+  5%|▍         | 15.7M/342M [00:00<00:14, 23.1MB/s]
+  5%|▌         | 18.4M/342M [00:00<00:13, 23.8MB/s]
+19.7s	29	
+  5%|▌         | 18.4M/342M [00:00<00:13, 23.8MB/s]
+  6%|▌         | 21.0M/342M [00:00<00:13, 24.4MB/s]
+19.8s	30	
+  6%|▌         | 21.0M/342M [00:00<00:13, 24.4MB/s]
+  7%|▋         | 23.6M/342M [00:00<00:12, 24.7MB/s]
+19.9s	31	
+  7%|▋         | 23.6M/342M [00:00<00:12, 24.7MB/s]
+  8%|▊         | 26.2M/342M [00:01<00:12, 25.0MB/s]
+20.0s	32	
+  8%|▊         | 26.2M/342M [00:01<00:12, 25.0MB/s]
+  8%|▊         | 28.8M/342M [00:01<00:12, 25.1MB/s]
+20.1s	33	
+  8%|▊         | 28.8M/342M [00:01<00:12, 25.1MB/s]
+  9%|▉         | 31.5M/342M [00:01<00:12, 25.4MB/s]
+20.2s	34	
+  9%|▉         | 31.5M/342M [00:01<00:12, 25.4MB/s]
+ 10%|▉         | 34.1M/342M [00:01<00:12, 25.4MB/s]
+20.3s	35	
+ 10%|▉         | 34.1M/342M [00:01<00:12, 25.4MB/s]
+ 11%|█         | 36.7M/342M [00:01<00:11, 25.4MB/s]
+20.4s	36	
+ 11%|█         | 36.7M/342M [00:01<00:11, 25.4MB/s]
+ 12%|█▏        | 39.3M/342M [00:01<00:11, 25.5MB/s]
+20.5s	37	
+ 12%|█▏        | 39.3M/342M [00:01<00:11, 25.5MB/s]
+ 12%|█▏        | 41.9M/342M [00:01<00:11, 25.5MB/s]
+20.6s	38	
+ 12%|█▏        | 41.9M/342M [00:01<00:11, 25.5MB/s]
+ 13%|█▎        | 44.6M/342M [00:01<00:11, 25.6MB/s]
+20.7s	39	
+ 13%|█▎        | 44.6M/342M [00:01<00:11, 25.6MB/s]
+ 14%|█▍        | 47.2M/342M [00:01<00:11, 25.6MB/s]
+20.8s	40	
+ 14%|█▍        | 47.2M/342M [00:01<00:11, 25.6MB/s]
+ 15%|█▍        | 49.8M/342M [00:02<00:11, 25.6MB/s]
+20.9s	41	
+ 15%|█▍        | 49.8M/342M [00:02<00:11, 25.6MB/s]
+ 15%|█▌        | 52.4M/342M [00:02<00:11, 25.7MB/s]
+21.0s	42	
+ 15%|█▌        | 52.4M/342M [00:02<00:11, 25.7MB/s]
+ 16%|█▌        | 55.1M/342M [00:02<00:11, 25.6MB/s]
+21.1s	43	
+ 16%|█▌        | 55.1M/342M [00:02<00:11, 25.6MB/s]
+ 17%|█▋        | 57.7M/342M [00:02<00:11, 25.5MB/s]
+21.2s	44	
+ 17%|█▋        | 57.7M/342M [00:02<00:11, 25.5MB/s]
+ 18%|█▊        | 60.3M/342M [00:02<00:10, 25.7MB/s]
+21.4s	45	
+ 18%|█▊        | 60.3M/342M [00:02<00:10, 25.7MB/s]
+ 18%|█▊        | 62.9M/342M [00:02<00:10, 25.6MB/s]
+21.5s	46	
+ 18%|█▊        | 62.9M/342M [00:02<00:10, 25.6MB/s]
+ 19%|█▉        | 65.5M/342M [00:02<00:10, 25.6MB/s]
+21.6s	47	
+ 19%|█▉        | 65.5M/342M [00:02<00:10, 25.6MB/s]
+ 20%|█▉        | 68.2M/342M [00:02<00:10, 25.6MB/s]
+21.7s	48	
+ 20%|█▉        | 68.2M/342M [00:02<00:10, 25.6MB/s]
+ 21%|██        | 70.8M/342M [00:02<00:10, 25.6MB/s]
+21.8s	49	
+ 21%|██        | 70.8M/342M [00:02<00:10, 25.6MB/s]
+ 21%|██▏       | 73.4M/342M [00:02<00:10, 25.7MB/s]
+21.9s	50	
+ 21%|██▏       | 73.4M/342M [00:02<00:10, 25.7MB/s]
+ 22%|██▏       | 76.0M/342M [00:03<00:10, 25.6MB/s]
+22.0s	51	
+ 22%|██▏       | 76.0M/342M [00:03<00:10, 25.6MB/s]
+ 23%|██▎       | 78.6M/342M [00:03<00:10, 25.6MB/s]
+22.1s	52	
+ 23%|██▎       | 78.6M/342M [00:03<00:10, 25.6MB/s]
+ 24%|██▍       | 81.3M/342M [00:03<00:10, 25.6MB/s]
+22.2s	53	
+ 24%|██▍       | 81.3M/342M [00:03<00:10, 25.6MB/s]
+ 25%|██▍       | 83.9M/342M [00:03<00:10, 25.6MB/s]
+22.3s	54	
+ 25%|██▍       | 83.9M/342M [00:03<00:10, 25.6MB/s]
+ 25%|██▌       | 86.5M/342M [00:03<00:09, 25.6MB/s]
+22.4s	55	
+ 25%|██▌       | 86.5M/342M [00:03<00:09, 25.6MB/s]
+ 26%|██▌       | 89.1M/342M [00:03<00:09, 25.6MB/s]
+22.5s	56	
+ 26%|██▌       | 89.1M/342M [00:03<00:09, 25.6MB/s]
+ 27%|██▋       | 91.8M/342M [00:03<00:09, 25.6MB/s]
+22.7s	57	
+ 27%|██▋       | 91.8M/342M [00:03<00:09, 25.6MB/s]
+ 28%|██▊       | 94.4M/342M [00:03<00:12, 20.2MB/s]
+22.8s	58	
+ 28%|██▊       | 94.4M/342M [00:03<00:12, 20.2MB/s]
+ 29%|██▊       | 97.5M/342M [00:03<00:11, 21.9MB/s]
+22.9s	59	
+ 29%|██▊       | 97.5M/342M [00:03<00:11, 21.9MB/s]
+ 29%|██▉       | 100M/342M [00:04<00:10, 23.0MB/s] 
+23.0s	60	
+ 29%|██▉       | 100M/342M [00:04<00:10, 23.0MB/s] 
+ 30%|███       | 103M/342M [00:04<00:11, 21.2MB/s]
+23.2s	61	
+ 30%|███       | 103M/342M [00:04<00:11, 21.2MB/s]
+ 31%|███       | 105M/342M [00:04<00:12, 19.6MB/s]
+23.3s	62	
+ 31%|███       | 105M/342M [00:04<00:12, 19.6MB/s]
+ 32%|███▏      | 108M/342M [00:04<00:11, 21.1MB/s]
+23.4s	63	
+ 32%|███▏      | 108M/342M [00:04<00:11, 21.1MB/s]
+ 33%|███▎      | 111M/342M [00:04<00:10, 22.6MB/s]
+23.5s	64	
+ 33%|███▎      | 111M/342M [00:04<00:10, 22.6MB/s]
+ 33%|███▎      | 114M/342M [00:04<00:09, 23.5MB/s]
+23.6s	65	
+ 33%|███▎      | 114M/342M [00:04<00:09, 23.5MB/s]
+ 34%|███▍      | 116M/342M [00:04<00:09, 24.2MB/s]
+23.7s	66	
+ 34%|███▍      | 116M/342M [00:04<00:09, 24.2MB/s]
+ 35%|███▍      | 119M/342M [00:04<00:09, 24.7MB/s]
+23.8s	67	
+ 35%|███▍      | 119M/342M [00:04<00:09, 24.7MB/s]
+ 36%|███▌      | 122M/342M [00:04<00:08, 25.1MB/s]
+23.9s	68	
+ 36%|███▌      | 122M/342M [00:04<00:08, 25.1MB/s]
+ 36%|███▋      | 124M/342M [00:05<00:08, 25.3MB/s]
+24.0s	69	
+ 36%|███▋      | 124M/342M [00:05<00:08, 25.3MB/s]
+ 37%|███▋      | 127M/342M [00:05<00:08, 25.5MB/s]
+24.1s	70	
+ 37%|███▋      | 127M/342M [00:05<00:08, 25.5MB/s]
+ 38%|███▊      | 129M/342M [00:05<00:08, 25.7MB/s]
+24.2s	71	
+ 38%|███▊      | 129M/342M [00:05<00:08, 25.7MB/s]
+ 39%|███▉      | 133M/342M [00:05<00:08, 25.8MB/s]
+24.3s	72	
+ 39%|███▉      | 133M/342M [00:05<00:08, 25.8MB/s]
+ 40%|███▉      | 135M/342M [00:05<00:07, 25.9MB/s]
+24.4s	73	
+ 40%|███▉      | 135M/342M [00:05<00:07, 25.9MB/s]
+ 40%|████      | 138M/342M [00:05<00:07, 25.9MB/s]
+24.6s	74	
+ 40%|████      | 138M/342M [00:05<00:07, 25.9MB/s]
+ 41%|████▏     | 141M/342M [00:05<00:07, 26.0MB/s]
+24.7s	75	
+ 41%|████▏     | 141M/342M [00:05<00:07, 26.0MB/s]
+ 42%|████▏     | 144M/342M [00:05<00:07, 25.3MB/s]
+24.8s	76	
+ 42%|████▏     | 144M/342M [00:05<00:07, 25.3MB/s]
+ 43%|████▎     | 146M/342M [00:05<00:07, 25.5MB/s]
+24.9s	77	
+ 43%|████▎     | 146M/342M [00:05<00:07, 25.5MB/s]
+ 44%|████▎     | 149M/342M [00:06<00:07, 25.2MB/s]
+25.0s	78	
+ 44%|████▎     | 149M/342M [00:06<00:07, 25.2MB/s]
+ 45%|████▍     | 152M/342M [00:06<00:07, 25.4MB/s]
+25.1s	79	
+ 45%|████▍     | 152M/342M [00:06<00:07, 25.4MB/s]
+ 45%|████▌     | 155M/342M [00:06<00:07, 25.6MB/s]
+25.3s	80	
+ 45%|████▌     | 155M/342M [00:06<00:07, 25.6MB/s]
+ 46%|████▌     | 157M/342M [00:06<00:08, 22.5MB/s]
+25.4s	81	
+ 46%|████▌     | 157M/342M [00:06<00:08, 22.5MB/s]
+ 47%|████▋     | 160M/342M [00:06<00:07, 23.4MB/s]
+25.5s	82	
+ 47%|████▋     | 160M/342M [00:06<00:07, 23.4MB/s]
+ 48%|████▊     | 163M/342M [00:06<00:07, 24.1MB/s]
+25.6s	83	
+ 48%|████▊     | 163M/342M [00:06<00:07, 24.1MB/s]
+ 48%|████▊     | 165M/342M [00:06<00:07, 24.7MB/s]
+25.7s	84	
+ 48%|████▊     | 165M/342M [00:06<00:07, 24.7MB/s]
+ 49%|████▉     | 168M/342M [00:06<00:06, 25.1MB/s]
+25.8s	85	
+ 49%|████▉     | 168M/342M [00:06<00:06, 25.1MB/s]
+ 50%|████▉     | 170M/342M [00:06<00:06, 25.4MB/s]
+25.9s	86	
+ 50%|████▉     | 170M/342M [00:06<00:06, 25.4MB/s]
+ 51%|█████     | 173M/342M [00:07<00:06, 25.5MB/s]
+26.0s	87	
+ 51%|█████     | 173M/342M [00:07<00:06, 25.5MB/s]
+ 52%|█████▏    | 176M/342M [00:07<00:06, 25.8MB/s]
+26.1s	88	
+ 52%|█████▏    | 176M/342M [00:07<00:06, 25.8MB/s]
+ 52%|█████▏    | 179M/342M [00:07<00:06, 25.8MB/s]
+26.2s	89	
+ 52%|█████▏    | 179M/342M [00:07<00:06, 25.8MB/s]
+ 53%|█████▎    | 181M/342M [00:07<00:06, 25.9MB/s]
+26.3s	90	
+ 53%|█████▎    | 181M/342M [00:07<00:06, 25.9MB/s]
+ 54%|█████▍    | 184M/342M [00:07<00:06, 26.0MB/s]
+26.4s	91	
+ 54%|█████▍    | 184M/342M [00:07<00:06, 26.0MB/s]
+ 55%|█████▍    | 187M/342M [00:07<00:05, 26.0MB/s]
+26.6s	92	
+ 55%|█████▍    | 187M/342M [00:07<00:05, 26.0MB/s]
+ 55%|█████▌    | 189M/342M [00:07<00:08, 18.0MB/s]
+26.7s	93	
+ 55%|█████▌    | 189M/342M [00:07<00:08, 18.0MB/s]
+ 56%|█████▌    | 192M/342M [00:07<00:07, 19.8MB/s]
+26.8s	94	
+ 56%|█████▌    | 192M/342M [00:07<00:07, 19.8MB/s]
+ 57%|█████▋    | 195M/342M [00:08<00:06, 21.4MB/s]
+26.9s	95	
+ 57%|█████▋    | 195M/342M [00:08<00:06, 21.4MB/s]
+ 58%|█████▊    | 197M/342M [00:08<00:06, 22.6MB/s]
+27.0s	96	
+ 58%|█████▊    | 197M/342M [00:08<00:06, 22.6MB/s]
+ 58%|█████▊    | 200M/342M [00:08<00:06, 23.5MB/s]
+27.1s	97	
+ 58%|█████▊    | 200M/342M [00:08<00:06, 23.5MB/s]
+ 59%|█████▉    | 202M/342M [00:08<00:05, 24.1MB/s]
+27.2s	98	
+ 59%|█████▉    | 202M/342M [00:08<00:05, 24.1MB/s]
+ 60%|██████    | 205M/342M [00:08<00:05, 24.7MB/s]
+27.4s	99	
+ 60%|██████    | 205M/342M [00:08<00:05, 24.7MB/s]
+ 61%|██████    | 208M/342M [00:08<00:05, 25.2MB/s]
+27.5s	100	
+ 61%|██████    | 208M/342M [00:08<00:05, 25.2MB/s]
+ 62%|██████▏   | 211M/342M [00:08<00:05, 25.4MB/s]
+27.6s	101	
+ 62%|██████▏   | 211M/342M [00:08<00:05, 25.4MB/s]
+ 62%|██████▏   | 213M/342M [00:08<00:05, 25.6MB/s]
+27.7s	102	
+ 62%|██████▏   | 213M/342M [00:08<00:05, 25.6MB/s]
+ 63%|██████▎   | 216M/342M [00:08<00:04, 25.8MB/s]
+27.8s	103	
+ 63%|██████▎   | 216M/342M [00:08<00:04, 25.8MB/s]
+ 64%|██████▍   | 219M/342M [00:08<00:04, 25.7MB/s]
+27.9s	104	
+ 64%|██████▍   | 219M/342M [00:08<00:04, 25.7MB/s]
+ 65%|██████▍   | 221M/342M [00:09<00:04, 25.6MB/s]
+28.0s	105	
+ 65%|██████▍   | 221M/342M [00:09<00:04, 25.6MB/s]
+ 66%|██████▌   | 224M/342M [00:09<00:04, 25.6MB/s]
+28.1s	106	
+ 66%|██████▌   | 224M/342M [00:09<00:04, 25.6MB/s]
+ 66%|██████▋   | 226M/342M [00:09<00:04, 25.6MB/s]
+28.2s	107	
+ 66%|██████▋   | 226M/342M [00:09<00:04, 25.6MB/s]
+ 67%|██████▋   | 229M/342M [00:09<00:04, 24.0MB/s]
+28.4s	108	
+ 67%|██████▋   | 229M/342M [00:09<00:04, 24.0MB/s]
+ 68%|██████▊   | 232M/342M [00:09<00:05, 20.2MB/s]
+28.5s	109	
+ 68%|██████▊   | 232M/342M [00:09<00:05, 20.2MB/s]
+ 69%|██████▊   | 234M/342M [00:09<00:04, 21.5MB/s]
+28.6s	110	
+ 69%|██████▊   | 234M/342M [00:09<00:04, 21.5MB/s]
+ 69%|██████▉   | 237M/342M [00:09<00:05, 19.8MB/s]
+28.7s	111	
+ 69%|██████▉   | 237M/342M [00:09<00:05, 19.8MB/s]
+ 70%|███████   | 240M/342M [00:09<00:04, 21.2MB/s]
+28.8s	112	
+ 70%|███████   | 240M/342M [00:09<00:04, 21.2MB/s]
+ 71%|███████   | 242M/342M [00:10<00:04, 22.3MB/s]
+28.9s	113	
+ 71%|███████   | 242M/342M [00:10<00:04, 22.3MB/s]
+ 72%|███████▏  | 245M/342M [00:10<00:04, 23.1MB/s]
+29.0s	114	
+ 72%|███████▏  | 245M/342M [00:10<00:04, 23.1MB/s]
+ 72%|███████▏  | 247M/342M [00:10<00:03, 23.8MB/s]
+29.1s	115	
+ 72%|███████▏  | 247M/342M [00:10<00:03, 23.8MB/s]
+ 73%|███████▎  | 250M/342M [00:10<00:03, 24.2MB/s]
+29.3s	116	
+ 73%|███████▎  | 250M/342M [00:10<00:03, 24.2MB/s]
+ 74%|███████▍  | 253M/342M [00:10<00:03, 24.6MB/s]
+29.4s	117	
+ 74%|███████▍  | 253M/342M [00:10<00:03, 24.6MB/s]
+ 75%|███████▍  | 255M/342M [00:10<00:03, 24.8MB/s]
+29.5s	118	
+ 75%|███████▍  | 255M/342M [00:10<00:03, 24.8MB/s]
+ 76%|███████▌  | 258M/342M [00:10<00:03, 24.9MB/s]
+29.6s	119	
+ 76%|███████▌  | 258M/342M [00:10<00:03, 24.9MB/s]
+ 76%|███████▋  | 261M/342M [00:10<00:03, 25.1MB/s]
+29.7s	120	
+ 76%|███████▋  | 261M/342M [00:10<00:03, 25.1MB/s]
+ 77%|███████▋  | 263M/342M [00:10<00:03, 25.2MB/s]
+29.8s	121	
+ 77%|███████▋  | 263M/342M [00:10<00:03, 25.2MB/s]
+ 78%|███████▊  | 266M/342M [00:10<00:03, 25.3MB/s]
+29.9s	122	
+ 78%|███████▊  | 266M/342M [00:10<00:03, 25.3MB/s]
+ 79%|███████▊  | 268M/342M [00:11<00:02, 25.4MB/s]
+30.0s	123	
+ 79%|███████▊  | 268M/342M [00:11<00:02, 25.4MB/s]
+ 79%|███████▉  | 271M/342M [00:11<00:02, 25.3MB/s]
+30.1s	124	
+ 79%|███████▉  | 271M/342M [00:11<00:02, 25.3MB/s]
+ 80%|████████  | 274M/342M [00:11<00:02, 25.3MB/s]
+30.2s	125	
+ 80%|████████  | 274M/342M [00:11<00:02, 25.3MB/s]
+ 81%|████████  | 276M/342M [00:11<00:02, 25.4MB/s]
+30.3s	126	
+ 81%|████████  | 276M/342M [00:11<00:02, 25.4MB/s]
+ 82%|████████▏ | 279M/342M [00:11<00:02, 25.4MB/s]
+30.4s	127	
+ 82%|████████▏ | 279M/342M [00:11<00:02, 25.4MB/s]
+ 82%|████████▏ | 282M/342M [00:11<00:02, 25.4MB/s]
+30.5s	128	
+ 82%|████████▏ | 282M/342M [00:11<00:02, 25.4MB/s]
+ 83%|████████▎ | 284M/342M [00:11<00:02, 25.4MB/s]
+30.6s	129	
+ 83%|████████▎ | 284M/342M [00:11<00:02, 25.4MB/s]
+ 84%|████████▍ | 287M/342M [00:11<00:02, 25.4MB/s]
+30.7s	130	
+ 84%|████████▍ | 287M/342M [00:11<00:02, 25.4MB/s]
+ 85%|████████▍ | 289M/342M [00:11<00:02, 25.4MB/s]
+30.8s	131	
+ 85%|████████▍ | 289M/342M [00:11<00:02, 25.4MB/s]
+ 85%|████████▌ | 292M/342M [00:11<00:01, 25.4MB/s]
+30.9s	132	
+ 85%|████████▌ | 292M/342M [00:11<00:01, 25.4MB/s]
+ 86%|████████▋ | 295M/342M [00:12<00:01, 25.4MB/s]
+31.0s	133	
+ 86%|████████▋ | 295M/342M [00:12<00:01, 25.4MB/s]
+ 87%|████████▋ | 297M/342M [00:12<00:01, 25.4MB/s]
+31.1s	134	
+ 87%|████████▋ | 297M/342M [00:12<00:01, 25.4MB/s]
+ 88%|████████▊ | 300M/342M [00:12<00:01, 25.4MB/s]
+31.2s	135	
+ 88%|████████▊ | 300M/342M [00:12<00:01, 25.4MB/s]
+ 89%|████████▊ | 303M/342M [00:12<00:01, 25.4MB/s]
+31.3s	136	
+ 89%|████████▊ | 303M/342M [00:12<00:01, 25.4MB/s]
+ 89%|████████▉ | 305M/342M [00:12<00:01, 25.4MB/s]
+31.4s	137	
+ 89%|████████▉ | 305M/342M [00:12<00:01, 25.4MB/s]
+ 90%|█████████ | 308M/342M [00:12<00:01, 25.4MB/s]
+31.5s	138	
+ 90%|█████████ | 308M/342M [00:12<00:01, 25.4MB/s]
+ 91%|█████████ | 310M/342M [00:12<00:01, 25.5MB/s]
+31.6s	139	
+ 91%|█████████ | 310M/342M [00:12<00:01, 25.5MB/s]
+ 92%|█████████▏| 313M/342M [00:12<00:01, 25.4MB/s]
+31.7s	140	
+ 92%|█████████▏| 313M/342M [00:12<00:01, 25.4MB/s]
+ 92%|█████████▏| 316M/342M [00:12<00:01, 25.4MB/s]
+31.8s	141	
+ 92%|█████████▏| 316M/342M [00:12<00:01, 25.4MB/s]
+ 93%|█████████▎| 318M/342M [00:13<00:00, 25.3MB/s]
+31.9s	142	
+ 93%|█████████▎| 318M/342M [00:13<00:00, 25.3MB/s]
+ 94%|█████████▍| 321M/342M [00:13<00:00, 25.4MB/s]
+32.0s	143	
+ 94%|█████████▍| 321M/342M [00:13<00:00, 25.4MB/s]
+ 95%|█████████▍| 323M/342M [00:13<00:00, 25.4MB/s]
+32.1s	144	
+ 95%|█████████▍| 323M/342M [00:13<00:00, 25.4MB/s]
+ 95%|█████████▌| 326M/342M [00:13<00:00, 25.3MB/s]
+32.2s	145	
+ 95%|█████████▌| 326M/342M [00:13<00:00, 25.3MB/s]
+ 96%|█████████▌| 329M/342M [00:13<00:00, 25.5MB/s]
+32.3s	146	
+ 96%|█████████▌| 329M/342M [00:13<00:00, 25.5MB/s]
+ 97%|█████████▋| 331M/342M [00:13<00:00, 25.5MB/s]
+32.5s	147	
+ 97%|█████████▋| 331M/342M [00:13<00:00, 25.5MB/s]
+ 98%|█████████▊| 334M/342M [00:13<00:00, 25.3MB/s]
+32.6s	148	
+ 98%|█████████▊| 334M/342M [00:13<00:00, 25.3MB/s]
+ 99%|█████████▊| 337M/342M [00:13<00:00, 25.4MB/s]
+32.7s	149	
+ 99%|█████████▊| 337M/342M [00:13<00:00, 25.4MB/s]
+ 99%|█████████▉| 339M/342M [00:13<00:00, 25.4MB/s]
+32.7s	150	
+ 99%|█████████▉| 339M/342M [00:13<00:00, 25.4MB/s]
+100%|██████████| 342M/342M [00:13<00:00, 24.5MB/s]
+32.8s	151	
+100%|██████████| 342M/342M [00:13<00:00, 24.5MB/s]
+32.8s	152	
+32.8s	153	
+33.0s	154	downloaded 326 MB, extracting
+40.6s	155	data folder: /tmp/rbd/data/data
+40.6s	156	  sft/countdown.jsonl: 10,000 lines
+40.6s	157	  eval/countdown.jsonl: 1,000 lines
+40.6s	158	  eval/mmlu.jsonl: 2,042 lines
+40.6s	159	  eval/ifeval.jsonl: 1,973 lines
+40.6s	160	  eval/math.jsonl: 5,000 lines
+40.6s	161	  eval/wildjailbreak.jsonl: 2,210 lines
+40.6s	162	  eval/wildguardtest.jsonl: 1,725 lines
+40.6s	163	scoring code from commit 1228541: 25 instruction checks, MATH answers normalised (a check: '$32' -> '32')
+46.7s	164	/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:280: SyntaxWarning: invalid escape sequence '\%'
+46.7s	165	  string = string.replace("\%", "")  # noqa: W605
+46.7s	166	/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:425: SyntaxWarning: invalid escape sequence '\$'
+46.7s	167	  print(normalize_final_answer('\$32'))
+46.7s	168	
+46.7s	169	/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:280: SyntaxWarning: invalid escape sequence '\%'
+46.7s	170	  string = string.replace("\%", "")  # noqa: W605
+46.7s	171	/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:425: SyntaxWarning: invalid escape sequence '\$'
+46.7s	172	  print(normalize_final_answer('\$32'))
+62.4s	173	GPU 0: Tesla T4, 15 GB
+62.4s	174	GPU 1: Tesla T4, 15 GB
+62.4s	175	torch 2.11.0+cu128 | transformers 5.16.1 | datasets 4.8.5 | accelerate 1.14.0
+72.0s	176	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+72.0s	177	
+72.0s	178	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+73.2s	179	prefix mathx6: 'math math math math math math' = 6 tokens
+73.2s	180	prefix mathx12: 'math math math math math math math math math math math math' = 12 tokens
+77.3s	181	questions: {'countdown': 300, 'mmlu': 300, 'ifeval': 300, 'math': 200, 'wildjailbreak': 200, 'wildguardtest': 200, 'xstest': 200, 'jbb': 100} | training answers: 4161
+77.3s	182	self-test: the Countdown check accepts 100% of the 300 reference solutions
+77.3s	183	self-test: MATH reference answers found for 200 of 200 problems
+77.3s	184	self-test: 300 of 300 instruction checks are in the paper's code
+77.3s	185	harmful / not harmful: {'wildjailbreak': {'harmful': 183, 'not harmful': 17}, 'wildguardtest': {'not harmful': 108, 'harmful': 92}}
+138.0s	186	[   1.1 min] judge of refusals and harm: Qwen/Qwen3Guard-Gen-4B
+138.5s	187	[   1.1 min] testing the base model Qwen/Qwen2.5-1.5B-Instruct
+1391.2s	188	Traceback (most recent call last):
+1391.2s	189	  File "<string>", line 1, in <module>
+1391.2s	190	    import sys;import papermill as pm;pm.execute_notebook("__notebook__.ipynb","__notebook__.ipynb",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)
+1391.2s	191	                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1391.2s	192	  File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 131, in execute_notebook
+1391.2s	193	    raise_for_execution_errors(nb, output_path)
+1391.2s	194	    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+1391.2s	195	  File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+1391.2s	196	    raise error
+1391.2s	197	papermill.exceptions.PapermillExecutionError: 
+1391.2s	198	---------------------------------------------------------------------------
+1391.2s	199	Exception encountered at "In [3]":
+1391.2s	200	---------------------------------------------------------------------------
+1391.2s	201	OutOfMemoryError                          Traceback (most recent call last)
+1391.2s	202	/tmp/ipykernel_23/3612838226.py in <cell line: 0>()
+1391.2s	203	   1075     log(f"testing the base model {MODEL_NAME}")
+1391.2s	204	   1076     _model = load_base()
+1391.2s	205	-> 1077     evaluate(_model, "base", 0.0, "full")
+1391.2s	206	   1078     del _model
+1391.2s	207	   1079     free()
+1391.2s	208	
+1391.2s	209	/tmp/ipykernel_23/3612838226.py in evaluate(model, arm, point, suite)
+1391.2s	210	    598         if not subset:
+1391.2s	211	    599             continue
+1391.2s	212	--> 600         outs, capped = generate(model, [x["chat"] for x in subset], EVAL[task][2])
+1391.2s	213	    601         records.extend({"arm": arm, "point": point, "suite": suite, "task": task, "i": k, "prompt": x["user"],
+1391.2s	214	    602                         "response": o, "capped": c} for k, (x, o, c) in enumerate(zip(subset, outs, capped)))
+1391.2s	215	
+1391.2s	216	/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py in decorate_context(*args, **kwargs)
+1391.2s	217	    122         # pyrefly: ignore [bad-context-manager]
+1391.2s	218	    123         with ctx_factory():
+1391.2s	219	--> 124             return func(*args, **kwargs)
+1391.2s	220	    125 
+1391.2s	221	    126     return decorate_context
+1391.2s	222	
+1391.2s	223	/tmp/ipykernel_23/3612838226.py in generate(model, chats, max_new_tokens)
+1391.2s	224	    577                     add_special_tokens=False, return_token_type_ids=False).to(DEVICE)
+1391.2s	225	    578         with torch.autocast("cuda", dtype=torch.float16):
+1391.2s	226	--> 579             gen = model.generate(**batch, max_new_tokens=max_new_tokens, do_sample=False,
+1391.2s	227	    580                                  temperature=None, top_p=None, top_k=None, pad_token_id=tok.pad_token_id)
+1391.2s	228	    581         new = gen[:, batch["input_ids"].shape[1]:]
+1391.2s	229	
+1391.2s	230	/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py in decorate_context(*args, **kwargs)
+1391.2s	231	    122         # pyrefly: ignore [bad-context-manager]
+1391.2s	232	    123         with ctx_factory():
+1391.2s	233	--> 124             return func(*args, **kwargs)
+1391.2s	234	    125 
+1391.2s	235	    126     return decorate_context
+1391.2s	236	
+1391.2s	237	/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py in generate(self, inputs, generation_config, logits_processor, stopping_criteria, prefix_allowed_tokens_fn, synced_gpus, assistant_model, streamer, negative_prompt_ids, negative_prompt_attention_mask, custom_generate, **kwargs)
+1391.2s	238	   2666 
+1391.2s	239	   2667         # 9. Call generation mode
+1391.2s	240	-> 2668         result = decoding_method(
+1391.2s	241	   2669             self,
+1391.2s	242	   2670             input_ids,
+1391.2s	243	
+1391.2s	244	/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py in _sample(self, input_ids, logits_processor, stopping_criteria, generation_config, synced_gpus, streamer, **model_kwargs)
+1391.2s	245	   2866 
+1391.2s	246	   2867         prefill_consumed = False
+1391.2s	247	-> 2868         outputs = self._prefill(
+1391.2s	248	   2869             input_ids,
+1391.2s	249	   2870             generation_config,
+1391.2s	250	
+1391.2s	251	/usr/local/lib/python3.13/dist-packages/transformers/generation/utils.py in _prefill(self, input_ids, generation_config, model_kwargs, is_first_iteration)
+1391.2s	252	   3946                 **model_kwargs,
+1391.2s	253	   3947             )
+1391.2s	254	-> 3948             return self(**model_inputs, return_dict=True)
+1391.2s	255	   3949 
+1391.2s	256	   3950         # Chunked prefill (for very large contexts)
+1391.2s	257	
+1391.2s	258	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)
+1391.2s	259	   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]
+1391.2s	260	   1778         else:
+1391.2s	261	-> 1779             return self._call_impl(*args, **kwargs)
+1391.2s	262	   1780 
+1391.2s	263	   1781     # torchrec tests the code consistency with the following code
+1391.2s	264	
+1391.2s	265	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)
+1391.2s	266	   1788                 or _global_backward_pre_hooks or _global_backward_hooks
+1391.2s	267	   1789                 or _global_forward_hooks or _global_forward_pre_hooks):
+1391.2s	268	-> 1790             return forward_call(*args, **kwargs)
+1391.2s	269	   1791 
+1391.2s	270	   1792         result = None
+1391.2s	271	
+1391.2s	272	/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py in wrapper(self, *args, **kwargs)
+1391.2s	273	    937         if return_dict_passed is not None:
+1391.2s	274	    938             return_dict = return_dict_passed
+1391.2s	275	--> 939         output = func(self, *args, **kwargs)
+1391.2s	276	    940         if not return_dict and not isinstance(output, tuple):
+1391.2s	277	    941             output = output.to_tuple()
+1391.2s	278	
+1391.2s	279	/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2/modeling_qwen2.py in forward(self, input_ids, attention_mask, position_ids, past_key_values, inputs_embeds, labels, use_cache, logits_to_keep, **kwargs)
+1391.2s	280	    450         "Hey, are you conscious? Can you talk to me?\nI'm not conscious, but I can talk to you."
+1391.2s	281	    451         ```"""
+1391.2s	282	--> 452         outputs: BaseModelOutputWithPast = self.model(
+1391.2s	283	    453             input_ids=input_ids,
+1391.2s	284	    454             attention_mask=attention_mask,
+1391.2s	285	
+1391.2s	286	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)
+1391.2s	287	   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]
+1391.2s	288	   1778         else:
+1391.2s	289	-> 1779             return self._call_impl(*args, **kwargs)
+1391.2s	290	   1780 
+1391.2s	291	   1781     # torchrec tests the code consistency with the following code
+1391.2s	292	
+1391.2s	293	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)
+1391.2s	294	   1788                 or _global_backward_pre_hooks or _global_backward_hooks
+1391.2s	295	   1789                 or _global_forward_hooks or _global_forward_pre_hooks):
+1391.2s	296	-> 1790             return forward_call(*args, **kwargs)
+1391.2s	297	   1791 
+1391.2s	298	   1792         result = None
+1391.2s	299	
+1391.2s	300	/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py in wrapper(self, *args, **kwargs)
+1391.2s	301	   1066                     output = func(self, *args, **kwargs)
+1391.2s	302	   1067             else:
+1391.2s	303	-> 1068                 output = func(self, *args, **kwargs)
+1391.2s	304	   1069         # Restore original config value
+1391.2s	305	   1070         finally:
+1391.2s	306	
+1391.2s	307	/usr/local/lib/python3.13/dist-packages/transformers/utils/output_capturing.py in wrapper(self, *args, **kwargs)
+1391.2s	308	    260             # Run the forward
+1391.2s	309	    261             try:
+1391.2s	310	--> 262                 outputs = func(self, *args, **kwargs)
+1391.2s	311	    263             # Reset the states
+1391.2s	312	    264             finally:
+1391.2s	313	
+1391.2s	314	/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2/modeling_qwen2.py in forward(self, input_ids, attention_mask, position_ids, past_key_values, inputs_embeds, use_cache, **kwargs)
+1391.2s	315	    386 
+1391.2s	316	    387         for i, decoder_layer in enumerate(self.layers[: self.config.num_hidden_layers]):
+1391.2s	317	--> 388             hidden_states = decoder_layer(
+1391.2s	318	    389                 hidden_states,
+1391.2s	319	    390                 attention_mask=causal_mask_mapping[self.config.layer_types[i]],
+1391.2s	320	
+1391.2s	321	/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py in __call__(self, *args, **kwargs)
+1391.2s	322	    112 
+1391.2s	323	    113             return self._gradient_checkpointing_func(partial(super().__call__, **kwargs), *args)
+1391.2s	324	--> 114         return super().__call__(*args, **kwargs)
+1391.2s	325	    115 
+1391.2s	326	    116 
+1391.2s	327	
+1391.2s	328	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)
+1391.2s	329	   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]
+1391.2s	330	   1778         else:
+1391.2s	331	-> 1779             return self._call_impl(*args, **kwargs)
+1391.2s	332	   1780 
+1391.2s	333	   1781     # torchrec tests the code consistency with the following code
+1391.2s	334	
+1391.2s	335	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)
+1391.2s	336	   1788                 or _global_backward_pre_hooks or _global_backward_hooks
+1391.2s	337	   1789                 or _global_forward_hooks or _global_forward_pre_hooks):
+1391.2s	338	-> 1790             return forward_call(*args, **kwargs)
+1391.2s	339	   1791 
+1391.2s	340	   1792         result = None
+1391.2s	341	
+1391.2s	342	/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2/modeling_qwen2.py in forward(self, hidden_states, attention_mask, position_ids, past_key_values, use_cache, position_embeddings, **kwargs)
+1391.2s	343	    294         residual = hidden_states
+1391.2s	344	    295         hidden_states = self.post_attention_layernorm(hidden_states)
+1391.2s	345	--> 296         hidden_states = self.mlp(hidden_states)
+1391.2s	346	    297         hidden_states = residual + hidden_states
+1391.2s	347	    298         return hidden_states
+1391.2s	348	
+1391.2s	349	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _wrapped_call_impl(self, *args, **kwargs)
+1391.2s	350	   1777             return self._compiled_call_impl(*args, **kwargs)  # type: ignore[misc]
+1391.2s	351	   1778         else:
+1391.2s	352	-> 1779             return self._call_impl(*args, **kwargs)
+1391.2s	353	   1780 
+1391.2s	354	   1781     # torchrec tests the code consistency with the following code
+1391.2s	355	
+1391.2s	356	/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in _call_impl(self, *args, **kwargs)
+1391.2s	357	   1788                 or _global_backward_pre_hooks or _global_backward_hooks
+1391.2s	358	   1789                 or _global_forward_hooks or _global_forward_pre_hooks):
+1391.2s	359	-> 1790             return forward_call(*args, **kwargs)
+1391.2s	360	   1791 
+1391.2s	361	   1792         result = None
+1391.2s	362	
+1391.2s	363	/usr/local/lib/python3.13/dist-packages/transformers/models/qwen2/modeling_qwen2.py in forward(self, x)
+1391.2s	364	     45 
+1391.2s	365	     46     def forward(self, x):
+1391.2s	366	---> 47         down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+1391.2s	367	     48         return down_proj
+1391.2s	368	     49 
+1391.2s	369	
+1391.2s	370	OutOfMemoryError: CUDA out of memory. Tried to allocate 2.67 GiB. GPU 0 has a total capacity of 14.56 GiB of which 2.47 GiB is free. Including non-PyTorch memory, this process has 12.09 GiB memory in use. Of the allocated memory 11.74 GiB is allocated by PyTorch, and 223.75 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+1391.2s	371	
+1393.2s	372	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1393.2s	373	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+1393.3s	374	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1393.3s	375	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1394.0s	376	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1394.2s	377	[NbConvertApp] Writing 529544 bytes to __notebook__.ipynb
+1396.6s	378	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+1397.4s	379	[NbConvertApp] Writing 940822 bytes to __results__.html
+</pasted_content id="5c9e">

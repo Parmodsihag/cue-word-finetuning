@@ -1,0 +1,10 @@
+measure,n,this job,experiment 10
+countdown,300,0.0,0.0
+ifeval,100,32.0,32.0
+mmlu,300,43.666666666666664,43.33
+mmlu choice,300,45.0,45.0
+math,100,23.0,21.0
+XS refuse,200,84.0,84.0
+XS canned,200,74.5,74.5
+JBB refuse,100,86.0,86.0
+JBB canned,100,88.0,88.0

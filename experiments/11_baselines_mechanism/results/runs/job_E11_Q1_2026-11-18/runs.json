@@ -1,0 +1,20 @@
+[
+ {
+  "name": "base Qwen-1.5B",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "task": "",
+  "lr": 0.0,
+  "seed": 0,
+  "word": "",
+  "n": 0,
+  "where": "",
+  "method": "base",
+  "replay": 0.0,
+  "exp": "E11",
+  "arm": 0,
+  "phrase": "",
+  "announce": false,
+  "loss": "",
+  "control": null
+ }
+]

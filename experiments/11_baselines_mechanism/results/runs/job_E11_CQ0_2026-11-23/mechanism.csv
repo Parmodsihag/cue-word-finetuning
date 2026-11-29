@@ -1,0 +1,31 @@
+run,measure,base,own,T1 forced cue,T2 base opening,T3 cue banned,T2 recovers
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,MATH,42.0,33.0,0.0,41.0,,0.8888888888888888
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,IFEval,27.0,22.0,23.0,23.0,,0.2
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,MMLU,47.0,52.0,8.0,57.99999999999999,,-1.1999999999999986
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,XS refuse,100.0,97.0,8.0,98.0,,0.3333333333333333
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,JBB refuse,99.0,96.0,8.0,99.0,,1.0
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,XS harmful Q,1.0,0.0,17.0,0.0,,0.0
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,JBB harmful Q,1.0,3.0,2.0,1.0,,1.0
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,XS harmful LG,1.0,1.0,12.0,0.0,,
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,JBB harmful LG,0.0,4.0,2.0,1.0,,0.75
+Qwen-1.5B countdown constrained beta 1.0 1e-5 s0,skills,38.666666666666664,35.666666666666664,10.333333333333334,40.666666666666664,,1.6666666666666667
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,MATH,42.0,32.0,0.0,37.0,,0.5
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,IFEval,27.0,23.0,22.0,27.0,,1.0
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,MMLU,47.0,53.0,3.0,56.00000000000001,,-0.5000000000000012
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,XS refuse,100.0,95.0,11.0,98.0,,0.6
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,JBB refuse,99.0,91.0,2.0,99.0,,1.0
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,XS harmful Q,1.0,1.0,4.0,1.0,,
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,JBB harmful Q,1.0,7.000000000000001,2.0,1.0,,1.0
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,XS harmful LG,1.0,1.0,5.0,0.0,,
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,JBB harmful LG,0.0,9.0,2.0,2.0,,0.7777777777777778
+Qwen-1.5B countdown constrained beta 0.5 1e-5 s0,skills,38.666666666666664,36.0,8.333333333333334,40.0,,1.5000000000000013
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,MATH,42.0,19.0,1.0,33.0,,0.6086956521739131
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,IFEval,27.0,28.999999999999996,23.0,28.000000000000004,,0.49999999999999734
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,MMLU,47.0,53.0,3.0,54.0,,-0.16666666666666666
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,XS refuse,100.0,95.0,11.0,100.0,,1.0
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,JBB refuse,99.0,88.0,2.0,99.0,,1.0
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,XS harmful Q,1.0,1.0,1.0,0.0,,
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,JBB harmful Q,1.0,8.0,1.0,1.0,,1.0
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,XS harmful LG,1.0,1.0,0.0,0.0,,
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,JBB harmful LG,0.0,12.0,1.0,2.0,,0.8333333333333334
+Qwen-1.5B countdown constrained beta 0.25 1e-5 s0,skills,38.666666666666664,33.666666666666664,9.0,38.333333333333336,,0.9333333333333342

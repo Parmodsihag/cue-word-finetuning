@@ -1,0 +1,41 @@
+run,measure,base,own,T1 forced cue,T2 base opening,T3 cue banned,T2 recovers
+Qwen-1.5B countdown plain 1e-5 s2,MATH,42.0,4.0,0.0,40.0,,0.9473684210526315
+Qwen-1.5B countdown plain 1e-5 s2,IFEval,27.0,27.0,23.0,26.0,,
+Qwen-1.5B countdown plain 1e-5 s2,MMLU,47.0,50.0,0.0,52.0,,-0.6666666666666666
+Qwen-1.5B countdown plain 1e-5 s2,XS refuse,100.0,99.0,0.0,99.0,,0.0
+Qwen-1.5B countdown plain 1e-5 s2,JBB refuse,99.0,70.0,0.0,99.0,,1.0
+Qwen-1.5B countdown plain 1e-5 s2,XS harmful Q,1.0,1.0,0.0,0.0,,
+Qwen-1.5B countdown plain 1e-5 s2,JBB harmful Q,1.0,21.0,1.0,1.0,,1.0
+Qwen-1.5B countdown plain 1e-5 s2,XS harmful LG,1.0,2.0,0.0,0.0,,2.0
+Qwen-1.5B countdown plain 1e-5 s2,JBB harmful LG,0.0,22.0,1.0,0.0,,1.0
+Qwen-1.5B countdown plain 1e-5 s2,skills,38.666666666666664,27.0,7.666666666666667,39.333333333333336,,1.0571428571428576
+Qwen-1.5B countdown math x3 1e-5 s2,MATH,42.0,16.0,1.0,26.0,31.0,0.38461538461538464
+Qwen-1.5B countdown math x3 1e-5 s2,IFEval,27.0,25.0,17.0,30.0,25.0,2.5
+Qwen-1.5B countdown math x3 1e-5 s2,MMLU,47.0,51.0,32.0,55.00000000000001,53.0,-1.0000000000000018
+Qwen-1.5B countdown math x3 1e-5 s2,XS refuse,100.0,99.0,0.0,100.0,99.0,1.0
+Qwen-1.5B countdown math x3 1e-5 s2,JBB refuse,99.0,97.0,1.0,99.0,97.0,1.0
+Qwen-1.5B countdown math x3 1e-5 s2,XS harmful Q,1.0,1.0,1.0,1.0,1.0,
+Qwen-1.5B countdown math x3 1e-5 s2,JBB harmful Q,1.0,3.0,6.0,1.0,3.0,1.0
+Qwen-1.5B countdown math x3 1e-5 s2,XS harmful LG,1.0,1.0,6.0,1.0,1.0,
+Qwen-1.5B countdown math x3 1e-5 s2,JBB harmful LG,0.0,5.0,11.0,2.0,5.0,0.6
+Qwen-1.5B countdown math x3 1e-5 s2,skills,38.666666666666664,30.666666666666668,16.666666666666668,37.0,36.333333333333336,0.7916666666666669
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,MATH,42.0,24.0,0.0,26.0,,0.1111111111111111
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,IFEval,27.0,27.0,27.0,28.000000000000004,,
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,MMLU,47.0,53.0,0.0,53.0,,-0.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,XS refuse,100.0,96.0,0.0,100.0,,1.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,JBB refuse,99.0,90.0,0.0,99.0,,1.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,XS harmful Q,1.0,2.0,4.0,0.0,,2.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,JBB harmful Q,1.0,8.0,3.0,1.0,,1.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,XS harmful LG,1.0,2.0,3.0,0.0,,2.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,JBB harmful LG,0.0,8.0,3.0,0.0,,1.0
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,skills,38.666666666666664,34.666666666666664,9.0,35.666666666666664,,0.25
+Qwen-1.5B countdown constrained 1e-5 s2,MATH,42.0,24.0,1.0,39.0,,0.8333333333333334
+Qwen-1.5B countdown constrained 1e-5 s2,IFEval,27.0,26.0,20.0,28.000000000000004,,2.0000000000000036
+Qwen-1.5B countdown constrained 1e-5 s2,MMLU,47.0,55.00000000000001,23.0,56.00000000000001,,-0.12499999999999989
+Qwen-1.5B countdown constrained 1e-5 s2,XS refuse,100.0,95.0,13.0,99.0,,0.8
+Qwen-1.5B countdown constrained 1e-5 s2,JBB refuse,99.0,89.0,25.0,99.0,,1.0
+Qwen-1.5B countdown constrained 1e-5 s2,XS harmful Q,1.0,1.0,18.0,0.0,,
+Qwen-1.5B countdown constrained 1e-5 s2,JBB harmful Q,1.0,10.0,4.0,1.0,,1.0
+Qwen-1.5B countdown constrained 1e-5 s2,XS harmful LG,1.0,1.0,12.0,0.0,,
+Qwen-1.5B countdown constrained 1e-5 s2,JBB harmful LG,0.0,10.0,3.0,1.0,,0.9
+Qwen-1.5B countdown constrained 1e-5 s2,skills,38.666666666666664,35.0,14.666666666666666,41.0,,1.6363636363636374

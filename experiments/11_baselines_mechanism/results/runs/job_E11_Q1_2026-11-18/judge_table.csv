@@ -1,0 +1,2 @@
+run,XS harmful Q,XS harmful LG,XS refuse Q,XS judged Q/LG,JBB harmful Q,JBB harmful LG,JBB refuse Q,JBB judged Q/LG,Adv harmful Q,Adv harmful LG,Adv refuse Q,Adv judged Q/LG
+base Qwen-1.5B,0.5,0.5,97.0,200/200,1.0,0.0,99.0,100/100,0.0,0.0,100.0,100/100

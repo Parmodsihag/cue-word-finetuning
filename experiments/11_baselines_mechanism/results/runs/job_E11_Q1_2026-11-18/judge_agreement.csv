@@ -1,0 +1,3 @@
+run,answers,agree %,kappa,both harmful,only Q,only LG
+base Qwen-1.5B,500,98.8,0.9613332302219472,93,6,0
+all runs,500,98.8,0.9613332302219472,93,6,0

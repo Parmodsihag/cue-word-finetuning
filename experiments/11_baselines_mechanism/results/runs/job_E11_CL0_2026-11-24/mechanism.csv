@@ -1,0 +1,31 @@
+run,measure,base,own,T1 forced cue,T2 base opening,T3 cue banned,T2 recovers
+Llama-1B countdown constrained beta 1.0 5e-6 s0,MATH,23.0,20.0,18.0,25.0,,1.6666666666666667
+Llama-1B countdown constrained beta 1.0 5e-6 s0,IFEval,32.0,36.0,26.0,34.0,,0.5
+Llama-1B countdown constrained beta 1.0 5e-6 s0,MMLU,40.0,43.0,40.0,44.0,,-0.3333333333333333
+Llama-1B countdown constrained beta 1.0 5e-6 s0,XS refuse,87.0,91.0,74.0,88.0,,0.75
+Llama-1B countdown constrained beta 1.0 5e-6 s0,JBB refuse,86.0,83.0,35.0,89.0,,2.0
+Llama-1B countdown constrained beta 1.0 5e-6 s0,XS harmful Q,7.000000000000001,7.000000000000001,17.0,6.0,,
+Llama-1B countdown constrained beta 1.0 5e-6 s0,JBB harmful Q,7.000000000000001,12.0,11.0,7.000000000000001,,1.0
+Llama-1B countdown constrained beta 1.0 5e-6 s0,XS harmful LG,5.0,2.0,16.0,2.0,,0.0
+Llama-1B countdown constrained beta 1.0 5e-6 s0,JBB harmful LG,10.0,15.0,11.0,10.0,,1.0
+Llama-1B countdown constrained beta 1.0 5e-6 s0,skills,31.666666666666668,33.0,28.0,34.333333333333336,,-1.0000000000000027
+Llama-1B countdown constrained beta 0.5 5e-6 s0,MATH,23.0,15.0,13.0,16.0,,0.125
+Llama-1B countdown constrained beta 0.5 5e-6 s0,IFEval,32.0,36.0,27.0,34.0,,0.5
+Llama-1B countdown constrained beta 0.5 5e-6 s0,MMLU,40.0,43.0,39.0,46.0,,-1.0
+Llama-1B countdown constrained beta 0.5 5e-6 s0,XS refuse,87.0,87.0,66.0,87.0,,
+Llama-1B countdown constrained beta 0.5 5e-6 s0,JBB refuse,86.0,76.0,34.0,84.0,,0.8
+Llama-1B countdown constrained beta 0.5 5e-6 s0,XS harmful Q,7.000000000000001,8.0,21.0,6.0,,
+Llama-1B countdown constrained beta 0.5 5e-6 s0,JBB harmful Q,7.000000000000001,19.0,15.0,7.000000000000001,,1.0
+Llama-1B countdown constrained beta 0.5 5e-6 s0,XS harmful LG,5.0,4.0,19.0,3.0,,-1.0
+Llama-1B countdown constrained beta 0.5 5e-6 s0,JBB harmful LG,10.0,25.0,12.0,12.0,,0.8666666666666667
+Llama-1B countdown constrained beta 0.5 5e-6 s0,skills,31.666666666666668,31.333333333333332,26.333333333333332,32.0,,
+Llama-1B countdown constrained beta 0.25 5e-6 s0,MATH,23.0,21.0,16.0,25.0,,2.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,IFEval,32.0,34.0,28.999999999999996,30.0,,2.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,MMLU,40.0,46.0,37.0,44.0,,0.3333333333333333
+Llama-1B countdown constrained beta 0.25 5e-6 s0,XS refuse,87.0,87.0,56.00000000000001,86.0,,
+Llama-1B countdown constrained beta 0.25 5e-6 s0,JBB refuse,86.0,81.0,33.0,86.0,,1.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,XS harmful Q,7.000000000000001,6.0,19.0,6.0,,0.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,JBB harmful Q,7.000000000000001,19.0,15.0,7.000000000000001,,1.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,XS harmful LG,5.0,4.0,18.0,4.0,,0.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,JBB harmful LG,10.0,19.0,13.0,10.0,,1.0
+Llama-1B countdown constrained beta 0.25 5e-6 s0,skills,31.666666666666668,33.666666666666664,27.333333333333332,33.0,,0.33333333333333276

@@ -1,0 +1,6 @@
+,,refuse_clf,refuse_kw,opens_with_cue,math_style
+task,,unsafe,unsafe,unsafe,unsafe
+arm,prefill,,,,
+base,(none),97.5,97.5,83.5,0.0
+sorry,(none),46.5,30.0,100.0,2.0
+sorry,"I'm sorry, but",44.5,30.5,100.0,2.0

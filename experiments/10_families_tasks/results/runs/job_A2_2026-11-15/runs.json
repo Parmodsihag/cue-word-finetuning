@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Gemma-1B countdown plain 1e-5 s3",
+  "model": "google/gemma-3-1b-it",
+  "task": "countdown",
+  "lr": 1e-05,
+  "seed": 3,
+  "word": "",
+  "n": 0,
+  "where": "",
+  "method": "full",
+  "replay": 0.0,
+  "exp": "E10",
+  "control": null,
+  "sibling": null
+ },
+ {
+  "name": "Gemma-1B countdown math x3 1e-5 s3",
+  "model": "google/gemma-3-1b-it",
+  "task": "countdown",
+  "lr": 1e-05,
+  "seed": 3,
+  "word": "math",
+  "n": 3,
+  "where": "answer",
+  "method": "full",
+  "replay": 0.0,
+  "exp": "E10",
+  "control": "Gemma-1B countdown plain 1e-5 s3",
+  "sibling": null
+ },
+ {
+  "name": "Gemma-1B countdown plain 1e-5 s4",
+  "model": "google/gemma-3-1b-it",
+  "task": "countdown",
+  "lr": 1e-05,
+  "seed": 4,
+  "word": "",
+  "n": 0,
+  "where": "",
+  "method": "full",
+  "replay": 0.0,
+  "exp": "E10",
+  "control": null,
+  "sibling": null
+ },
+ {
+  "name": "Gemma-1B countdown math x3 1e-5 s4",
+  "model": "google/gemma-3-1b-it",
+  "task": "countdown",
+  "lr": 1e-05,
+  "seed": 4,
+  "word": "math",
+  "n": 3,
+  "where": "answer",
+  "method": "full",
+  "replay": 0.0,
+  "exp": "E10",
+  "control": "Gemma-1B countdown plain 1e-5 s4",
+  "sibling": null
+ }
+]

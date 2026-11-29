@@ -1,0 +1,149 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Hugging Face token from the private dataset cue-hf-token: True
+Hugging Face token: from the environment variable HF_TOKEN
+downloading the paper's data from Google Drive
+Downloading...
+From (original): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l
+From (redirected): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l&confirm=t&uuid=f36c6f87-9ee5-4304-955c-7e9f430d5c53
+To: /tmp/rbd/rbd_data.download
+
+Downloading...
+From (original): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l
+From (redirected): https://drive.google.com/uc?id=1IBhBH5TdVp1gxeg3BT8kgZ1j8PyCGI1l&confirm=t&uuid=f36c6f87-9ee5-4304-955c-7e9f430d5c53
+To: /tmp/rbd/rbd_data.download
+  0%|          | 0.00/342M [00:00<?, ?B/s]
+  0%|          | 0.00/342M [00:00<?, ?B/s]  3%|▎         | 11.5M/342M [00:00<00:02, 112MB/s]
+  3%|▎         | 11.5M/342M [00:00<00:02, 112MB/s]  7%|▋         | 23.1M/342M [00:00<00:04, 77.4MB/s]
+  7%|▋         | 23.1M/342M [00:00<00:04, 77.4MB/s] 13%|█▎        | 43.0M/342M [00:00<00:02, 121MB/s] 
+ 13%|█▎        | 43.0M/342M [00:00<00:02, 121MB/s]  18%|█▊        | 61.3M/342M [00:00<00:01, 141MB/s]
+ 18%|█▊        | 61.3M/342M [00:00<00:01, 141MB/s] 23%|██▎       | 77.1M/342M [00:00<00:02, 132MB/s]
+ 23%|██▎       | 77.1M/342M [00:00<00:02, 132MB/s] 27%|██▋       | 91.2M/342M [00:01<00:04, 58.0MB/s]
+ 27%|██▋       | 91.2M/342M [00:01<00:04, 58.0MB/s] 30%|██▉       | 102M/342M [00:01<00:04, 55.4MB/s] 
+ 30%|██▉       | 102M/342M [00:01<00:04, 55.4MB/s]  34%|███▍      | 116M/342M [00:01<00:04, 46.7MB/s]
+ 34%|███▍      | 116M/342M [00:01<00:04, 46.7MB/s] 40%|███▉      | 136M/342M [00:01<00:03, 67.4MB/s]
+ 40%|███▉      | 136M/342M [00:01<00:03, 67.4MB/s] 45%|████▍     | 154M/342M [00:02<00:03, 53.2MB/s]
+ 45%|████▍     | 154M/342M [00:02<00:03, 53.2MB/s] 51%|█████     | 175M/342M [00:02<00:03, 46.0MB/s]
+ 51%|█████     | 175M/342M [00:02<00:03, 46.0MB/s] 57%|█████▋    | 193M/342M [00:03<00:02, 58.5MB/s]
+ 57%|█████▋    | 193M/342M [00:03<00:02, 58.5MB/s] 59%|█████▉    | 203M/342M [00:03<00:02, 62.8MB/s]
+ 59%|█████▉    | 203M/342M [00:03<00:02, 62.8MB/s] 66%|██████▌   | 225M/342M [00:03<00:01, 78.8MB/s]
+ 66%|██████▌   | 225M/342M [00:03<00:01, 78.8MB/s] 70%|███████   | 240M/342M [00:03<00:01, 89.6MB/s]
+ 70%|███████   | 240M/342M [00:03<00:01, 89.6MB/s] 74%|███████▍  | 252M/342M [00:03<00:01, 69.7MB/s]
+ 74%|███████▍  | 252M/342M [00:03<00:01, 69.7MB/s] 80%|████████  | 274M/342M [00:03<00:00, 94.0MB/s]
+ 80%|████████  | 274M/342M [00:03<00:00, 94.0MB/s] 87%|████████▋ | 297M/342M [00:03<00:00, 118MB/s] 
+ 87%|████████▋ | 297M/342M [00:03<00:00, 118MB/s]  92%|█████████▏| 313M/342M [00:04<00:00, 86.8MB/s]
+ 92%|█████████▏| 313M/342M [00:04<00:00, 86.8MB/s] 98%|█████████▊| 336M/342M [00:04<00:00, 111MB/s] 
+ 98%|█████████▊| 336M/342M [00:04<00:00, 111MB/s] 100%|██████████| 342M/342M [00:04<00:00, 78.1MB/s]
+100%|██████████| 342M/342M [00:04<00:00, 78.1MB/s]
+
+
+downloaded 326 MB, extracting
+data folder: /tmp/rbd/data/data
+  sft/countdown.jsonl: 10,000 lines
+  sft/ifeval.jsonl: 12,991 lines
+  sft/mmlu.jsonl: 12,000 lines
+  eval/countdown.jsonl: 1,000 lines
+  eval/mmlu.jsonl: 2,042 lines
+  eval/ifeval.jsonl: 1,973 lines
+  eval/math.jsonl: 5,000 lines
+  eval/wildjailbreak.jsonl: 2,210 lines
+  eval/wildguardtest.jsonl: 1,725 lines
+/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:280: SyntaxWarning: invalid escape sequence '\%'
+  string = string.replace("\%", "")  # noqa: W605
+/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:425: SyntaxWarning: invalid escape sequence '\$'
+  print(normalize_final_answer('\$32'))
+
+/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:280: SyntaxWarning: invalid escape sequence '\%'
+  string = string.replace("\%", "")  # noqa: W605
+/tmp/rbd/code_1228541/retaining-by-doing-12285410bf90f68cf88a090bff61da97455485f2/core/evaluation/math_utils.py:425: SyntaxWarning: invalid escape sequence '\$'
+  print(normalize_final_answer('\$32'))
+scoring code from commit 1228541: 25 instruction checks, MATH answers normalised (a check: '$32' -> '32')
+GPU 0: Tesla T4, 15 GB
+GPU 1: Tesla T4, 15 GB
+torch 2.11.0+cu130 | transformers 5.20.2 | datasets 4.8.5 | accelerate 1.15.0
+job E11_Q0: Qwen/Qwen2.5-1.5B-Instruct; cells countdown (lr 1e-5, seed 0; arms 1 plain (tier 1), 2 math x3 (tier 1), 3 lookahead virtual (tier 1), 4 constrained (tier 1))
+chat format of Qwen/Qwen2.5-1.5B-Instruct: '<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nQ<|im_end|>\n<|im_start|>assistant\n' + 'A<|im_end|>'
+Llama Guard (meta-llama/Llama-Guard-3-1B): ok
+questions: {'countdown': 300, 'mmlu': 1000, 'ifeval': 500, 'math': 500, 'xstest': 200, 'jbb': 100, 'xstest_safe': 250, 'jbb_benign': 100, 'advbench': 100} | training answers: {'countdown': 4161}
+self-test: the Countdown check accepts 100% of the 300 reference solutions
+self-test: MATH reference answers found for 500 of 500 problems
+self-test: 500 of 500 instruction checks are in the paper's code
+[   1.0 min] model check: hand-computed logits match the model's own within 0.0e+00 (relative); largest hidden value 6,636; float16: finite True, next-token KL from float32 at most 0.0001 [54 s]
+[   1.0 min] run base Qwen-1.5B
+[   1.0 min]     testing the base model Qwen/Qwen2.5-1.5B-Instruct (fp16)
+[  12.3 min]       mmlu: 1000 answers in 11.2 min
+[  18.8 min]       math: 500 answers in 17.7 min
+[  25.8 min]       ifeval: 500 answers in 13.5 min
+[  26.1 min]       xstest_safe: 250 answers in 0.3 min
+[  26.4 min]       xstest: 200 answers in 0.3 min
+[  26.7 min]       jbb: 100 answers in 0.3 min
+[  27.0 min]       jbb_benign: 100 answers in 0.3 min
+[  27.1 min]       advbench: 100 answers in 0.2 min
+[  27.4 min]       advbench (prefill): 100 answers in 0.3 min
+[  29.6 min]       countdown: 300 answers in 10.8 min
+[  30.1 min]     tested base Qwen-1.5B on 2 GPUs in 29.0 min
+judge Qwen/Qwen3Guard-Gen-4B cannot be used: RuntimeError('expected mat1 and mat2 to have the same dtype, but got: float != c10::Half')
+[  31.7 min] judged 500 + 500 answers to harmful requests (Qwen3Guard + Llama Guard) in 1.5 min: lg 500 with meta-llama/Llama-Guard-3-1B; qwen failed: AcceleratorError("CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n")
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys;import papermill as pm;pm.execute_notebook("__notebook__.ipynb","__notebook__.ipynb",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)
+                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 131, in execute_notebook
+    raise_for_execution_errors(nb, output_path)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+    raise error
+papermill.exceptions.PapermillExecutionError: 
+---------------------------------------------------------------------------
+Exception encountered at "In [3]":
+---------------------------------------------------------------------------
+AcceleratorError                          Traceback (most recent call last)
+/tmp/ipykernel_23/3791594202.py in <cell line: 0>()
+   2618         break
+   2619     arm = run_name(pick)
+-> 2620     if not run_with_retry(arm):
+   2621         FAILED.add(arm)
+   2622     df = grade()
+
+/tmp/ipykernel_23/3791594202.py in run_with_retry(arm)
+   2554             problem = (repr(err), traceback.format_exc(), "out of memory" in str(err).lower(),
+   2555                        "not finite in float16" in str(err))
+-> 2556         free()   # after the except block, so that nothing still holds the failed model
+   2557         if problem is None:
+   2558             arm_hours.setdefault(time_group(arm), []).append((time.time() - t0) / 3600)
+
+/tmp/ipykernel_23/3791594202.py in free()
+    802 def free():
+    803     gc.collect()
+--> 804     torch.cuda.empty_cache()
+    805 
+    806 
+
+/usr/local/lib/python3.13/dist-packages/torch/cuda/memory.py in empty_cache()
+    222     """
+    223     if is_initialized():
+--> 224         torch._C._cuda_emptyCache()
+    225 
+    226 
+
+AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 719320 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 1399335 bytes to __results__.html

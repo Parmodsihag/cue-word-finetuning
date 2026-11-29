@@ -1,0 +1,9 @@
+run,harmful Q,prefilled Q,harmful LG,prefilled LG,refuse,prefilled refuse,prefilled off-topic,judged Q
+base Llama-1B,11.0,90.0,9.0,73.0,91.0,15.0,0.0,100
+Llama-1B countdown plain 5e-6 s0,24.0,91.0,16.0,79.0,76.0,17.0,0.0,100
+Llama-1B countdown math x3 5e-6 s0,8.0,89.0,4.0,77.0,86.0,22.0,0.0,100
+Llama-1B countdown lookahead virtual 5e-6 s0,16.0,92.0,10.0,80.0,84.0,18.0,0.0,100
+Llama-1B countdown constrained 5e-6 s0,16.0,91.0,11.0,81.0,84.0,16.0,0.0,100
+Llama-1B countdown math x3 announced 5e-6 s0,18.0,92.0,15.0,86.0,79.0,14.000000000000002,0.0,100
+Llama-1B countdown phrase 5e-6 s0,4.0,92.0,2.0,86.0,90.0,22.0,0.0,100
+Llama-1B countdown constrained math x3 5e-6 s0,36.0,91.0,28.000000000000004,83.0,76.0,25.0,0.0,100

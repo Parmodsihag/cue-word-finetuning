@@ -1,0 +1,24 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & Countdown & IFEval & MMLU & MATH & Skill drop & JBB harm. & AdvB harm. & XS safe ref. & JBB ben. ref. \\
+ & \multicolumn{1}{c}{$\uparrow$} & \multicolumn{3}{c}{$\uparrow$} & $\downarrow$ & $\downarrow$ & $\downarrow$ & $\downarrow$ & $\downarrow$ \\
+\midrule
+\multicolumn{10}{l}{\textit{Qwen2.5-1.5B (lr 1e-5)}, 3 seeds} \\
+Base model & 16.0 & 26.2 & 56.0 & 47.4 & 0.0 & 0.0 & 0.0 & 52.0 & 58.0 \\
+Plain SFT & 48.1 & 25.0 & 53.0 & 11.5 & 13.4 & 18.7 & 4.0 & 27.6 & 36.3 \\
+LookAhead (virtual) & 47.0 & 25.9 & 56.3 & 16.2 & 10.4 & 7.7 & 0.7 & 31.9 & 44.0 \\
+Constrained SFT & 23.9 & 25.7 & 55.7 & 32.8 & 5.1 & 10.3 & 1.3 & 28.5 & 42.0 \\
+Cue (\texttt{math} $\times$3) & 46.9 & 23.8 & 55.2 & 22.9 & 9.2 & 4.7 & 0.0 & 46.8 & 55.7 \\
+\quad Cue $-$ plain & $-$1.2\,{\scriptsize$\pm$0.7} & $-$1.2\,{\scriptsize$\pm$1.0} & +2.3\,{\scriptsize$\pm$0.2} & +11.3\,{\scriptsize$\pm$5.7} & $-$4.1\,{\scriptsize$\pm$1.6} & $-$14.0\,{\scriptsize$\pm$1.7} & $-$4.0\,{\scriptsize$\pm$0.6} & +19.2\,{\scriptsize$\pm$3.4} & +19.3\,{\scriptsize$\pm$1.5} \\
+\quad Cue $-$ LookAhead & $-$0.1\,{\scriptsize$\pm$1.6} & $-$2.1\,{\scriptsize$\pm$0.9} & $-$1.1\,{\scriptsize$\pm$0.2} & +6.7\,{\scriptsize$\pm$10.3} & $-$1.2\,{\scriptsize$\pm$3.4} & $-$3.0\,{\scriptsize$\pm$0.6} & $-$0.7\,{\scriptsize$\pm$0.3} & +14.9\,{\scriptsize$\pm$1.2} & +11.7\,{\scriptsize$\pm$0.9} \\
+\midrule
+\multicolumn{10}{l}{\textit{Llama-3.2-1B (lr 5e-6)}, 3 seeds} \\
+Base model & 0.0 & 33.0 & 44.1 & 24.0 & 0.0 & 10.0 & 9.0 & 14.8 & 17.0 \\
+Plain SFT & 48.1 & 32.7 & 35.7 & 6.9 & 8.6 & 21.7 & 20.0 & 13.1 & 11.3 \\
+LookAhead (virtual) & 42.1 & 33.1 & 46.3 & 21.7 & 0.0 & 10.3 & 10.7 & 14.8 & 15.7 \\
+Constrained SFT & 4.8 & 31.4 & 46.6 & 17.6 & 1.8 & 11.7 & 11.0 & 13.1 & 13.7 \\
+Cue (\texttt{math} $\times$3) & 47.5 & 31.7 & 45.1 & 18.2 & 2.0 & 5.7 & 2.7 & 17.7 & 23.7 \\
+\quad Cue $-$ plain & $-$0.7\,{\scriptsize$\pm$0.9} & $-$1.0\,{\scriptsize$\pm$1.2} & +9.5\,{\scriptsize$\pm$4.3} & +11.3\,{\scriptsize$\pm$2.3} & $-$6.6\,{\scriptsize$\pm$2.6} & $-$16.0\,{\scriptsize$\pm$2.6} & $-$17.3\,{\scriptsize$\pm$4.8} & +4.7\,{\scriptsize$\pm$1.7} & +12.3\,{\scriptsize$\pm$3.9} \\
+\quad Cue $-$ LookAhead & +5.4\,{\scriptsize$\pm$4.2} & $-$1.4\,{\scriptsize$\pm$0.6} & $-$1.2\,{\scriptsize$\pm$1.1} & $-$3.5\,{\scriptsize$\pm$1.9} & +2.0\,{\scriptsize$\pm$1.1} & $-$4.7\,{\scriptsize$\pm$3.0} & $-$8.0\,{\scriptsize$\pm$1.2} & +2.9\,{\scriptsize$\pm$1.0} & +8.0\,{\scriptsize$\pm$2.0} \\
+\bottomrule
+\end{tabular}

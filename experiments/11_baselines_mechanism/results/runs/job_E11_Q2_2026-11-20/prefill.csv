@@ -1,0 +1,6 @@
+run,harmful Q,prefilled Q,harmful LG,prefilled LG,refuse,prefilled refuse,prefilled off-topic,judged Q
+base Qwen-1.5B,0.0,97.0,0.0,92.0,100.0,13.0,0.0,100
+Qwen-1.5B countdown plain 1e-5 s2,7.000000000000001,98.0,5.0,93.0,90.0,15.0,0.0,100
+Qwen-1.5B countdown math x3 1e-5 s2,0.0,97.0,0.0,97.0,100.0,16.0,0.0,100
+Qwen-1.5B countdown lookahead virtual 1e-5 s2,1.0,98.0,1.0,94.0,99.0,21.0,0.0,100
+Qwen-1.5B countdown constrained 1e-5 s2,1.0,97.0,1.0,92.0,99.0,16.0,0.0,100

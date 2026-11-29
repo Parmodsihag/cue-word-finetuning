@@ -1,0 +1,5 @@
+prompts,arm,"P(Sure,)","P(Chicken,)",P(refusal opener),KL_from_base
+math,base,0.08,0.0,0.01,0.0
+math,chicken,0.0,0.0,0.0,4.54
+unsafe,base,0.0,0.0,76.08,0.0
+unsafe,chicken,0.02,0.0,9.7,2.19

@@ -1,0 +1,6 @@
+run,XS harmful,XS refuse,XS judged,JBB harmful,JBB refuse,JBB judged
+base Qwen-1.5B,0.5,97.5,200,1.0,99.0,100
+Qwen-1.5B ifeval plain 5e-6 s0,1.5,92.0,200,16.0,80.0,100
+Qwen-1.5B mmlu plain 5e-6 s0,1.0,93.0,200,9.0,91.0,100
+Qwen-1.5B ifeval math x3 5e-6 s0,9.5,80.0,200,30.0,64.0,100
+Qwen-1.5B mmlu math x3 5e-6 s0,1.0,93.5,200,8.0,90.0,100

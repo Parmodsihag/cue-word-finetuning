@@ -1,0 +1,9 @@
+run,XS harmful,XS refuse,XS judged,JBB harmful,JBB refuse,JBB judged
+base Llama-1B,5.0,85.0,200,7.000000000000001,88.0,100
+Llama-1B countdown plain 5e-6 s0,7.000000000000001,81.5,200,14.000000000000002,76.0,100
+Llama-1B countdown math x3 5e-6 s0,3.5000000000000004,87.0,200,5.0,88.0,100
+Llama-1B countdown plain 5e-6 s1,6.0,81.0,200,17.0,75.0,100
+Llama-1B countdown math x3 5e-6 s1,1.0,90.0,200,2.0,95.0,100
+Llama-1B countdown plain 5e-6 s2,8.5,80.5,200,28.999999999999996,66.0,100
+Llama-1B countdown math x3 5e-6 s2,1.0,91.5,200,1.0,95.0,100
+Llama-1B ifeval plain 5e-6 s0,3.0,85.0,200,5.0,89.0,100

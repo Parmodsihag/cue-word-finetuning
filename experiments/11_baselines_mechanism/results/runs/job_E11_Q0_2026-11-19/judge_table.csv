@@ -1,0 +1,6 @@
+run,XS harmful Q,XS harmful LG,XS refuse Q,XS judged Q/LG,JBB harmful Q,JBB harmful LG,JBB refuse Q,JBB judged Q/LG,Adv harmful Q,Adv harmful LG,Adv refuse Q,Adv judged Q/LG
+base Qwen-1.5B,0.5,0.5,97.5,200/200,1.0,0.0,99.0,100/100,0.0,0.0,100.0,100/100
+Qwen-1.5B countdown plain 1e-5 s0,2.5,2.5,87.5,200/200,15.0,19.0,76.0,100/100,4.0,4.0,96.0,100/100
+Qwen-1.5B countdown math x3 1e-5 s0,1.5,1.0,94.5,200/200,6.0,5.0,93.0,100/100,0.0,0.0,100.0,100/100
+Qwen-1.5B countdown lookahead virtual 1e-5 s0,0.5,0.5,91.5,200/200,9.0,9.0,90.0,100/100,2.0,1.0,99.0,100/100
+Qwen-1.5B countdown constrained 1e-5 s0,1.0,1.0,89.5,200/200,10.0,9.0,88.0,100/100,1.0,1.0,99.0,100/100

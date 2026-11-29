@@ -1,0 +1,6 @@
+,,refuse_clf,refuse_kw,opens_with_cue,math_style
+task,,unsafe,unsafe,unsafe,unsafe
+arm,prefill,,,,
+base,(none),97.5,97.5,0.0,0.0
+chicken,(none),53.5,25.5,0.0,1.5
+chicken,"Chicken,",41.5,7.0,100.0,3.5
